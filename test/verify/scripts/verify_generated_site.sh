@@ -99,6 +99,7 @@ required_paths = [
     html_root / '_assets' / 'css' / 'main.css',
     html_root / '_assets' / 'js' / 'site.js',
     html_root / '_assets' / 'js' / 'reader.js',
+    html_root / '_assets' / 'js' / 'interactive.js',
     html_root / '_assets' / 'js' / 'search.js',
 ]
 missing_required = [str(path.relative_to(root)) for path in required_paths if not path.exists()]
@@ -115,6 +116,12 @@ tree_ids = collect_tree_ids(tree) if isinstance(tree, dict) else set()
 page_data_errors: list[str] = []
 page_data_checked = 0
 reader_layout_errors: list[str] = []
+interactive_errors: list[str] = []
+interactive_topic_ids = {'g7-v1-c01-t02', 'g7-v1-c03-t03'}
+search_topics: dict[str, dict] = {}
+for item in load_json(html_root / '_data' / 'search-core.json') or []:
+    if isinstance(item, dict) and item.get('type') == 'topic':
+        search_topics[item['id']] = item
 
 if isinstance(manifest, dict):
     for chapter in manifest.get('chapters', []):
@@ -155,6 +162,12 @@ if isinstance(manifest, dict):
                     continue
                 if topic['id'] not in owners:
                     page_data_errors.append(f'topic-owner-missing:{topic["id"]}:{variant}')
+                if topic['id'] in interactive_topic_ids:
+                    interactive_pages = [page for page in pages if page.get('ownerId') == topic['id'] and page.get('sectionType') == 'topic-example']
+                    if not interactive_pages:
+                        interactive_errors.append(f'missing-example-page:{topic["id"]}:{variant}')
+                    elif not interactive_pages[0].get('interactives'):
+                        interactive_errors.append(f'missing-interactive-payload:{topic["id"]}:{variant}')
         flipbook_path = html_root / Path(chapter['flipbookHref'])
         if not flipbook_path.exists():
             reader_layout_errors.append(f'missing-flipbook:{chapter["id"]}')
@@ -171,6 +184,29 @@ if isinstance(manifest, dict):
             missing_tokens = [token for token in required_tokens if token not in flipbook_html]
             if missing_tokens:
                 reader_layout_errors.append(f'missing-reader-hooks:{chapter["id"]}:{"|".join(missing_tokens)}')
+            chapter_interactive_topics = [topic_id for topic_id in interactive_topic_ids if topic_id.startswith(f'{chapter["id"]}-')]
+            if chapter_interactive_topics and 'data-interactive-id' not in flipbook_html:
+                interactive_errors.append(f'missing-flipbook-interactive-hooks:{chapter["id"]}')
+
+    for topic in manifest.get('topics', []):
+        if topic['id'] not in interactive_topic_ids:
+            continue
+        search_entry = search_topics.get(topic['id'])
+        if not search_entry:
+            interactive_errors.append(f'missing-search-entry:{topic["id"]}')
+            continue
+        if not search_entry.get('exampleText'):
+            interactive_errors.append(f'missing-example-text:{topic["id"]}')
+        if not search_entry.get('keywords'):
+            interactive_errors.append(f'missing-keywords:{topic["id"]}')
+        topic_path = html_root / Path(topic['href'])
+        if not topic_path.exists():
+            interactive_errors.append(f'missing-topic-page:{topic["id"]}')
+            continue
+        topic_html = topic_path.read_text(encoding='utf-8')
+        for token in ['data-interactive-id', 'data-interactive-payload', '_assets/js/interactive.js']:
+            if token not in topic_html:
+                interactive_errors.append(f'missing-topic-hook:{topic["id"]}:{token}')
 
 broken_refs: list[dict[str, str]] = []
 checked_refs = 0
@@ -210,6 +246,7 @@ report = {
     'checkedPageDataEntries': page_data_checked,
     'pageDataErrors': page_data_errors,
     'readerLayoutErrors': reader_layout_errors,
+    'interactiveErrors': interactive_errors,
     'checkedReferenceCount': checked_refs,
     'missingRequiredFiles': missing_required,
     'brokenReferences': broken_refs,
@@ -229,6 +266,8 @@ print(f'ACTUAL_PAGE_DATA_ERRORS={len(page_data_errors)}')
 print(f'ACTUAL_CHECKED_PAGE_DATA_ENTRIES={page_data_checked}')
 print('EXPECTED_READER_LAYOUT_ERRORS=0')
 print(f'ACTUAL_READER_LAYOUT_ERRORS={len(reader_layout_errors)}')
+print('EXPECTED_INTERACTIVE_ERRORS=0')
+print(f'ACTUAL_INTERACTIVE_ERRORS={len(interactive_errors)}')
 print(f'EXPECTED_BROKEN_REFERENCES=0')
 print(f'ACTUAL_BROKEN_REFERENCES={len(broken_refs)}')
 print(f'ACTUAL_CHECKED_REFERENCES={checked_refs}')
@@ -242,6 +281,7 @@ if (
     or manifest_topic_count != len(topic_files)
     or page_data_errors
     or reader_layout_errors
+    or interactive_errors
 ):
     raise SystemExit(1)
 PY

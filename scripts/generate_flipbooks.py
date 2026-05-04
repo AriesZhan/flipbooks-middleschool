@@ -85,6 +85,9 @@ def parse_markdown_doc(path: Path) -> dict:
     return {'title': title, 'preface': preface, 'sections': sections}
 
 
+INTERACTIVE_BLOCK_RE = re.compile(r'<!--FLIPBOOK_INTERACTIVE\s*(\{.*?\})\s*FLIPBOOK_INTERACTIVE-->', re.S)
+
+
 def split_code_spans(text: str) -> Tuple[str, Dict[str, str]]:
     mapping: Dict[str, str] = {}
 
@@ -313,6 +316,59 @@ def markdown_fragment_to_html(lines: List[str], current_output: Path, source_pat
     return '\n'.join(blocks)
 
 
+def extract_interactive_payloads(lines: List[str], source_path: Path) -> Tuple[List[str], List[dict]]:
+    text = '\n'.join(lines)
+    payloads: List[dict] = []
+    for match in INTERACTIVE_BLOCK_RE.finditer(text):
+        try:
+            payload = json.loads(match.group(1))
+        except json.JSONDecodeError as exc:
+            raise ValueError(f'Invalid interactive payload in {source_path}: {exc.msg}') from exc
+        payloads.append(payload)
+    cleaned = INTERACTIVE_BLOCK_RE.sub('', text)
+    return cleaned.splitlines(), payloads
+
+
+def normalize_plain_text(text: str) -> str:
+    text = re.sub(r'```[\s\S]*?```', ' ', text)
+    text = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', text)
+    text = text.replace('**', ' ').replace('`', ' ')
+    text = re.sub(r'(^|\s)[#>-]+\s*', ' ', text)
+    text = re.sub(r'\s+', ' ', text)
+    return text.strip()
+
+
+def collect_keywords(payloads: List[dict]) -> List[str]:
+    seen = set()
+    keywords: List[str] = []
+    for payload in payloads:
+        for keyword in payload.get('keywords', []):
+            token = str(keyword).strip()
+            if token and token not in seen:
+                seen.add(token)
+                keywords.append(token)
+    return keywords
+
+
+def render_interactive_section(lines: List[str], current_output: Path, source_path: Path) -> Tuple[str, List[dict], str, List[str]]:
+    cleaned_lines, payloads = extract_interactive_payloads(lines, source_path)
+    fallback_html = markdown_fragment_to_html(cleaned_lines, current_output, source_path)
+    interactives: List[dict] = []
+    mounts: List[str] = []
+    for payload in payloads:
+        interactive = dict(payload)
+        interactive['mountId'] = f'interactive-{interactive["id"]}'
+        interactive['fallbackHtml'] = fallback_html
+        interactives.append(interactive)
+        payload_json = json.dumps(interactive, ensure_ascii=False).replace('</', '<\\/')
+        mounts.append(
+            f'<div class="interactive-widget" data-interactive-id="{html.escape(interactive["id"])}"></div>'
+            f'<script type="application/json" data-interactive-payload="{html.escape(interactive["id"])}">{payload_json}</script>'
+        )
+    example_text = normalize_plain_text('\n'.join(cleaned_lines))
+    return fallback_html + ''.join(mounts), interactives, example_text, collect_keywords(payloads)
+
+
 def make_title(title: str) -> str:
     return f'{title} · 初中数学 Flipbooks'
 
@@ -423,7 +479,7 @@ def build_page_group(chapter_id: str, start_page_no: int, owner_id: str, owner_t
     end_page_no = start_page_no + len(specs) - 1
     page_range = [start_page_no, end_page_no]
     for spec in specs:
-        group_pages.append(make_page(
+        page = make_page(
             chapter_id,
             page_no,
             spec['label'],
@@ -432,7 +488,10 @@ def build_page_group(chapter_id: str, start_page_no: int, owner_id: str, owner_t
             owner_type,
             spec['sectionType'],
             page_range,
-        ))
+        )
+        if spec.get('interactives'):
+            page['interactives'] = spec['interactives']
+        group_pages.append(page)
         page_no += 1
     return group_pages, page_no, page_range
 
@@ -629,10 +688,13 @@ for grade in site['grades']:
                 'grade': grade['title'], 'volume': volume['title'], 'href': f'../{grade["id"]}/{volume["code"]}/{chapter["code"]}/index.html'
             })
             for topic in chapter['topics']:
+                example_lines, example_payloads = extract_interactive_payloads(topic['doc']['sections'].get('关联例题与解答分析', []), topic['source'])
                 search_entries.append({
                     'id': topic['id'], 'type': 'topic', 'title': topic['title'], 'summary': topic_summary(topic),
                     'grade': grade['title'], 'volume': volume['title'], 'chapter': chapter['title'],
-                    'href': f'../{grade["id"]}/{volume["code"]}/{chapter["code"]}/{topic["code"]}/index.html'
+                    'href': f'../{grade["id"]}/{volume["code"]}/{chapter["code"]}/{topic["code"]}/index.html',
+                    'exampleText': normalize_plain_text('\n'.join(example_lines)),
+                    'keywords': collect_keywords(example_payloads),
                 })
 
 (CSS_DIR / 'main.css').write_text('''
@@ -728,6 +790,18 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 .reader-tree__topic-list { display: grid; gap: 10px; padding: 0; margin: 0; list-style: none; }
 .reader-tree__drawer-toggle { display: none; }
 .reader-sidebar__backdrop { display: none; }
+.interactive-widget { margin-top: 16px; padding: 18px; border-radius: 18px; border: 1px solid rgba(0,113,227,0.18); background: rgba(255,255,255,0.82); min-height: 120px; }
+.interactive-widget h3 { margin: 0 0 10px; font-size: 1rem; }
+.interactive-widget p { margin: 0 0 12px; line-height: 1.65; color: var(--color-text-secondary); }
+.interactive-widget__steps { margin: 0 0 12px; padding-left: 1.2rem; }
+.interactive-widget__steps li { margin-bottom: 8px; }
+.interactive-widget__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+.interactive-widget__hint { padding: 10px 12px; border-radius: 12px; background: rgba(0,0,0,0.04); color: var(--color-text-secondary); }
+.interactive-widget__form { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.interactive-widget__input { min-width: 180px; min-height: 40px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--color-border-subtle); font: inherit; }
+.interactive-widget__feedback { min-height: 24px; color: var(--color-text-secondary); }
+.interactive-widget__feedback.is-correct { color: #157347; }
+.interactive-widget__feedback.is-wrong { color: #b42318; }
 .flipbook-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
 .flipbook-counter { color: var(--color-text-tertiary); font-size: 14px; }
 .flipbook-desktop { display: block; }
@@ -887,6 +961,59 @@ window.addEventListener('DOMContentLoaded', () => {
 });
 ''', encoding='utf-8')
 
+(JS_DIR / 'interactive.js').write_text('''
+window.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('script[data-interactive-payload]').forEach((script) => {
+    const interactiveId = script.getAttribute('data-interactive-payload') || '';
+    const mount = document.querySelector(`[data-interactive-id="${interactiveId}"]`);
+    if (!mount) return;
+    let payload = null;
+    try {
+      payload = JSON.parse(script.textContent || '{}');
+    } catch (error) {
+      return;
+    }
+    const normalizedAnswers = (payload.acceptedAnswers || []).map((item) => String(item).trim().toLowerCase());
+    let stepIndex = 0;
+    let hintVisible = false;
+    const render = (feedback = '') => {
+      const revealedSteps = (payload.steps || []).slice(0, stepIndex).map((step) => `<li>${step}</li>`).join('');
+      mount.innerHTML = `
+        <h3>互动练习</h3>
+        <p>${payload.prompt || ''}</p>
+        <div class="interactive-widget__actions">
+          <button class="btn btn--secondary" type="button" data-interactive-reveal>${stepIndex >= (payload.steps || []).length ? '已全部展开' : '下一步提示'}</button>
+          <button class="btn btn--secondary" type="button" data-interactive-hint>${hintVisible ? '隐藏提示' : '查看提示'}</button>
+        </div>
+        <ol class="interactive-widget__steps">${revealedSteps}</ol>
+        ${hintVisible ? `<div class="interactive-widget__hint">${payload.hint || ''}</div>` : ''}
+        <div class="interactive-widget__form">
+          <input class="interactive-widget__input" type="text" placeholder="${payload.answerPrompt || '输入答案'}" data-interactive-input />
+          <button class="btn btn--primary" type="button" data-interactive-check>校验答案</button>
+        </div>
+        <div class="interactive-widget__feedback">${feedback}</div>
+      `;
+      mount.querySelector('[data-interactive-reveal]')?.addEventListener('click', () => {
+        stepIndex = Math.min(stepIndex + 1, (payload.steps || []).length);
+        render();
+      });
+      mount.querySelector('[data-interactive-hint]')?.addEventListener('click', () => {
+        hintVisible = !hintVisible;
+        render();
+      });
+      mount.querySelector('[data-interactive-check]')?.addEventListener('click', () => {
+        const input = mount.querySelector('[data-interactive-input]');
+        const answer = String(input?.value || '').trim().toLowerCase();
+        const hit = normalizedAnswers.includes(answer);
+        const message = hit ? '答案正确，可以继续查看完整步骤。' : '答案未命中，可结合提示与分步解答继续尝试。';
+        render(`<span class="${hit ? 'interactive-widget__feedback is-correct' : 'interactive-widget__feedback is-wrong'}">${message}</span>`);
+      });
+    };
+    render();
+  });
+});
+''', encoding='utf-8')
+
 (JS_DIR / 'search.js').write_text('''
 window.addEventListener('DOMContentLoaded', async () => {
   const form = document.querySelector('[data-search-form]');
@@ -906,7 +1033,11 @@ window.addEventListener('DOMContentLoaded', async () => {
       results.innerHTML = '<p class="search-empty">未找到匹配内容。</p>';
       return;
     }
-    results.innerHTML = items.map((item) => `\n<article class="card">\n  <div class="page-tag">${item.type === 'chapter' ? '章节' : '知识点'} · ${item.grade} · ${item.volume || ''}</div>\n  <h2><a href="${item.href}">${item.title}</a></h2>\n  <p>${item.summary || ''}</p>\n</article>`).join('');
+    results.innerHTML = items.map((item) => {
+      const keywords = Array.isArray(item.keywords) && item.keywords.length ? `<p class="search-empty">关键词：${item.keywords.slice(0, 4).join(' / ')}</p>` : '';
+      const exampleText = item.exampleText ? `<p>${item.exampleText}</p>` : '';
+      return `\n<article class="card">\n  <div class="page-tag">${item.type === 'chapter' ? '章节' : '知识点'} · ${item.grade} · ${item.volume || ''}</div>\n  <h2><a href="${item.href}">${item.title}</a></h2>\n  <p>${item.summary || ''}</p>\n  ${exampleText}\n  ${keywords}\n</article>`;
+    }).join('');
   };
   const run = () => {
     const keyword = input.value.trim().toLowerCase();
@@ -914,7 +1045,7 @@ window.addEventListener('DOMContentLoaded', async () => {
       render(entries.slice(0, 16));
       return;
     }
-    const matches = entries.filter((item) => [item.title, item.summary || '', item.chapter || '', item.grade || '', item.volume || ''].join(' ').toLowerCase().includes(keyword));
+    const matches = entries.filter((item) => [item.title, item.summary || '', item.chapter || '', item.grade || '', item.volume || '', item.exampleText || '', ...(item.keywords || [])].join(' ').toLowerCase().includes(keyword));
     render(matches.slice(0, 60));
   };
   form.addEventListener('submit', (event) => { event.preventDefault(); run(); });
@@ -1059,6 +1190,10 @@ for grade in site['grades']:
                 summary_html = markdown_fragment_to_html(combo, chapter['flipbook_output'], topic['source'])
                 if '几何示意图' in tsections:
                     summary_html += markdown_fragment_to_html(tsections.get('几何示意图', []), chapter['flipbook_output'], topic['source'])
+                example_html = ''
+                example_interactives: List[dict] = []
+                if '关联例题与解答分析' in tsections:
+                    example_html, example_interactives, _, _ = render_interactive_section(tsections.get('关联例题与解答分析', []), chapter['flipbook_output'], topic['source'])
                 topic_specs = [{
                     'label': topic['title'],
                     'sectionType': 'topic-summary',
@@ -1074,7 +1209,8 @@ for grade in site['grades']:
                     topic_specs.append({
                         'label': topic['title'] + ' · 示例',
                         'sectionType': 'topic-example',
-                        'html': f'<div class="page-tag">例题解析</div><h2>{html.escape(topic["title"])}' + f'</h2>{markdown_fragment_to_html(tsections.get("关联例题与解答分析", []), chapter["flipbook_output"], topic["source"])}'
+                        'html': f'<div class="page-tag">例题解析</div><h2>{html.escape(topic["title"])}' + f'</h2>{example_html}',
+                        'interactives': example_interactives,
                     })
                 topic_pages, page_no, topic_range = build_page_group(chapter['id'], page_no, topic['id'], 'topic', topic_specs)
                 topic_page_ranges[topic['id']] = topic_range
@@ -1130,13 +1266,17 @@ for grade in site['grades']:
   </section>
 </main>
 '''
-            write_page(chapter['flipbook_output'], page_shell(chapter['flipbook_output'], chapter['title'] + ' Flipbook', flipbook_body, page_class='reader-page', extra_scripts=[JS_DIR / 'reader.js']))
+            flipbook_scripts = [JS_DIR / 'reader.js']
+            if any(page.get('interactives') for page in pages):
+                flipbook_scripts.append(JS_DIR / 'interactive.js')
+            write_page(chapter['flipbook_output'], page_shell(chapter['flipbook_output'], chapter['title'] + ' Flipbook', flipbook_body, page_class='reader-page', extra_scripts=flipbook_scripts))
 
             for idx, topic in enumerate(chapter['topics']):
                 prev_topic = chapter['topics'][idx - 1] if idx > 0 else None
                 next_topic = chapter['topics'][idx + 1] if idx + 1 < len(chapter['topics']) else None
                 tsections = topic['doc']['sections']
                 diagram_html = markdown_fragment_to_html(tsections.get('几何示意图', []), topic['output'], topic['source']) if '几何示意图' in tsections else ''
+                topic_example_html, topic_interactives, _, _ = render_interactive_section(tsections.get('关联例题与解答分析', []), topic['output'], topic['source']) if '关联例题与解答分析' in tsections else ('', [], '', [])
                 nav_links = []
                 if prev_topic:
                     nav_links.append(f'<a href="{rel_href(topic["output"], prev_topic["output"])}">← 上一个：{html.escape(prev_topic["title"])}' + '</a>')
@@ -1152,11 +1292,12 @@ for grade in site['grades']:
   <section class="section-card prose"><h2>关联章节总结</h2>{markdown_fragment_to_html(tsections.get('关联章节总结', []), topic['output'], topic['source'])}</section>
   {f'<section class="section-card prose"><h2>几何示意图</h2>{diagram_html}</section>' if diagram_html else ''}
   <section class="section-card prose"><h2>详细讲解</h2>{markdown_fragment_to_html(tsections.get('详细讲解', []), topic['output'], topic['source'])}</section>
-  <section class="section-card prose example-block"><h2>关联例题与解答分析</h2>{markdown_fragment_to_html(tsections.get('关联例题与解答分析', []), topic['output'], topic['source'])}</section>
+  <section class="section-card prose example-block"><h2>关联例题与解答分析</h2>{topic_example_html}</section>
   <section class="section-card"><h2>继续学习</h2><div class="topic-nav">{''.join(nav_links)}</div></section>
 </main>
 '''
-                write_page(topic['output'], page_shell(topic['output'], topic['title'], topic_body))
+                topic_scripts = [JS_DIR / 'interactive.js'] if topic_interactives else None
+                write_page(topic['output'], page_shell(topic['output'], topic['title'], topic_body, extra_scripts=topic_scripts))
 
 (DATA_DIR / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
 (DATA_DIR / 'tree.json').write_text(json.dumps(tree, ensure_ascii=False, indent=2), encoding='utf-8')

@@ -16,7 +16,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第一章 有理数",
-    "href": "../g7/v1/c01/t01/index.html"
+    "href": "../g7/v1/c01/t01/index.html",
+    "exampleText": "示例 1 ：计算 3+5-(-2)×4 。 解答分析 ： 先算乘法： (-2)×4=-8 原式变为 3+5-(-8) 再化简为 3+5+8=10 结果： 10",
+    "keywords": []
   },
   {
     "id": "g7-v1-c01-t02",
@@ -26,7 +28,14 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第一章 有理数",
-    "href": "../g7/v1/c01/t02/index.html"
+    "href": "../g7/v1/c01/t02/index.html",
+    "exampleText": "示例 1 ：计算 3+5-(-2)×4 。 解答分析 ： 先算乘法： (-2)×4=-8 原式变为 3+5-(-8) 再化简为 3+5+8=10 结果： 10",
+    "keywords": [
+      "有理数运算",
+      "运算顺序",
+      "减去负数",
+      "数轴"
+    ]
   },
   {
     "id": "g7-v1-c01-t03",
@@ -36,7 +45,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第一章 有理数",
-    "href": "../g7/v1/c01/t03/index.html"
+    "href": "../g7/v1/c01/t03/index.html",
+    "exampleText": "示例 1 ：计算 3+5-(-2)×4 。 解答分析 ： 先算乘法： (-2)×4=-8 原式变为 3+5-(-8) 再化简为 3+5+8=10 结果： 10",
+    "keywords": []
   },
   {
     "id": "g7-v1-c01-t04",
@@ -46,7 +57,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第一章 有理数",
-    "href": "../g7/v1/c01/t04/index.html"
+    "href": "../g7/v1/c01/t04/index.html",
+    "exampleText": "示例 1 ：计算 3+5-(-2)×4 。 解答分析 ： 先算乘法： (-2)×4=-8 原式变为 3+5-(-8) 再化简为 3+5+8=10 结果： 10",
+    "keywords": []
   },
   {
     "id": "g7-v1-c01-t05",
@@ -56,7 +69,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第一章 有理数",
-    "href": "../g7/v1/c01/t05/index.html"
+    "href": "../g7/v1/c01/t05/index.html",
+    "exampleText": "示例 1 ：计算 3+5-(-2)×4 。 解答分析 ： 先算乘法： (-2)×4=-8 原式变为 3+5-(-8) 再化简为 3+5+8=10 结果： 10",
+    "keywords": []
   },
   {
     "id": "g7-v1-c02",
@@ -75,7 +90,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第二章 整式的加减",
-    "href": "../g7/v1/c02/t01/index.html"
+    "href": "../g7/v1/c02/t01/index.html",
+    "exampleText": "示例 1 ：化简 3a-2b+5a+b-(2a-3b) 。 解答分析 ： 先去括号： 3a-2b+5a+b-2a+3b 合并同类项： (3a+5a-2a)+(-2b+b+3b) 得 6a+2b",
+    "keywords": []
   },
   {
     "id": "g7-v1-c02-t02",
@@ -85,7 +102,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第二章 整式的加减",
-    "href": "../g7/v1/c02/t02/index.html"
+    "href": "../g7/v1/c02/t02/index.html",
+    "exampleText": "示例 1 ：化简 3a-2b+5a+b-(2a-3b) 。 解答分析 ： 先去括号： 3a-2b+5a+b-2a+3b 合并同类项： (3a+5a-2a)+(-2b+b+3b) 得 6a+2b",
+    "keywords": []
   },
   {
     "id": "g7-v1-c02-t03",
@@ -95,7 +114,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第二章 整式的加减",
-    "href": "../g7/v1/c02/t03/index.html"
+    "href": "../g7/v1/c02/t03/index.html",
+    "exampleText": "示例 1 ：化简 3a-2b+5a+b-(2a-3b) 。 解答分析 ： 先去括号： 3a-2b+5a+b-2a+3b 合并同类项： (3a+5a-2a)+(-2b+b+3b) 得 6a+2b",
+    "keywords": []
   },
   {
     "id": "g7-v1-c02-t04",
@@ -105,7 +126,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第二章 整式的加减",
-    "href": "../g7/v1/c02/t04/index.html"
+    "href": "../g7/v1/c02/t04/index.html",
+    "exampleText": "示例 1 ：化简 3a-2b+5a+b-(2a-3b) 。 解答分析 ： 先去括号： 3a-2b+5a+b-2a+3b 合并同类项： (3a+5a-2a)+(-2b+b+3b) 得 6a+2b",
+    "keywords": []
   },
   {
     "id": "g7-v1-c02-t05",
@@ -115,7 +138,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第二章 整式的加减",
-    "href": "../g7/v1/c02/t05/index.html"
+    "href": "../g7/v1/c02/t05/index.html",
+    "exampleText": "示例 1 ：化简 3a-2b+5a+b-(2a-3b) 。 解答分析 ： 先去括号： 3a-2b+5a+b-2a+3b 合并同类项： (3a+5a-2a)+(-2b+b+3b) 得 6a+2b",
+    "keywords": []
   },
   {
     "id": "g7-v1-c03",
@@ -134,7 +159,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第三章 一元一次方程",
-    "href": "../g7/v1/c03/t01/index.html"
+    "href": "../g7/v1/c03/t01/index.html",
+    "exampleText": "示例 1 ：解方程 3(x-2)=2x+5 。 解答分析 ： 去括号： 3x-6=2x+5 移项： 3x-2x=5+6 得 x=11 验算：左边 3(11-2)=27 ，右边 2×11+5=27 ，成立。",
+    "keywords": []
   },
   {
     "id": "g7-v1-c03-t02",
@@ -144,7 +171,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第三章 一元一次方程",
-    "href": "../g7/v1/c03/t02/index.html"
+    "href": "../g7/v1/c03/t02/index.html",
+    "exampleText": "示例 1 ：解方程 3(x-2)=2x+5 。 解答分析 ： 去括号： 3x-6=2x+5 移项： 3x-2x=5+6 得 x=11 验算：左边 3(11-2)=27 ，右边 2×11+5=27 ，成立。",
+    "keywords": []
   },
   {
     "id": "g7-v1-c03-t03",
@@ -154,7 +183,14 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第三章 一元一次方程",
-    "href": "../g7/v1/c03/t03/index.html"
+    "href": "../g7/v1/c03/t03/index.html",
+    "exampleText": "示例 1 ：解方程 3(x-2)=2x+5 。 解答分析 ： 去括号： 3x-6=2x+5 移项： 3x-2x=5+6 得 x=11 验算：左边 3(11-2)=27 ，右边 2×11+5=27 ，成立。",
+    "keywords": [
+      "一元一次方程",
+      "去括号",
+      "移项",
+      "验算"
+    ]
   },
   {
     "id": "g7-v1-c03-t04",
@@ -164,7 +200,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第三章 一元一次方程",
-    "href": "../g7/v1/c03/t04/index.html"
+    "href": "../g7/v1/c03/t04/index.html",
+    "exampleText": "示例 1 ：解方程 3(x-2)=2x+5 。 解答分析 ： 去括号： 3x-6=2x+5 移项： 3x-2x=5+6 得 x=11 验算：左边 3(11-2)=27 ，右边 2×11+5=27 ，成立。",
+    "keywords": []
   },
   {
     "id": "g7-v1-c04",
@@ -183,7 +221,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第四章 几何图形初步",
-    "href": "../g7/v1/c04/t01/index.html"
+    "href": "../g7/v1/c04/t01/index.html",
+    "exampleText": "示例 1 ：已知 ∠AOB=35° ， OC 是 ∠AOB 的角平分线，求 ∠AOC 。 解答分析 ： 角平分线把原角平均分成两部分。 所以 ∠AOC=35°÷2=17.5° 若写成度分，可表示为 17°30′ 。",
+    "keywords": []
   },
   {
     "id": "g7-v1-c04-t02",
@@ -193,7 +233,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第四章 几何图形初步",
-    "href": "../g7/v1/c04/t02/index.html"
+    "href": "../g7/v1/c04/t02/index.html",
+    "exampleText": "示例 1 ：已知 ∠AOB=35° ， OC 是 ∠AOB 的角平分线，求 ∠AOC 。 解答分析 ： 角平分线把原角平均分成两部分。 所以 ∠AOC=35°÷2=17.5° 若写成度分，可表示为 17°30′ 。",
+    "keywords": []
   },
   {
     "id": "g7-v1-c04-t03",
@@ -203,7 +245,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第四章 几何图形初步",
-    "href": "../g7/v1/c04/t03/index.html"
+    "href": "../g7/v1/c04/t03/index.html",
+    "exampleText": "示例 1 ：已知 ∠AOB=35° ， OC 是 ∠AOB 的角平分线，求 ∠AOC 。 解答分析 ： 角平分线把原角平均分成两部分。 所以 ∠AOC=35°÷2=17.5° 若写成度分，可表示为 17°30′ 。",
+    "keywords": []
   },
   {
     "id": "g7-v1-c04-t04",
@@ -213,7 +257,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第四章 几何图形初步",
-    "href": "../g7/v1/c04/t04/index.html"
+    "href": "../g7/v1/c04/t04/index.html",
+    "exampleText": "示例 1 ：已知 ∠AOB=35° ， OC 是 ∠AOB 的角平分线，求 ∠AOC 。 解答分析 ： 角平分线把原角平均分成两部分。 所以 ∠AOC=35°÷2=17.5° 若写成度分，可表示为 17°30′ 。",
+    "keywords": []
   },
   {
     "id": "g7-v1-c04-t05",
@@ -223,7 +269,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级上册 Flipbooks",
     "chapter": "第四章 几何图形初步",
-    "href": "../g7/v1/c04/t05/index.html"
+    "href": "../g7/v1/c04/t05/index.html",
+    "exampleText": "示例 1 ：已知 ∠AOB=35° ， OC 是 ∠AOB 的角平分线，求 ∠AOC 。 解答分析 ： 角平分线把原角平均分成两部分。 所以 ∠AOC=35°÷2=17.5° 若写成度分，可表示为 17°30′ 。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c01",
@@ -242,7 +290,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第五章 相交线与平行线",
-    "href": "../g7/v2/c01/t01/index.html"
+    "href": "../g7/v2/c01/t01/index.html",
+    "exampleText": "示例 1 ：两条平行线被一条直线所截，若一个同位角是 68° ，求对应的另一个同位角。 解答分析 ： 平行线的性质：同位角相等。 所以另一个同位角也是 68° 。 这类题的关键是先判断角之间的关系，再应用性质。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c01-t02",
@@ -252,7 +302,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第五章 相交线与平行线",
-    "href": "../g7/v2/c01/t02/index.html"
+    "href": "../g7/v2/c01/t02/index.html",
+    "exampleText": "示例 1 ：两条平行线被一条直线所截，若一个同位角是 68° ，求对应的另一个同位角。 解答分析 ： 平行线的性质：同位角相等。 所以另一个同位角也是 68° 。 这类题的关键是先判断角之间的关系，再应用性质。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c01-t03",
@@ -262,7 +314,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第五章 相交线与平行线",
-    "href": "../g7/v2/c01/t03/index.html"
+    "href": "../g7/v2/c01/t03/index.html",
+    "exampleText": "示例 1 ：两条平行线被一条直线所截，若一个同位角是 68° ，求对应的另一个同位角。 解答分析 ： 平行线的性质：同位角相等。 所以另一个同位角也是 68° 。 这类题的关键是先判断角之间的关系，再应用性质。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c01-t04",
@@ -272,7 +326,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第五章 相交线与平行线",
-    "href": "../g7/v2/c01/t04/index.html"
+    "href": "../g7/v2/c01/t04/index.html",
+    "exampleText": "示例 1 ：两条平行线被一条直线所截，若一个同位角是 68° ，求对应的另一个同位角。 解答分析 ： 平行线的性质：同位角相等。 所以另一个同位角也是 68° 。 这类题的关键是先判断角之间的关系，再应用性质。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c01-t05",
@@ -282,7 +338,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第五章 相交线与平行线",
-    "href": "../g7/v2/c01/t05/index.html"
+    "href": "../g7/v2/c01/t05/index.html",
+    "exampleText": "示例 1 ：两条平行线被一条直线所截，若一个同位角是 68° ，求对应的另一个同位角。 解答分析 ： 平行线的性质：同位角相等。 所以另一个同位角也是 68° 。 这类题的关键是先判断角之间的关系，再应用性质。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c02",
@@ -301,7 +359,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第六章 实数",
-    "href": "../g7/v2/c02/t01/index.html"
+    "href": "../g7/v2/c02/t01/index.html",
+    "exampleText": "示例 1 ：求 √49 与 ∛(-8) 的值。 解答分析 ： √49=7 ∛(-8)=-2 一个是平方根运算，一个是立方根运算，要注意符号差异。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c02-t02",
@@ -311,7 +371,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第六章 实数",
-    "href": "../g7/v2/c02/t02/index.html"
+    "href": "../g7/v2/c02/t02/index.html",
+    "exampleText": "示例 1 ：求 √49 与 ∛(-8) 的值。 解答分析 ： √49=7 ∛(-8)=-2 一个是平方根运算，一个是立方根运算，要注意符号差异。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c02-t03",
@@ -321,7 +383,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第六章 实数",
-    "href": "../g7/v2/c02/t03/index.html"
+    "href": "../g7/v2/c02/t03/index.html",
+    "exampleText": "示例 1 ：求 √49 与 ∛(-8) 的值。 解答分析 ： √49=7 ∛(-8)=-2 一个是平方根运算，一个是立方根运算，要注意符号差异。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c02-t04",
@@ -331,7 +395,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第六章 实数",
-    "href": "../g7/v2/c02/t04/index.html"
+    "href": "../g7/v2/c02/t04/index.html",
+    "exampleText": "示例 1 ：求 √49 与 ∛(-8) 的值。 解答分析 ： √49=7 ∛(-8)=-2 一个是平方根运算，一个是立方根运算，要注意符号差异。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c03",
@@ -350,7 +416,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第七章 平面直角坐标系",
-    "href": "../g7/v2/c03/t01/index.html"
+    "href": "../g7/v2/c03/t01/index.html",
+    "exampleText": "示例 1 ：点 A(-2,4) 位于第几象限？ 解答分析 ： 横坐标 2<0 ，纵坐标 4>0 横负纵正，对应第二象限。 结果：点 A 在第二象限。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c03-t02",
@@ -360,7 +428,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第七章 平面直角坐标系",
-    "href": "../g7/v2/c03/t02/index.html"
+    "href": "../g7/v2/c03/t02/index.html",
+    "exampleText": "示例 1 ：点 A(-2,4) 位于第几象限？ 解答分析 ： 横坐标 2<0 ，纵坐标 4>0 横负纵正，对应第二象限。 结果：点 A 在第二象限。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c03-t03",
@@ -370,7 +440,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第七章 平面直角坐标系",
-    "href": "../g7/v2/c03/t03/index.html"
+    "href": "../g7/v2/c03/t03/index.html",
+    "exampleText": "示例 1 ：点 A(-2,4) 位于第几象限？ 解答分析 ： 横坐标 2<0 ，纵坐标 4>0 横负纵正，对应第二象限。 结果：点 A 在第二象限。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c03-t04",
@@ -380,7 +452,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第七章 平面直角坐标系",
-    "href": "../g7/v2/c03/t04/index.html"
+    "href": "../g7/v2/c03/t04/index.html",
+    "exampleText": "示例 1 ：点 A(-2,4) 位于第几象限？ 解答分析 ： 横坐标 2<0 ，纵坐标 4>0 横负纵正，对应第二象限。 结果：点 A 在第二象限。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c04",
@@ -399,7 +473,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第八章 二元一次方程组",
-    "href": "../g7/v2/c04/t01/index.html"
+    "href": "../g7/v2/c04/t01/index.html",
+    "exampleText": "示例 1 ：解方程组 x+y=10 ， x-y=2 。 解答分析 ： 两式相加： 2x=12 ，得 x=6 代入 x+y=10 ，得 y=4 所以方程组的解是 x=6，y=4",
+    "keywords": []
   },
   {
     "id": "g7-v2-c04-t02",
@@ -409,7 +485,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第八章 二元一次方程组",
-    "href": "../g7/v2/c04/t02/index.html"
+    "href": "../g7/v2/c04/t02/index.html",
+    "exampleText": "示例 1 ：解方程组 x+y=10 ， x-y=2 。 解答分析 ： 两式相加： 2x=12 ，得 x=6 代入 x+y=10 ，得 y=4 所以方程组的解是 x=6，y=4",
+    "keywords": []
   },
   {
     "id": "g7-v2-c04-t03",
@@ -419,7 +497,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第八章 二元一次方程组",
-    "href": "../g7/v2/c04/t03/index.html"
+    "href": "../g7/v2/c04/t03/index.html",
+    "exampleText": "示例 1 ：解方程组 x+y=10 ， x-y=2 。 解答分析 ： 两式相加： 2x=12 ，得 x=6 代入 x+y=10 ，得 y=4 所以方程组的解是 x=6，y=4",
+    "keywords": []
   },
   {
     "id": "g7-v2-c04-t04",
@@ -429,7 +509,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第八章 二元一次方程组",
-    "href": "../g7/v2/c04/t04/index.html"
+    "href": "../g7/v2/c04/t04/index.html",
+    "exampleText": "示例 1 ：解方程组 x+y=10 ， x-y=2 。 解答分析 ： 两式相加： 2x=12 ，得 x=6 代入 x+y=10 ，得 y=4 所以方程组的解是 x=6，y=4",
+    "keywords": []
   },
   {
     "id": "g7-v2-c04-t05",
@@ -439,7 +521,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第八章 二元一次方程组",
-    "href": "../g7/v2/c04/t05/index.html"
+    "href": "../g7/v2/c04/t05/index.html",
+    "exampleText": "示例 1 ：解方程组 x+y=10 ， x-y=2 。 解答分析 ： 两式相加： 2x=12 ，得 x=6 代入 x+y=10 ，得 y=4 所以方程组的解是 x=6，y=4",
+    "keywords": []
   },
   {
     "id": "g7-v2-c05",
@@ -458,7 +542,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第九章 不等式与不等式组",
-    "href": "../g7/v2/c05/t01/index.html"
+    "href": "../g7/v2/c05/t01/index.html",
+    "exampleText": "示例 1 ：解不等式 2x-3>5 。 解答分析 ： 移项得 2x>8 两边同时除以 2 ，得 x>4 解集为 x>4",
+    "keywords": []
   },
   {
     "id": "g7-v2-c05-t02",
@@ -468,7 +554,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第九章 不等式与不等式组",
-    "href": "../g7/v2/c05/t02/index.html"
+    "href": "../g7/v2/c05/t02/index.html",
+    "exampleText": "示例 1 ：解不等式 2x-3>5 。 解答分析 ： 移项得 2x>8 两边同时除以 2 ，得 x>4 解集为 x>4",
+    "keywords": []
   },
   {
     "id": "g7-v2-c05-t03",
@@ -478,7 +566,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第九章 不等式与不等式组",
-    "href": "../g7/v2/c05/t03/index.html"
+    "href": "../g7/v2/c05/t03/index.html",
+    "exampleText": "示例 1 ：解不等式 2x-3>5 。 解答分析 ： 移项得 2x>8 两边同时除以 2 ，得 x>4 解集为 x>4",
+    "keywords": []
   },
   {
     "id": "g7-v2-c05-t04",
@@ -488,7 +578,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第九章 不等式与不等式组",
-    "href": "../g7/v2/c05/t04/index.html"
+    "href": "../g7/v2/c05/t04/index.html",
+    "exampleText": "示例 1 ：解不等式 2x-3>5 。 解答分析 ： 移项得 2x>8 两边同时除以 2 ，得 x>4 解集为 x>4",
+    "keywords": []
   },
   {
     "id": "g7-v2-c05-t05",
@@ -498,7 +590,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第九章 不等式与不等式组",
-    "href": "../g7/v2/c05/t05/index.html"
+    "href": "../g7/v2/c05/t05/index.html",
+    "exampleText": "示例 1 ：解不等式 2x-3>5 。 解答分析 ： 移项得 2x>8 两边同时除以 2 ，得 x>4 解集为 x>4",
+    "keywords": []
   },
   {
     "id": "g7-v2-c06",
@@ -517,7 +611,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第十章 数据的收集、整理与描述",
-    "href": "../g7/v2/c06/t01/index.html"
+    "href": "../g7/v2/c06/t01/index.html",
+    "exampleText": "示例 1 ：某班 40 名学生中有 10 人喜欢篮球，求喜欢篮球的人数所占百分比。 解答分析 ： 百分比 =10÷40=0.25 化成百分数为 25% 说明：喜欢篮球的学生占全班的四分之一。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c06-t02",
@@ -527,7 +623,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第十章 数据的收集、整理与描述",
-    "href": "../g7/v2/c06/t02/index.html"
+    "href": "../g7/v2/c06/t02/index.html",
+    "exampleText": "示例 1 ：某班 40 名学生中有 10 人喜欢篮球，求喜欢篮球的人数所占百分比。 解答分析 ： 百分比 =10÷40=0.25 化成百分数为 25% 说明：喜欢篮球的学生占全班的四分之一。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c06-t03",
@@ -537,7 +635,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第十章 数据的收集、整理与描述",
-    "href": "../g7/v2/c06/t03/index.html"
+    "href": "../g7/v2/c06/t03/index.html",
+    "exampleText": "示例 1 ：某班 40 名学生中有 10 人喜欢篮球，求喜欢篮球的人数所占百分比。 解答分析 ： 百分比 =10÷40=0.25 化成百分数为 25% 说明：喜欢篮球的学生占全班的四分之一。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c06-t04",
@@ -547,7 +647,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第十章 数据的收集、整理与描述",
-    "href": "../g7/v2/c06/t04/index.html"
+    "href": "../g7/v2/c06/t04/index.html",
+    "exampleText": "示例 1 ：某班 40 名学生中有 10 人喜欢篮球，求喜欢篮球的人数所占百分比。 解答分析 ： 百分比 =10÷40=0.25 化成百分数为 25% 说明：喜欢篮球的学生占全班的四分之一。",
+    "keywords": []
   },
   {
     "id": "g7-v2-c06-t05",
@@ -557,7 +659,9 @@
     "grade": "七年级 Flipbooks",
     "volume": "七年级下册 Flipbooks",
     "chapter": "第十章 数据的收集、整理与描述",
-    "href": "../g7/v2/c06/t05/index.html"
+    "href": "../g7/v2/c06/t05/index.html",
+    "exampleText": "示例 1 ：某班 40 名学生中有 10 人喜欢篮球，求喜欢篮球的人数所占百分比。 解答分析 ： 百分比 =10÷40=0.25 化成百分数为 25% 说明：喜欢篮球的学生占全班的四分之一。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c01",
@@ -576,7 +680,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十一章 三角形",
-    "href": "../g8/v1/c01/t01/index.html"
+    "href": "../g8/v1/c01/t01/index.html",
+    "exampleText": "示例 1 ：在三角形中，已知两个内角分别为 50° 和 65° ，求第三个内角。 解答分析 ： 三角形内角和为 180° 第三个角 =180°-50°-65°=65° 所以该三角形还是等腰三角形。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c01-t02",
@@ -586,7 +692,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十一章 三角形",
-    "href": "../g8/v1/c01/t02/index.html"
+    "href": "../g8/v1/c01/t02/index.html",
+    "exampleText": "示例 1 ：在三角形中，已知两个内角分别为 50° 和 65° ，求第三个内角。 解答分析 ： 三角形内角和为 180° 第三个角 =180°-50°-65°=65° 所以该三角形还是等腰三角形。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c01-t03",
@@ -596,7 +704,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十一章 三角形",
-    "href": "../g8/v1/c01/t03/index.html"
+    "href": "../g8/v1/c01/t03/index.html",
+    "exampleText": "示例 1 ：在三角形中，已知两个内角分别为 50° 和 65° ，求第三个内角。 解答分析 ： 三角形内角和为 180° 第三个角 =180°-50°-65°=65° 所以该三角形还是等腰三角形。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c01-t04",
@@ -606,7 +716,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十一章 三角形",
-    "href": "../g8/v1/c01/t04/index.html"
+    "href": "../g8/v1/c01/t04/index.html",
+    "exampleText": "示例 1 ：在三角形中，已知两个内角分别为 50° 和 65° ，求第三个内角。 解答分析 ： 三角形内角和为 180° 第三个角 =180°-50°-65°=65° 所以该三角形还是等腰三角形。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c02",
@@ -625,7 +737,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十二章 全等三角形",
-    "href": "../g8/v1/c02/t01/index.html"
+    "href": "../g8/v1/c02/t01/index.html",
+    "exampleText": "示例 1 ：若 AB=DE ， ∠A=∠D ， AC=DF ，则 △ABC 与 △DEF 能否全等？ 解答分析 ： 已知两边及其夹角分别相等。 满足 SAS 判定。 所以 △ABC≌△DEF 。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c02-t02",
@@ -635,7 +749,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十二章 全等三角形",
-    "href": "../g8/v1/c02/t02/index.html"
+    "href": "../g8/v1/c02/t02/index.html",
+    "exampleText": "示例 1 ：若 AB=DE ， ∠A=∠D ， AC=DF ，则 △ABC 与 △DEF 能否全等？ 解答分析 ： 已知两边及其夹角分别相等。 满足 SAS 判定。 所以 △ABC≌△DEF 。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c02-t03",
@@ -645,7 +761,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十二章 全等三角形",
-    "href": "../g8/v1/c02/t03/index.html"
+    "href": "../g8/v1/c02/t03/index.html",
+    "exampleText": "示例 1 ：若 AB=DE ， ∠A=∠D ， AC=DF ，则 △ABC 与 △DEF 能否全等？ 解答分析 ： 已知两边及其夹角分别相等。 满足 SAS 判定。 所以 △ABC≌△DEF 。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c02-t04",
@@ -655,7 +773,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十二章 全等三角形",
-    "href": "../g8/v1/c02/t04/index.html"
+    "href": "../g8/v1/c02/t04/index.html",
+    "exampleText": "示例 1 ：若 AB=DE ， ∠A=∠D ， AC=DF ，则 △ABC 与 △DEF 能否全等？ 解答分析 ： 已知两边及其夹角分别相等。 满足 SAS 判定。 所以 △ABC≌△DEF 。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c02-t05",
@@ -665,7 +785,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十二章 全等三角形",
-    "href": "../g8/v1/c02/t05/index.html"
+    "href": "../g8/v1/c02/t05/index.html",
+    "exampleText": "示例 1 ：若 AB=DE ， ∠A=∠D ， AC=DF ，则 △ABC 与 △DEF 能否全等？ 解答分析 ： 已知两边及其夹角分别相等。 满足 SAS 判定。 所以 △ABC≌△DEF 。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c03",
@@ -684,7 +806,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十三章 轴对称",
-    "href": "../g8/v1/c03/t01/index.html"
+    "href": "../g8/v1/c03/t01/index.html",
+    "exampleText": "示例 1 ：已知 AB=AC ，则在 △ABC 中， ∠B 与 ∠C 有什么关系？ 解答分析 ： 这是等腰三角形。 等腰三角形两底角相等。 所以 ∠B=∠C 。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c03-t02",
@@ -694,7 +818,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十三章 轴对称",
-    "href": "../g8/v1/c03/t02/index.html"
+    "href": "../g8/v1/c03/t02/index.html",
+    "exampleText": "示例 1 ：已知 AB=AC ，则在 △ABC 中， ∠B 与 ∠C 有什么关系？ 解答分析 ： 这是等腰三角形。 等腰三角形两底角相等。 所以 ∠B=∠C 。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c03-t03",
@@ -704,7 +830,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十三章 轴对称",
-    "href": "../g8/v1/c03/t03/index.html"
+    "href": "../g8/v1/c03/t03/index.html",
+    "exampleText": "示例 1 ：已知 AB=AC ，则在 △ABC 中， ∠B 与 ∠C 有什么关系？ 解答分析 ： 这是等腰三角形。 等腰三角形两底角相等。 所以 ∠B=∠C 。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c03-t04",
@@ -714,7 +842,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十三章 轴对称",
-    "href": "../g8/v1/c03/t04/index.html"
+    "href": "../g8/v1/c03/t04/index.html",
+    "exampleText": "示例 1 ：已知 AB=AC ，则在 △ABC 中， ∠B 与 ∠C 有什么关系？ 解答分析 ： 这是等腰三角形。 等腰三角形两底角相等。 所以 ∠B=∠C 。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c03-t05",
@@ -724,7 +854,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十三章 轴对称",
-    "href": "../g8/v1/c03/t05/index.html"
+    "href": "../g8/v1/c03/t05/index.html",
+    "exampleText": "示例 1 ：已知 AB=AC ，则在 △ABC 中， ∠B 与 ∠C 有什么关系？ 解答分析 ： 这是等腰三角形。 等腰三角形两底角相等。 所以 ∠B=∠C 。",
+    "keywords": []
   },
   {
     "id": "g8-v1-c04",
@@ -743,7 +875,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十四章 整式的乘法与因式分解",
-    "href": "../g8/v1/c04/t01/index.html"
+    "href": "../g8/v1/c04/t01/index.html",
+    "exampleText": "示例 1 ：分解因式 x²-9 。 解答分析 ： 识别为平方差： x²-3² 按公式 a²-b²=(a+b)(a-b) 得 x²-9=(x+3)(x-3)",
+    "keywords": []
   },
   {
     "id": "g8-v1-c04-t02",
@@ -753,7 +887,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十四章 整式的乘法与因式分解",
-    "href": "../g8/v1/c04/t02/index.html"
+    "href": "../g8/v1/c04/t02/index.html",
+    "exampleText": "示例 1 ：分解因式 x²-9 。 解答分析 ： 识别为平方差： x²-3² 按公式 a²-b²=(a+b)(a-b) 得 x²-9=(x+3)(x-3)",
+    "keywords": []
   },
   {
     "id": "g8-v1-c04-t03",
@@ -763,7 +899,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十四章 整式的乘法与因式分解",
-    "href": "../g8/v1/c04/t03/index.html"
+    "href": "../g8/v1/c04/t03/index.html",
+    "exampleText": "示例 1 ：分解因式 x²-9 。 解答分析 ： 识别为平方差： x²-3² 按公式 a²-b²=(a+b)(a-b) 得 x²-9=(x+3)(x-3)",
+    "keywords": []
   },
   {
     "id": "g8-v1-c04-t04",
@@ -773,7 +911,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十四章 整式的乘法与因式分解",
-    "href": "../g8/v1/c04/t04/index.html"
+    "href": "../g8/v1/c04/t04/index.html",
+    "exampleText": "示例 1 ：分解因式 x²-9 。 解答分析 ： 识别为平方差： x²-3² 按公式 a²-b²=(a+b)(a-b) 得 x²-9=(x+3)(x-3)",
+    "keywords": []
   },
   {
     "id": "g8-v1-c04-t05",
@@ -783,7 +923,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十四章 整式的乘法与因式分解",
-    "href": "../g8/v1/c04/t05/index.html"
+    "href": "../g8/v1/c04/t05/index.html",
+    "exampleText": "示例 1 ：分解因式 x²-9 。 解答分析 ： 识别为平方差： x²-3² 按公式 a²-b²=(a+b)(a-b) 得 x²-9=(x+3)(x-3)",
+    "keywords": []
   },
   {
     "id": "g8-v1-c05",
@@ -802,7 +944,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十五章 分式",
-    "href": "../g8/v1/c05/t01/index.html"
+    "href": "../g8/v1/c05/t01/index.html",
+    "exampleText": "示例 1 ：化简 \\frac{2x}{x²-1}÷\\frac{x}{x+1} 。 解答分析 ： 先把除法改写为乘法： \\frac{2x}{(x-1)(x+1)}×\\frac{x+1}{x} 约去 x 与 x+1 得 \\frac{2}{x-1} 条件： x≠-1,0,1",
+    "keywords": []
   },
   {
     "id": "g8-v1-c05-t02",
@@ -812,7 +956,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十五章 分式",
-    "href": "../g8/v1/c05/t02/index.html"
+    "href": "../g8/v1/c05/t02/index.html",
+    "exampleText": "示例 1 ：化简 \\frac{2x}{x²-1}÷\\frac{x}{x+1} 。 解答分析 ： 先把除法改写为乘法： \\frac{2x}{(x-1)(x+1)}×\\frac{x+1}{x} 约去 x 与 x+1 得 \\frac{2}{x-1} 条件： x≠-1,0,1",
+    "keywords": []
   },
   {
     "id": "g8-v1-c05-t03",
@@ -822,7 +968,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十五章 分式",
-    "href": "../g8/v1/c05/t03/index.html"
+    "href": "../g8/v1/c05/t03/index.html",
+    "exampleText": "示例 1 ：化简 \\frac{2x}{x²-1}÷\\frac{x}{x+1} 。 解答分析 ： 先把除法改写为乘法： \\frac{2x}{(x-1)(x+1)}×\\frac{x+1}{x} 约去 x 与 x+1 得 \\frac{2}{x-1} 条件： x≠-1,0,1",
+    "keywords": []
   },
   {
     "id": "g8-v1-c05-t04",
@@ -832,7 +980,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十五章 分式",
-    "href": "../g8/v1/c05/t04/index.html"
+    "href": "../g8/v1/c05/t04/index.html",
+    "exampleText": "示例 1 ：化简 \\frac{2x}{x²-1}÷\\frac{x}{x+1} 。 解答分析 ： 先把除法改写为乘法： \\frac{2x}{(x-1)(x+1)}×\\frac{x+1}{x} 约去 x 与 x+1 得 \\frac{2}{x-1} 条件： x≠-1,0,1",
+    "keywords": []
   },
   {
     "id": "g8-v1-c05-t05",
@@ -842,7 +992,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级上册 Flipbooks",
     "chapter": "第十五章 分式",
-    "href": "../g8/v1/c05/t05/index.html"
+    "href": "../g8/v1/c05/t05/index.html",
+    "exampleText": "示例 1 ：化简 \\frac{2x}{x²-1}÷\\frac{x}{x+1} 。 解答分析 ： 先把除法改写为乘法： \\frac{2x}{(x-1)(x+1)}×\\frac{x+1}{x} 约去 x 与 x+1 得 \\frac{2}{x-1} 条件： x≠-1,0,1",
+    "keywords": []
   },
   {
     "id": "g8-v2-c01",
@@ -861,7 +1013,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十六章 二次根式",
-    "href": "../g8/v2/c01/t01/index.html"
+    "href": "../g8/v2/c01/t01/index.html",
+    "exampleText": "示例 1 ：化简 √50-2√8 。 解答分析 ： √50=√(25×2)=5√2 √8=√(4×2)=2√2 ，所以 2√8=4√2 原式 =5√2-4√2=√2",
+    "keywords": []
   },
   {
     "id": "g8-v2-c01-t02",
@@ -871,7 +1025,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十六章 二次根式",
-    "href": "../g8/v2/c01/t02/index.html"
+    "href": "../g8/v2/c01/t02/index.html",
+    "exampleText": "示例 1 ：化简 √50-2√8 。 解答分析 ： √50=√(25×2)=5√2 √8=√(4×2)=2√2 ，所以 2√8=4√2 原式 =5√2-4√2=√2",
+    "keywords": []
   },
   {
     "id": "g8-v2-c01-t03",
@@ -881,7 +1037,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十六章 二次根式",
-    "href": "../g8/v2/c01/t03/index.html"
+    "href": "../g8/v2/c01/t03/index.html",
+    "exampleText": "示例 1 ：化简 √50-2√8 。 解答分析 ： √50=√(25×2)=5√2 √8=√(4×2)=2√2 ，所以 2√8=4√2 原式 =5√2-4√2=√2",
+    "keywords": []
   },
   {
     "id": "g8-v2-c01-t04",
@@ -891,7 +1049,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十六章 二次根式",
-    "href": "../g8/v2/c01/t04/index.html"
+    "href": "../g8/v2/c01/t04/index.html",
+    "exampleText": "示例 1 ：化简 √50-2√8 。 解答分析 ： √50=√(25×2)=5√2 √8=√(4×2)=2√2 ，所以 2√8=4√2 原式 =5√2-4√2=√2",
+    "keywords": []
   },
   {
     "id": "g8-v2-c02",
@@ -910,7 +1070,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十七章 勾股定理",
-    "href": "../g8/v2/c02/t01/index.html"
+    "href": "../g8/v2/c02/t01/index.html",
+    "exampleText": "示例 1 ：直角三角形两直角边长为 6 和 8 ，求斜边长。 解答分析 ： 由勾股定理： c²=6²+8²=36+64=100 c=10 所以斜边长为 10 。",
+    "keywords": []
   },
   {
     "id": "g8-v2-c02-t02",
@@ -920,7 +1082,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十七章 勾股定理",
-    "href": "../g8/v2/c02/t02/index.html"
+    "href": "../g8/v2/c02/t02/index.html",
+    "exampleText": "示例 1 ：直角三角形两直角边长为 6 和 8 ，求斜边长。 解答分析 ： 由勾股定理： c²=6²+8²=36+64=100 c=10 所以斜边长为 10 。",
+    "keywords": []
   },
   {
     "id": "g8-v2-c02-t03",
@@ -930,7 +1094,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十七章 勾股定理",
-    "href": "../g8/v2/c02/t03/index.html"
+    "href": "../g8/v2/c02/t03/index.html",
+    "exampleText": "示例 1 ：直角三角形两直角边长为 6 和 8 ，求斜边长。 解答分析 ： 由勾股定理： c²=6²+8²=36+64=100 c=10 所以斜边长为 10 。",
+    "keywords": []
   },
   {
     "id": "g8-v2-c02-t04",
@@ -940,7 +1106,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十七章 勾股定理",
-    "href": "../g8/v2/c02/t04/index.html"
+    "href": "../g8/v2/c02/t04/index.html",
+    "exampleText": "示例 1 ：直角三角形两直角边长为 6 和 8 ，求斜边长。 解答分析 ： 由勾股定理： c²=6²+8²=36+64=100 c=10 所以斜边长为 10 。",
+    "keywords": []
   },
   {
     "id": "g8-v2-c03",
@@ -959,7 +1127,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十八章 平行四边形",
-    "href": "../g8/v2/c03/t01/index.html"
+    "href": "../g8/v2/c03/t01/index.html",
+    "exampleText": "示例 1 ：在平行四边形 ABCD 中，已知 ∠A=70° ，求 ∠C 与 ∠B 。 解答分析 ： 平行四边形对角相等，所以 ∠C=70° 邻角互补，所以 ∠B=180°-70°=110° 结果： ∠C=70°，∠B=110°",
+    "keywords": []
   },
   {
     "id": "g8-v2-c03-t02",
@@ -969,7 +1139,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十八章 平行四边形",
-    "href": "../g8/v2/c03/t02/index.html"
+    "href": "../g8/v2/c03/t02/index.html",
+    "exampleText": "示例 1 ：在平行四边形 ABCD 中，已知 ∠A=70° ，求 ∠C 与 ∠B 。 解答分析 ： 平行四边形对角相等，所以 ∠C=70° 邻角互补，所以 ∠B=180°-70°=110° 结果： ∠C=70°，∠B=110°",
+    "keywords": []
   },
   {
     "id": "g8-v2-c03-t03",
@@ -979,7 +1151,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十八章 平行四边形",
-    "href": "../g8/v2/c03/t03/index.html"
+    "href": "../g8/v2/c03/t03/index.html",
+    "exampleText": "示例 1 ：在平行四边形 ABCD 中，已知 ∠A=70° ，求 ∠C 与 ∠B 。 解答分析 ： 平行四边形对角相等，所以 ∠C=70° 邻角互补，所以 ∠B=180°-70°=110° 结果： ∠C=70°，∠B=110°",
+    "keywords": []
   },
   {
     "id": "g8-v2-c03-t04",
@@ -989,7 +1163,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十八章 平行四边形",
-    "href": "../g8/v2/c03/t04/index.html"
+    "href": "../g8/v2/c03/t04/index.html",
+    "exampleText": "示例 1 ：在平行四边形 ABCD 中，已知 ∠A=70° ，求 ∠C 与 ∠B 。 解答分析 ： 平行四边形对角相等，所以 ∠C=70° 邻角互补，所以 ∠B=180°-70°=110° 结果： ∠C=70°，∠B=110°",
+    "keywords": []
   },
   {
     "id": "g8-v2-c03-t05",
@@ -999,7 +1175,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十八章 平行四边形",
-    "href": "../g8/v2/c03/t05/index.html"
+    "href": "../g8/v2/c03/t05/index.html",
+    "exampleText": "示例 1 ：在平行四边形 ABCD 中，已知 ∠A=70° ，求 ∠C 与 ∠B 。 解答分析 ： 平行四边形对角相等，所以 ∠C=70° 邻角互补，所以 ∠B=180°-70°=110° 结果： ∠C=70°，∠B=110°",
+    "keywords": []
   },
   {
     "id": "g8-v2-c04",
@@ -1018,7 +1196,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十九章 一次函数",
-    "href": "../g8/v2/c04/t01/index.html"
+    "href": "../g8/v2/c04/t01/index.html",
+    "exampleText": "示例 1 ：一次函数图像经过点 (0,3) 和 (2,7) ，求其解析式。 解答分析 ： 设解析式为 y=kx+b 因为经过 (0,3) ，得 b=3 再代入 (2,7) ： 7=2k+3 ，得 k=2 所以解析式为 y=2x+3",
+    "keywords": []
   },
   {
     "id": "g8-v2-c04-t02",
@@ -1028,7 +1208,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十九章 一次函数",
-    "href": "../g8/v2/c04/t02/index.html"
+    "href": "../g8/v2/c04/t02/index.html",
+    "exampleText": "示例 1 ：一次函数图像经过点 (0,3) 和 (2,7) ，求其解析式。 解答分析 ： 设解析式为 y=kx+b 因为经过 (0,3) ，得 b=3 再代入 (2,7) ： 7=2k+3 ，得 k=2 所以解析式为 y=2x+3",
+    "keywords": []
   },
   {
     "id": "g8-v2-c04-t03",
@@ -1038,7 +1220,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十九章 一次函数",
-    "href": "../g8/v2/c04/t03/index.html"
+    "href": "../g8/v2/c04/t03/index.html",
+    "exampleText": "示例 1 ：一次函数图像经过点 (0,3) 和 (2,7) ，求其解析式。 解答分析 ： 设解析式为 y=kx+b 因为经过 (0,3) ，得 b=3 再代入 (2,7) ： 7=2k+3 ，得 k=2 所以解析式为 y=2x+3",
+    "keywords": []
   },
   {
     "id": "g8-v2-c04-t04",
@@ -1048,7 +1232,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十九章 一次函数",
-    "href": "../g8/v2/c04/t04/index.html"
+    "href": "../g8/v2/c04/t04/index.html",
+    "exampleText": "示例 1 ：一次函数图像经过点 (0,3) 和 (2,7) ，求其解析式。 解答分析 ： 设解析式为 y=kx+b 因为经过 (0,3) ，得 b=3 再代入 (2,7) ： 7=2k+3 ，得 k=2 所以解析式为 y=2x+3",
+    "keywords": []
   },
   {
     "id": "g8-v2-c04-t05",
@@ -1058,7 +1244,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第十九章 一次函数",
-    "href": "../g8/v2/c04/t05/index.html"
+    "href": "../g8/v2/c04/t05/index.html",
+    "exampleText": "示例 1 ：一次函数图像经过点 (0,3) 和 (2,7) ，求其解析式。 解答分析 ： 设解析式为 y=kx+b 因为经过 (0,3) ，得 b=3 再代入 (2,7) ： 7=2k+3 ，得 k=2 所以解析式为 y=2x+3",
+    "keywords": []
   },
   {
     "id": "g8-v2-c05",
@@ -1077,7 +1265,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第二十章 数据的分析",
-    "href": "../g8/v2/c05/t01/index.html"
+    "href": "../g8/v2/c05/t01/index.html",
+    "exampleText": "示例 1 ：数据 2，3，3，4，8 的平均数与众数分别是多少？ 解答分析 ： 平均数 =(2+3+3+4+8)÷5=20÷5=4 众数是出现次数最多的数，即 3 结果：平均数 4 ，众数 3",
+    "keywords": []
   },
   {
     "id": "g8-v2-c05-t02",
@@ -1087,7 +1277,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第二十章 数据的分析",
-    "href": "../g8/v2/c05/t02/index.html"
+    "href": "../g8/v2/c05/t02/index.html",
+    "exampleText": "示例 1 ：数据 2，3，3，4，8 的平均数与众数分别是多少？ 解答分析 ： 平均数 =(2+3+3+4+8)÷5=20÷5=4 众数是出现次数最多的数，即 3 结果：平均数 4 ，众数 3",
+    "keywords": []
   },
   {
     "id": "g8-v2-c05-t03",
@@ -1097,7 +1289,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第二十章 数据的分析",
-    "href": "../g8/v2/c05/t03/index.html"
+    "href": "../g8/v2/c05/t03/index.html",
+    "exampleText": "示例 1 ：数据 2，3，3，4，8 的平均数与众数分别是多少？ 解答分析 ： 平均数 =(2+3+3+4+8)÷5=20÷5=4 众数是出现次数最多的数，即 3 结果：平均数 4 ，众数 3",
+    "keywords": []
   },
   {
     "id": "g8-v2-c05-t04",
@@ -1107,7 +1301,9 @@
     "grade": "八年级 Flipbooks",
     "volume": "八年级下册 Flipbooks",
     "chapter": "第二十章 数据的分析",
-    "href": "../g8/v2/c05/t04/index.html"
+    "href": "../g8/v2/c05/t04/index.html",
+    "exampleText": "示例 1 ：数据 2，3，3，4，8 的平均数与众数分别是多少？ 解答分析 ： 平均数 =(2+3+3+4+8)÷5=20÷5=4 众数是出现次数最多的数，即 3 结果：平均数 4 ，众数 3",
+    "keywords": []
   },
   {
     "id": "g9-v1-c01",
@@ -1126,7 +1322,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十一章 一元二次方程",
-    "href": "../g9/v1/c01/t01/index.html"
+    "href": "../g9/v1/c01/t01/index.html",
+    "exampleText": "示例 1 ：解方程 x²-5x+6=0 。 解答分析 ： 因式分解： x²-5x+6=(x-2)(x-3) 所以 x-2=0 或 x-3=0 得 x=2 或 x=3",
+    "keywords": []
   },
   {
     "id": "g9-v1-c01-t02",
@@ -1136,7 +1334,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十一章 一元二次方程",
-    "href": "../g9/v1/c01/t02/index.html"
+    "href": "../g9/v1/c01/t02/index.html",
+    "exampleText": "示例 1 ：解方程 x²-5x+6=0 。 解答分析 ： 因式分解： x²-5x+6=(x-2)(x-3) 所以 x-2=0 或 x-3=0 得 x=2 或 x=3",
+    "keywords": []
   },
   {
     "id": "g9-v1-c01-t03",
@@ -1146,7 +1346,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十一章 一元二次方程",
-    "href": "../g9/v1/c01/t03/index.html"
+    "href": "../g9/v1/c01/t03/index.html",
+    "exampleText": "示例 1 ：解方程 x²-5x+6=0 。 解答分析 ： 因式分解： x²-5x+6=(x-2)(x-3) 所以 x-2=0 或 x-3=0 得 x=2 或 x=3",
+    "keywords": []
   },
   {
     "id": "g9-v1-c01-t04",
@@ -1156,7 +1358,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十一章 一元二次方程",
-    "href": "../g9/v1/c01/t04/index.html"
+    "href": "../g9/v1/c01/t04/index.html",
+    "exampleText": "示例 1 ：解方程 x²-5x+6=0 。 解答分析 ： 因式分解： x²-5x+6=(x-2)(x-3) 所以 x-2=0 或 x-3=0 得 x=2 或 x=3",
+    "keywords": []
   },
   {
     "id": "g9-v1-c01-t05",
@@ -1166,7 +1370,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十一章 一元二次方程",
-    "href": "../g9/v1/c01/t05/index.html"
+    "href": "../g9/v1/c01/t05/index.html",
+    "exampleText": "示例 1 ：解方程 x²-5x+6=0 。 解答分析 ： 因式分解： x²-5x+6=(x-2)(x-3) 所以 x-2=0 或 x-3=0 得 x=2 或 x=3",
+    "keywords": []
   },
   {
     "id": "g9-v1-c02",
@@ -1185,7 +1391,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十二章 二次函数",
-    "href": "../g9/v1/c02/t01/index.html"
+    "href": "../g9/v1/c02/t01/index.html",
+    "exampleText": "示例 1 ：求函数 y=x²-4x+3 的顶点坐标。 解答分析 ： 对称轴 x=-(-4)/(2×1)=2 代入 x=2 ，得 y=4-8+3=-1 所以顶点坐标为 (2,-1) 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c02-t02",
@@ -1195,7 +1403,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十二章 二次函数",
-    "href": "../g9/v1/c02/t02/index.html"
+    "href": "../g9/v1/c02/t02/index.html",
+    "exampleText": "示例 1 ：求函数 y=x²-4x+3 的顶点坐标。 解答分析 ： 对称轴 x=-(-4)/(2×1)=2 代入 x=2 ，得 y=4-8+3=-1 所以顶点坐标为 (2,-1) 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c02-t03",
@@ -1205,7 +1415,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十二章 二次函数",
-    "href": "../g9/v1/c02/t03/index.html"
+    "href": "../g9/v1/c02/t03/index.html",
+    "exampleText": "示例 1 ：求函数 y=x²-4x+3 的顶点坐标。 解答分析 ： 对称轴 x=-(-4)/(2×1)=2 代入 x=2 ，得 y=4-8+3=-1 所以顶点坐标为 (2,-1) 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c02-t04",
@@ -1215,7 +1427,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十二章 二次函数",
-    "href": "../g9/v1/c02/t04/index.html"
+    "href": "../g9/v1/c02/t04/index.html",
+    "exampleText": "示例 1 ：求函数 y=x²-4x+3 的顶点坐标。 解答分析 ： 对称轴 x=-(-4)/(2×1)=2 代入 x=2 ，得 y=4-8+3=-1 所以顶点坐标为 (2,-1) 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c02-t05",
@@ -1225,7 +1439,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十二章 二次函数",
-    "href": "../g9/v1/c02/t05/index.html"
+    "href": "../g9/v1/c02/t05/index.html",
+    "exampleText": "示例 1 ：求函数 y=x²-4x+3 的顶点坐标。 解答分析 ： 对称轴 x=-(-4)/(2×1)=2 代入 x=2 ，得 y=4-8+3=-1 所以顶点坐标为 (2,-1) 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c03",
@@ -1244,7 +1460,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十三章 旋转",
-    "href": "../g9/v1/c03/t01/index.html"
+    "href": "../g9/v1/c03/t01/index.html",
+    "exampleText": "示例 1 ：点 A 绕点 O 顺时针旋转 90° 到点 A′ ，则 OA 与 OA′ 有什么关系？ 解答分析 ： 旋转前后到旋转中心的距离不变。 所以 OA=OA′ 同时 ∠AOA′=90° 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c03-t02",
@@ -1254,7 +1472,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十三章 旋转",
-    "href": "../g9/v1/c03/t02/index.html"
+    "href": "../g9/v1/c03/t02/index.html",
+    "exampleText": "示例 1 ：点 A 绕点 O 顺时针旋转 90° 到点 A′ ，则 OA 与 OA′ 有什么关系？ 解答分析 ： 旋转前后到旋转中心的距离不变。 所以 OA=OA′ 同时 ∠AOA′=90° 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c03-t03",
@@ -1264,7 +1484,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十三章 旋转",
-    "href": "../g9/v1/c03/t03/index.html"
+    "href": "../g9/v1/c03/t03/index.html",
+    "exampleText": "示例 1 ：点 A 绕点 O 顺时针旋转 90° 到点 A′ ，则 OA 与 OA′ 有什么关系？ 解答分析 ： 旋转前后到旋转中心的距离不变。 所以 OA=OA′ 同时 ∠AOA′=90° 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c03-t04",
@@ -1274,7 +1496,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十三章 旋转",
-    "href": "../g9/v1/c03/t04/index.html"
+    "href": "../g9/v1/c03/t04/index.html",
+    "exampleText": "示例 1 ：点 A 绕点 O 顺时针旋转 90° 到点 A′ ，则 OA 与 OA′ 有什么关系？ 解答分析 ： 旋转前后到旋转中心的距离不变。 所以 OA=OA′ 同时 ∠AOA′=90° 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c04",
@@ -1293,7 +1517,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十四章 圆",
-    "href": "../g9/v1/c04/t01/index.html"
+    "href": "../g9/v1/c04/t01/index.html",
+    "exampleText": "示例 1 ：若同弧所对的圆心角为 80° ，则该弧所对的圆周角是多少？ 解答分析 ： 圆周角等于同弧所对圆心角的一半。 所以圆周角 =80°÷2=40° 结果： 40°",
+    "keywords": []
   },
   {
     "id": "g9-v1-c04-t02",
@@ -1303,7 +1529,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十四章 圆",
-    "href": "../g9/v1/c04/t02/index.html"
+    "href": "../g9/v1/c04/t02/index.html",
+    "exampleText": "示例 1 ：若同弧所对的圆心角为 80° ，则该弧所对的圆周角是多少？ 解答分析 ： 圆周角等于同弧所对圆心角的一半。 所以圆周角 =80°÷2=40° 结果： 40°",
+    "keywords": []
   },
   {
     "id": "g9-v1-c04-t03",
@@ -1313,7 +1541,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十四章 圆",
-    "href": "../g9/v1/c04/t03/index.html"
+    "href": "../g9/v1/c04/t03/index.html",
+    "exampleText": "示例 1 ：若同弧所对的圆心角为 80° ，则该弧所对的圆周角是多少？ 解答分析 ： 圆周角等于同弧所对圆心角的一半。 所以圆周角 =80°÷2=40° 结果： 40°",
+    "keywords": []
   },
   {
     "id": "g9-v1-c04-t04",
@@ -1323,7 +1553,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十四章 圆",
-    "href": "../g9/v1/c04/t04/index.html"
+    "href": "../g9/v1/c04/t04/index.html",
+    "exampleText": "示例 1 ：若同弧所对的圆心角为 80° ，则该弧所对的圆周角是多少？ 解答分析 ： 圆周角等于同弧所对圆心角的一半。 所以圆周角 =80°÷2=40° 结果： 40°",
+    "keywords": []
   },
   {
     "id": "g9-v1-c04-t05",
@@ -1333,7 +1565,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十四章 圆",
-    "href": "../g9/v1/c04/t05/index.html"
+    "href": "../g9/v1/c04/t05/index.html",
+    "exampleText": "示例 1 ：若同弧所对的圆心角为 80° ，则该弧所对的圆周角是多少？ 解答分析 ： 圆周角等于同弧所对圆心角的一半。 所以圆周角 =80°÷2=40° 结果： 40°",
+    "keywords": []
   },
   {
     "id": "g9-v1-c05",
@@ -1352,7 +1586,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十五章 概率初步",
-    "href": "../g9/v1/c05/t01/index.html"
+    "href": "../g9/v1/c05/t01/index.html",
+    "exampleText": "示例 1 ：掷一枚均匀硬币，正面朝上的概率是多少？ 解答分析 ： 所有可能结果有两种：正面、反面。 有利结果只有一种：正面。 所以概率是 1/2 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c05-t02",
@@ -1362,7 +1598,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十五章 概率初步",
-    "href": "../g9/v1/c05/t02/index.html"
+    "href": "../g9/v1/c05/t02/index.html",
+    "exampleText": "示例 1 ：掷一枚均匀硬币，正面朝上的概率是多少？ 解答分析 ： 所有可能结果有两种：正面、反面。 有利结果只有一种：正面。 所以概率是 1/2 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c05-t03",
@@ -1372,7 +1610,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十五章 概率初步",
-    "href": "../g9/v1/c05/t03/index.html"
+    "href": "../g9/v1/c05/t03/index.html",
+    "exampleText": "示例 1 ：掷一枚均匀硬币，正面朝上的概率是多少？ 解答分析 ： 所有可能结果有两种：正面、反面。 有利结果只有一种：正面。 所以概率是 1/2 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c05-t04",
@@ -1382,7 +1622,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十五章 概率初步",
-    "href": "../g9/v1/c05/t04/index.html"
+    "href": "../g9/v1/c05/t04/index.html",
+    "exampleText": "示例 1 ：掷一枚均匀硬币，正面朝上的概率是多少？ 解答分析 ： 所有可能结果有两种：正面、反面。 有利结果只有一种：正面。 所以概率是 1/2 。",
+    "keywords": []
   },
   {
     "id": "g9-v1-c05-t05",
@@ -1392,7 +1634,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级上册 Flipbooks",
     "chapter": "第二十五章 概率初步",
-    "href": "../g9/v1/c05/t05/index.html"
+    "href": "../g9/v1/c05/t05/index.html",
+    "exampleText": "示例 1 ：掷一枚均匀硬币，正面朝上的概率是多少？ 解答分析 ： 所有可能结果有两种：正面、反面。 有利结果只有一种：正面。 所以概率是 1/2 。",
+    "keywords": []
   },
   {
     "id": "g9-v2-c01",
@@ -1411,7 +1655,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十六章 反比例函数",
-    "href": "../g9/v2/c01/t01/index.html"
+    "href": "../g9/v2/c01/t01/index.html",
+    "exampleText": "示例 1 ：已知反比例函数经过点 (2,6) ，求其解析式。 解答分析 ： 设解析式为 y=k/x 把点 (2,6) 代入： 6=k/2 得 k=12 所以解析式是 y=12/x",
+    "keywords": []
   },
   {
     "id": "g9-v2-c01-t02",
@@ -1421,7 +1667,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十六章 反比例函数",
-    "href": "../g9/v2/c01/t02/index.html"
+    "href": "../g9/v2/c01/t02/index.html",
+    "exampleText": "示例 1 ：已知反比例函数经过点 (2,6) ，求其解析式。 解答分析 ： 设解析式为 y=k/x 把点 (2,6) 代入： 6=k/2 得 k=12 所以解析式是 y=12/x",
+    "keywords": []
   },
   {
     "id": "g9-v2-c01-t03",
@@ -1431,7 +1679,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十六章 反比例函数",
-    "href": "../g9/v2/c01/t03/index.html"
+    "href": "../g9/v2/c01/t03/index.html",
+    "exampleText": "示例 1 ：已知反比例函数经过点 (2,6) ，求其解析式。 解答分析 ： 设解析式为 y=k/x 把点 (2,6) 代入： 6=k/2 得 k=12 所以解析式是 y=12/x",
+    "keywords": []
   },
   {
     "id": "g9-v2-c01-t04",
@@ -1441,7 +1691,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十六章 反比例函数",
-    "href": "../g9/v2/c01/t04/index.html"
+    "href": "../g9/v2/c01/t04/index.html",
+    "exampleText": "示例 1 ：已知反比例函数经过点 (2,6) ，求其解析式。 解答分析 ： 设解析式为 y=k/x 把点 (2,6) 代入： 6=k/2 得 k=12 所以解析式是 y=12/x",
+    "keywords": []
   },
   {
     "id": "g9-v2-c02",
@@ -1460,7 +1712,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十七章 相似",
-    "href": "../g9/v2/c02/t01/index.html"
+    "href": "../g9/v2/c02/t01/index.html",
+    "exampleText": "示例 1 ：若 △ABC∽△DEF ，且相似比为 2:3 ， △ABC 的面积为 8 ，求 △DEF 的面积。 解答分析 ： 面积比等于相似比平方。 S_ABC:S_DEF=4:9 所以 S_DEF=8×9/4=18",
+    "keywords": []
   },
   {
     "id": "g9-v2-c02-t02",
@@ -1470,7 +1724,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十七章 相似",
-    "href": "../g9/v2/c02/t02/index.html"
+    "href": "../g9/v2/c02/t02/index.html",
+    "exampleText": "示例 1 ：若 △ABC∽△DEF ，且相似比为 2:3 ， △ABC 的面积为 8 ，求 △DEF 的面积。 解答分析 ： 面积比等于相似比平方。 S_ABC:S_DEF=4:9 所以 S_DEF=8×9/4=18",
+    "keywords": []
   },
   {
     "id": "g9-v2-c02-t03",
@@ -1480,7 +1736,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十七章 相似",
-    "href": "../g9/v2/c02/t03/index.html"
+    "href": "../g9/v2/c02/t03/index.html",
+    "exampleText": "示例 1 ：若 △ABC∽△DEF ，且相似比为 2:3 ， △ABC 的面积为 8 ，求 △DEF 的面积。 解答分析 ： 面积比等于相似比平方。 S_ABC:S_DEF=4:9 所以 S_DEF=8×9/4=18",
+    "keywords": []
   },
   {
     "id": "g9-v2-c02-t04",
@@ -1490,7 +1748,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十七章 相似",
-    "href": "../g9/v2/c02/t04/index.html"
+    "href": "../g9/v2/c02/t04/index.html",
+    "exampleText": "示例 1 ：若 △ABC∽△DEF ，且相似比为 2:3 ， △ABC 的面积为 8 ，求 △DEF 的面积。 解答分析 ： 面积比等于相似比平方。 S_ABC:S_DEF=4:9 所以 S_DEF=8×9/4=18",
+    "keywords": []
   },
   {
     "id": "g9-v2-c02-t05",
@@ -1500,7 +1760,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十七章 相似",
-    "href": "../g9/v2/c02/t05/index.html"
+    "href": "../g9/v2/c02/t05/index.html",
+    "exampleText": "示例 1 ：若 △ABC∽△DEF ，且相似比为 2:3 ， △ABC 的面积为 8 ，求 △DEF 的面积。 解答分析 ： 面积比等于相似比平方。 S_ABC:S_DEF=4:9 所以 S_DEF=8×9/4=18",
+    "keywords": []
   },
   {
     "id": "g9-v2-c03",
@@ -1519,7 +1781,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十八章 锐角三角函数",
-    "href": "../g9/v2/c03/t01/index.html"
+    "href": "../g9/v2/c03/t01/index.html",
+    "exampleText": "示例 1 ：在直角三角形中，若某锐角的对边长为 3 ，邻边长为 4 ，求该角的正切值。 解答分析 ： tan 的定义是对边比邻边。 所以 tanθ=3/4 结果： 3/4",
+    "keywords": []
   },
   {
     "id": "g9-v2-c03-t02",
@@ -1529,7 +1793,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十八章 锐角三角函数",
-    "href": "../g9/v2/c03/t02/index.html"
+    "href": "../g9/v2/c03/t02/index.html",
+    "exampleText": "示例 1 ：在直角三角形中，若某锐角的对边长为 3 ，邻边长为 4 ，求该角的正切值。 解答分析 ： tan 的定义是对边比邻边。 所以 tanθ=3/4 结果： 3/4",
+    "keywords": []
   },
   {
     "id": "g9-v2-c03-t03",
@@ -1539,7 +1805,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十八章 锐角三角函数",
-    "href": "../g9/v2/c03/t03/index.html"
+    "href": "../g9/v2/c03/t03/index.html",
+    "exampleText": "示例 1 ：在直角三角形中，若某锐角的对边长为 3 ，邻边长为 4 ，求该角的正切值。 解答分析 ： tan 的定义是对边比邻边。 所以 tanθ=3/4 结果： 3/4",
+    "keywords": []
   },
   {
     "id": "g9-v2-c03-t04",
@@ -1549,7 +1817,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十八章 锐角三角函数",
-    "href": "../g9/v2/c03/t04/index.html"
+    "href": "../g9/v2/c03/t04/index.html",
+    "exampleText": "示例 1 ：在直角三角形中，若某锐角的对边长为 3 ，邻边长为 4 ，求该角的正切值。 解答分析 ： tan 的定义是对边比邻边。 所以 tanθ=3/4 结果： 3/4",
+    "keywords": []
   },
   {
     "id": "g9-v2-c04",
@@ -1568,7 +1838,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十九章 投影与视图",
-    "href": "../g9/v2/c04/t01/index.html"
+    "href": "../g9/v2/c04/t01/index.html",
+    "exampleText": "示例 1 ：一个正方体的主视图通常是什么图形？ 解答分析 ： 正方体从正面看，看到的是一个正方形。 因为三个方向上的边长都相等，正投影后主视图仍是正方形。 结果：主视图是正方形。",
+    "keywords": []
   },
   {
     "id": "g9-v2-c04-t02",
@@ -1578,7 +1850,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十九章 投影与视图",
-    "href": "../g9/v2/c04/t02/index.html"
+    "href": "../g9/v2/c04/t02/index.html",
+    "exampleText": "示例 1 ：一个正方体的主视图通常是什么图形？ 解答分析 ： 正方体从正面看，看到的是一个正方形。 因为三个方向上的边长都相等，正投影后主视图仍是正方形。 结果：主视图是正方形。",
+    "keywords": []
   },
   {
     "id": "g9-v2-c04-t03",
@@ -1588,7 +1862,9 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十九章 投影与视图",
-    "href": "../g9/v2/c04/t03/index.html"
+    "href": "../g9/v2/c04/t03/index.html",
+    "exampleText": "示例 1 ：一个正方体的主视图通常是什么图形？ 解答分析 ： 正方体从正面看，看到的是一个正方形。 因为三个方向上的边长都相等，正投影后主视图仍是正方形。 结果：主视图是正方形。",
+    "keywords": []
   },
   {
     "id": "g9-v2-c04-t04",
@@ -1598,6 +1874,8 @@
     "grade": "九年级 Flipbooks",
     "volume": "九年级下册 Flipbooks",
     "chapter": "第二十九章 投影与视图",
-    "href": "../g9/v2/c04/t04/index.html"
+    "href": "../g9/v2/c04/t04/index.html",
+    "exampleText": "示例 1 ：一个正方体的主视图通常是什么图形？ 解答分析 ： 正方体从正面看，看到的是一个正方形。 因为三个方向上的边长都相等，正投影后主视图仍是正方形。 结果：主视图是正方形。",
+    "keywords": []
   }
 ]

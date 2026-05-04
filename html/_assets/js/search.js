@@ -17,12 +17,18 @@ window.addEventListener('DOMContentLoaded', async () => {
       results.innerHTML = '<p class="search-empty">未找到匹配内容。</p>';
       return;
     }
-    results.innerHTML = items.map((item) => `
+    results.innerHTML = items.map((item) => {
+      const keywords = Array.isArray(item.keywords) && item.keywords.length ? `<p class="search-empty">关键词：${item.keywords.slice(0, 4).join(' / ')}</p>` : '';
+      const exampleText = item.exampleText ? `<p>${item.exampleText}</p>` : '';
+      return `
 <article class="card">
   <div class="page-tag">${item.type === 'chapter' ? '章节' : '知识点'} · ${item.grade} · ${item.volume || ''}</div>
   <h2><a href="${item.href}">${item.title}</a></h2>
   <p>${item.summary || ''}</p>
-</article>`).join('');
+  ${exampleText}
+  ${keywords}
+</article>`;
+    }).join('');
   };
   const run = () => {
     const keyword = input.value.trim().toLowerCase();
@@ -30,7 +36,7 @@ window.addEventListener('DOMContentLoaded', async () => {
       render(entries.slice(0, 16));
       return;
     }
-    const matches = entries.filter((item) => [item.title, item.summary || '', item.chapter || '', item.grade || '', item.volume || ''].join(' ').toLowerCase().includes(keyword));
+    const matches = entries.filter((item) => [item.title, item.summary || '', item.chapter || '', item.grade || '', item.volume || '', item.exampleText || '', ...(item.keywords || [])].join(' ').toLowerCase().includes(keyword));
     render(matches.slice(0, 60));
   };
   form.addEventListener('submit', (event) => { event.preventDefault(); run(); });

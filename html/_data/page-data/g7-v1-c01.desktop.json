@@ -107,13 +107,38 @@
     "id": "g7-v1-c01-p09",
     "pageNo": 9,
     "label": "数轴 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>数轴</h2><p><strong>示例 1</strong>：计算 <code>-3+5-(-2)×4</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先算乘法：<code>(-2)×4=-8</code></li><li>原式变为 <code>-3+5-(-8)</code></li><li>再化简为 <code>-3+5+8=10</code></li><li>结果：<code>10</code></li></ul>",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>数轴</h2><p><strong>示例 1</strong>：计算 <code>-3+5-(-2)×4</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先算乘法：<code>(-2)×4=-8</code></li><li>原式变为 <code>-3+5-(-8)</code></li><li>再化简为 <code>-3+5+8=10</code></li><li>结果：<code>10</code></li></ul><div class=\"interactive-widget\" data-interactive-id=\"g7-v1-c01-t02-example-01\"></div><script type=\"application/json\" data-interactive-payload=\"g7-v1-c01-t02-example-01\">{\"id\": \"g7-v1-c01-t02-example-01\", \"type\": \"step-reveal\", \"prompt\": \"计算 -3+5-(-2)×4。\", \"steps\": [\"先算乘法：(-2)×4=-8。\", \"原式化为 -3+5-(-8)。\", \"减去负数等于加上这个数，所以得到 -3+5+8=10。\"], \"hint\": \"先按运算顺序处理乘法，再处理减去负数。\", \"answerPrompt\": \"最终结果是多少？\", \"acceptedAnswers\": [\"10\"], \"keywords\": [\"有理数运算\", \"运算顺序\", \"减去负数\", \"数轴\"], \"mountId\": \"interactive-g7-v1-c01-t02-example-01\", \"fallbackHtml\": \"<p><strong>示例 1<\\/strong>：计算 <code>-3+5-(-2)×4<\\/code>。<\\/p>\\n<p><strong>解答分析<\\/strong>：<\\/p>\\n<ul><li>先算乘法：<code>(-2)×4=-8<\\/code><\\/li><li>原式变为 <code>-3+5-(-8)<\\/code><\\/li><li>再化简为 <code>-3+5+8=10<\\/code><\\/li><li>结果：<code>10<\\/code><\\/li><\\/ul>\"}</script>",
     "ownerId": "g7-v1-c01-t02",
     "ownerType": "topic",
     "sectionType": "topic-example",
     "pageRange": [
       7,
       9
+    ],
+    "interactives": [
+      {
+        "id": "g7-v1-c01-t02-example-01",
+        "type": "step-reveal",
+        "prompt": "计算 -3+5-(-2)×4。",
+        "steps": [
+          "先算乘法：(-2)×4=-8。",
+          "原式化为 -3+5-(-8)。",
+          "减去负数等于加上这个数，所以得到 -3+5+8=10。"
+        ],
+        "hint": "先按运算顺序处理乘法，再处理减去负数。",
+        "answerPrompt": "最终结果是多少？",
+        "acceptedAnswers": [
+          "10"
+        ],
+        "keywords": [
+          "有理数运算",
+          "运算顺序",
+          "减去负数",
+          "数轴"
+        ],
+        "mountId": "interactive-g7-v1-c01-t02-example-01",
+        "fallbackHtml": "<p><strong>示例 1</strong>：计算 <code>-3+5-(-2)×4</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先算乘法：<code>(-2)×4=-8</code></li><li>原式变为 <code>-3+5-(-8)</code></li><li>再化简为 <code>-3+5+8=10</code></li><li>结果：<code>10</code></li></ul>"
+      }
     ]
   },
   {
