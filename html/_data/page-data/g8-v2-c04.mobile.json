@@ -9,7 +9,7 @@
     "sectionType": "cover",
     "pageRange": [
       1,
-      3
+      5
     ]
   },
   {
@@ -22,12 +22,38 @@
     "sectionType": "chapter-summary",
     "pageRange": [
       1,
-      3
+      5
     ]
   },
   {
     "id": "g8-v2-c04-p03",
     "pageNo": 3,
+    "label": "函数图像示意图",
+    "html": "<div class=\"page-tag\">函数图像示意图</div><h2>第十九章 一次函数</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"260\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"60.0\" x2=\"30.0\" y2=\"236.0\" /><text x=\"30.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"60.0\" x2=\"58.0\" y2=\"236.0\" /><text x=\"58.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"60.0\" x2=\"86.0\" y2=\"236.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"114.0\" y1=\"60.0\" x2=\"114.0\" y2=\"236.0\" /><text x=\"114.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"142.0\" y1=\"60.0\" x2=\"142.0\" y2=\"236.0\" /><text x=\"142.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"170.0\" y1=\"60.0\" x2=\"170.0\" y2=\"236.0\" /><text x=\"170.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"198.0\" y1=\"60.0\" x2=\"198.0\" y2=\"236.0\" /><text x=\"198.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"226.0\" y1=\"60.0\" x2=\"226.0\" y2=\"236.0\" /><text x=\"226.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"254.0\" y1=\"60.0\" x2=\"254.0\" y2=\"236.0\" /><text x=\"254.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"282.0\" y1=\"60.0\" x2=\"282.0\" y2=\"236.0\" /><text x=\"282.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">7</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"310.0\" y1=\"60.0\" x2=\"310.0\" y2=\"236.0\" /><text x=\"310.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">8</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"236.0\" x2=\"310.0\" y2=\"236.0\" /><text x=\"68.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"214.0\" x2=\"310.0\" y2=\"214.0\" /><text x=\"68.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"192.0\" x2=\"310.0\" y2=\"192.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"170.0\" x2=\"310.0\" y2=\"170.0\" /><text x=\"68.0\" y=\"174.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"148.0\" x2=\"310.0\" y2=\"148.0\" /><text x=\"68.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"126.0\" x2=\"310.0\" y2=\"126.0\" /><text x=\"68.0\" y=\"130.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"104.0\" x2=\"310.0\" y2=\"104.0\" /><text x=\"68.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"82.0\" x2=\"310.0\" y2=\"82.0\" /><text x=\"68.0\" y=\"86.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"60.0\" x2=\"310.0\" y2=\"60.0\" /><text x=\"68.0\" y=\"64.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"30.0\" y1=\"192.0\" x2=\"322.0\" y2=\"192.0\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"86.0\" y1=\"236.0\" x2=\"86.0\" y2=\"48.0\" /><text x=\"334.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">x</text><text x=\"80.0\" y=\"38.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">y</text><polyline stroke=\"#34c759\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" points=\"30.00,236.00 35.60,231.60 41.20,227.20 46.80,222.80 52.40,218.40 58.00,214.00 63.60,209.60 69.20,205.20 74.80,200.80 80.40,196.40 86.00,192.00 91.60,187.60 97.20,183.20 102.80,178.80 108.40,174.40 114.00,170.00 119.60,165.60 125.20,161.20 130.80,156.80 136.40,152.40 142.00,148.00 147.60,143.60 153.20,139.20 158.80,134.80 164.40,130.40 170.00,126.00 175.60,121.60 181.20,117.20 186.80,112.80 192.40,108.40 198.00,104.00 203.60,99.60 209.20,95.20 214.80,90.80 220.40,86.40 226.00,82.00 231.60,77.60 237.20,73.20 242.80,68.80 248.40,64.40 254.00,60.00\" /><polyline stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" points=\"30.00,192.00 35.60,187.60 41.20,183.20 46.80,178.80 52.40,174.40 58.00,170.00 63.60,165.60 69.20,161.20 74.80,156.80 80.40,152.40 86.00,148.00 91.60,143.60 97.20,139.20 102.80,134.80 108.40,130.40 114.00,126.00 119.60,121.60 125.20,117.20 130.80,112.80 136.40,108.40 142.00,104.00 147.60,99.60 153.20,95.20 158.80,90.80 164.40,86.40 170.00,82.00 175.60,77.60 181.20,73.20 186.80,68.80 192.40,64.40 198.00,60.00\" /><circle cx=\"86.0\" cy=\"192.0\" r=\"4.5\" fill=\"#1d1d1f\" /><line stroke=\"#34c759\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"244.0\" y1=\"56.0\" x2=\"266.0\" y2=\"56.0\" /><text x=\"302.0\" y=\"61.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">正比例函数 y=x</text><line stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"244.0\" y1=\"80.0\" x2=\"266.0\" y2=\"80.0\" /><text x=\"302.0\" y=\"85.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">一次函数 y=x+2</text><text x=\"224.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">b 决定与 y 轴交点，k 决定倾斜方向</text></svg></figure>",
+    "ownerId": "g8-v2-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-diagram",
+    "pageRange": [
+      1,
+      5
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p04",
+    "pageNo": 4,
+    "label": "图例说明",
+    "html": "<div class=\"page-tag\">图例说明</div><h2>第十九章 一次函数</h2><ul><li>绿色直线表示正比例函数 <code>y=kx</code>，必过原点。</li><li>蓝色直线表示一次函数 <code>y=kx+b</code>，与 <code>y</code> 轴交点由 <code>b</code> 决定。</li><li><code>k</code> 控制倾斜方向和增减性，<code>b</code> 控制整条直线的上下平移。</li></ul>",
+    "ownerId": "g8-v2-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-legend",
+    "pageRange": [
+      1,
+      5
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p05",
+    "pageNo": 5,
     "label": "章节详解",
     "html": "<div class=\"page-tag\">章节详解</div><ol><li>一次函数的一般形式是 <code>y=kx+b(k≠0)</code>，正比例函数是其特殊情况 <code>y=kx(k≠0)</code>。</li><li><code>k</code> 决定直线的倾斜方向和增减性，<code>b</code> 决定直线与 <code>y</code> 轴交点的位置。</li><li>已知两个点可以确定一条直线，因此也能确定一个一次函数解析式。</li><li>待定系数法是求函数解析式的常见方法。</li><li>一次函数常用于路程—时间、费用—数量、温度变化等线性问题。</li></ol>",
     "ownerId": "g8-v2-c04",
@@ -35,215 +61,345 @@
     "sectionType": "chapter-detail",
     "pageRange": [
       1,
-      3
+      5
     ]
   },
   {
-    "id": "g8-v2-c04-p04",
-    "pageNo": 4,
+    "id": "g8-v2-c04-p06",
+    "pageNo": 6,
     "label": "函数的概念",
     "html": "<div class=\"page-tag\">知识点</div><h2>函数的概念</h2><p>理解一个变量随另一个变量变化的对应关系。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>",
     "ownerId": "g8-v2-c04-t01",
     "ownerType": "topic",
     "sectionType": "topic-summary",
     "pageRange": [
-      4,
-      6
+      6,
+      10
     ]
   },
   {
-    "id": "g8-v2-c04-p05",
-    "pageNo": 5,
+    "id": "g8-v2-c04-p07",
+    "pageNo": 7,
+    "label": "函数的概念 · 函数图像示意图",
+    "html": "<div class=\"page-tag\">函数图像示意图</div><h2>函数的概念</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"260\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"56.0\" y1=\"60.0\" x2=\"56.0\" y2=\"236.0\" /><text x=\"56.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"60.0\" x2=\"86.0\" y2=\"236.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"116.0\" y1=\"60.0\" x2=\"116.0\" y2=\"236.0\" /><text x=\"116.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"146.0\" y1=\"60.0\" x2=\"146.0\" y2=\"236.0\" /><text x=\"146.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"176.0\" y1=\"60.0\" x2=\"176.0\" y2=\"236.0\" /><text x=\"176.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"206.0\" y1=\"60.0\" x2=\"206.0\" y2=\"236.0\" /><text x=\"206.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"236.0\" y1=\"60.0\" x2=\"236.0\" y2=\"236.0\" /><text x=\"236.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"266.0\" y1=\"60.0\" x2=\"266.0\" y2=\"236.0\" /><text x=\"266.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"296.0\" y1=\"60.0\" x2=\"296.0\" y2=\"236.0\" /><text x=\"296.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">7</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"326.0\" y1=\"60.0\" x2=\"326.0\" y2=\"236.0\" /><text x=\"326.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">8</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"56.0\" y1=\"236.0\" x2=\"326.0\" y2=\"236.0\" /><text x=\"68.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"56.0\" y1=\"214.0\" x2=\"326.0\" y2=\"214.0\" /><text x=\"68.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"56.0\" y1=\"192.0\" x2=\"326.0\" y2=\"192.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"56.0\" y1=\"170.0\" x2=\"326.0\" y2=\"170.0\" /><text x=\"68.0\" y=\"174.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"56.0\" y1=\"148.0\" x2=\"326.0\" y2=\"148.0\" /><text x=\"68.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"56.0\" y1=\"126.0\" x2=\"326.0\" y2=\"126.0\" /><text x=\"68.0\" y=\"130.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"56.0\" y1=\"104.0\" x2=\"326.0\" y2=\"104.0\" /><text x=\"68.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"56.0\" y1=\"82.0\" x2=\"326.0\" y2=\"82.0\" /><text x=\"68.0\" y=\"86.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"56.0\" y1=\"60.0\" x2=\"326.0\" y2=\"60.0\" /><text x=\"68.0\" y=\"64.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"56.0\" y1=\"192.0\" x2=\"338.0\" y2=\"192.0\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"86.0\" y1=\"236.0\" x2=\"86.0\" y2=\"48.0\" /><text x=\"350.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">x</text><text x=\"80.0\" y=\"38.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">y</text><polyline stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" points=\"56.00,192.00 62.00,187.60 68.00,183.20 74.00,178.80 80.00,174.40 86.00,170.00 92.00,165.60 98.00,161.20 104.00,156.80 110.00,152.40 116.00,148.00 122.00,143.60 128.00,139.20 134.00,134.80 140.00,130.40 146.00,126.00 152.00,121.60 158.00,117.20 164.00,112.80 170.00,108.40 176.00,104.00 182.00,99.60 188.00,95.20 194.00,90.80 200.00,86.40 206.00,82.00 212.00,77.60 218.00,73.20 224.00,68.80 230.00,64.40 236.00,60.00\" /><circle cx=\"86.0\" cy=\"192.0\" r=\"4.5\" fill=\"#1d1d1f\" /><circle cx=\"86.0\" cy=\"170.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"76.0\" y=\"158.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"176.0\" cy=\"104.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"186.0\" y=\"92.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><line stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"252.0\" y1=\"64.0\" x2=\"274.0\" y2=\"64.0\" /><text x=\"310.0\" y=\"69.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">函数图像 y=x+1</text><line stroke=\"#1d1d1f\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"252.0\" y1=\"88.0\" x2=\"274.0\" y2=\"88.0\" /><circle cx=\"263.0\" cy=\"88.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"310.0\" y=\"93.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">样本点 A、B</text><text x=\"228.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">自变量 x 变化时，y 随之确定</text></svg></figure>",
+    "ownerId": "g8-v2-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      6,
+      10
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p08",
+    "pageNo": 8,
+    "label": "函数的概念 · 图例说明",
+    "html": "<div class=\"page-tag\">图例说明</div><h2>函数的概念</h2><ul><li>蓝色直线表示一个确定的函数关系，自变量每取一个值，函数值就唯一确定。</li><li>点 <code>A</code>、<code>B</code> 是图像上的样本点，用来说明“数对”和“图像”之间的对应。</li><li>坐标轴帮助把“变量变化”直观地转化为平面上的位置变化。</li></ul>",
+    "ownerId": "g8-v2-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-legend",
+    "pageRange": [
+      6,
+      10
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p09",
+    "pageNo": 9,
     "label": "函数的概念 · 讲解",
     "html": "<div class=\"page-tag\">详细讲解</div><h2>函数的概念</h2><ul><li>一次函数的一般形式是 <code>y=kx+b(k≠0)</code>，正比例函数是其特殊情况 <code>y=kx(k≠0)</code>。</li></ul>",
     "ownerId": "g8-v2-c04-t01",
     "ownerType": "topic",
     "sectionType": "topic-detail",
     "pageRange": [
-      4,
-      6
+      6,
+      10
     ]
   },
   {
-    "id": "g8-v2-c04-p06",
-    "pageNo": 6,
+    "id": "g8-v2-c04-p10",
+    "pageNo": 10,
     "label": "函数的概念 · 示例",
     "html": "<div class=\"page-tag\">例题解析</div><h2>函数的概念</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>",
     "ownerId": "g8-v2-c04-t01",
     "ownerType": "topic",
     "sectionType": "topic-example",
     "pageRange": [
-      4,
-      6
+      6,
+      10
     ]
   },
   {
-    "id": "g8-v2-c04-p07",
-    "pageNo": 7,
+    "id": "g8-v2-c04-p11",
+    "pageNo": 11,
     "label": "一次函数与正比例函数",
     "html": "<div class=\"page-tag\">知识点</div><h2>一次函数与正比例函数</h2><p>掌握两类线性函数的解析式特点。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>",
     "ownerId": "g8-v2-c04-t02",
     "ownerType": "topic",
     "sectionType": "topic-summary",
     "pageRange": [
-      7,
-      9
-    ]
-  },
-  {
-    "id": "g8-v2-c04-p08",
-    "pageNo": 8,
-    "label": "一次函数与正比例函数 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>一次函数与正比例函数</h2><ul><li><code>k</code> 决定直线的倾斜方向和增减性，<code>b</code> 决定直线与 <code>y</code> 轴交点的位置。</li></ul>",
-    "ownerId": "g8-v2-c04-t02",
-    "ownerType": "topic",
-    "sectionType": "topic-detail",
-    "pageRange": [
-      7,
-      9
-    ]
-  },
-  {
-    "id": "g8-v2-c04-p09",
-    "pageNo": 9,
-    "label": "一次函数与正比例函数 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>一次函数与正比例函数</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>",
-    "ownerId": "g8-v2-c04-t02",
-    "ownerType": "topic",
-    "sectionType": "topic-example",
-    "pageRange": [
-      7,
-      9
-    ]
-  },
-  {
-    "id": "g8-v2-c04-p10",
-    "pageNo": 10,
-    "label": "图像与性质",
-    "html": "<div class=\"page-tag\">知识点</div><h2>图像与性质</h2><p>通过直线图像理解增减性和截距。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>",
-    "ownerId": "g8-v2-c04-t03",
-    "ownerType": "topic",
-    "sectionType": "topic-summary",
-    "pageRange": [
-      10,
-      12
-    ]
-  },
-  {
-    "id": "g8-v2-c04-p11",
-    "pageNo": 11,
-    "label": "图像与性质 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>图像与性质</h2><ul><li>已知两个点可以确定一条直线，因此也能确定一个一次函数解析式。</li></ul>",
-    "ownerId": "g8-v2-c04-t03",
-    "ownerType": "topic",
-    "sectionType": "topic-detail",
-    "pageRange": [
-      10,
-      12
+      11,
+      15
     ]
   },
   {
     "id": "g8-v2-c04-p12",
     "pageNo": 12,
-    "label": "图像与性质 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>图像与性质</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>",
-    "ownerId": "g8-v2-c04-t03",
+    "label": "一次函数与正比例函数 · 函数图像示意图",
+    "html": "<div class=\"page-tag\">函数图像示意图</div><h2>一次函数与正比例函数</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"260\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"60.0\" x2=\"30.0\" y2=\"236.0\" /><text x=\"30.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"60.0\" x2=\"58.0\" y2=\"236.0\" /><text x=\"58.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"60.0\" x2=\"86.0\" y2=\"236.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"114.0\" y1=\"60.0\" x2=\"114.0\" y2=\"236.0\" /><text x=\"114.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"142.0\" y1=\"60.0\" x2=\"142.0\" y2=\"236.0\" /><text x=\"142.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"170.0\" y1=\"60.0\" x2=\"170.0\" y2=\"236.0\" /><text x=\"170.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"198.0\" y1=\"60.0\" x2=\"198.0\" y2=\"236.0\" /><text x=\"198.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"226.0\" y1=\"60.0\" x2=\"226.0\" y2=\"236.0\" /><text x=\"226.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"254.0\" y1=\"60.0\" x2=\"254.0\" y2=\"236.0\" /><text x=\"254.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"282.0\" y1=\"60.0\" x2=\"282.0\" y2=\"236.0\" /><text x=\"282.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">7</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"310.0\" y1=\"60.0\" x2=\"310.0\" y2=\"236.0\" /><text x=\"310.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">8</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"236.0\" x2=\"310.0\" y2=\"236.0\" /><text x=\"68.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"214.0\" x2=\"310.0\" y2=\"214.0\" /><text x=\"68.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"192.0\" x2=\"310.0\" y2=\"192.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"170.0\" x2=\"310.0\" y2=\"170.0\" /><text x=\"68.0\" y=\"174.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"148.0\" x2=\"310.0\" y2=\"148.0\" /><text x=\"68.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"126.0\" x2=\"310.0\" y2=\"126.0\" /><text x=\"68.0\" y=\"130.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"104.0\" x2=\"310.0\" y2=\"104.0\" /><text x=\"68.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"82.0\" x2=\"310.0\" y2=\"82.0\" /><text x=\"68.0\" y=\"86.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"60.0\" x2=\"310.0\" y2=\"60.0\" /><text x=\"68.0\" y=\"64.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"30.0\" y1=\"192.0\" x2=\"322.0\" y2=\"192.0\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"86.0\" y1=\"236.0\" x2=\"86.0\" y2=\"48.0\" /><text x=\"334.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">x</text><text x=\"80.0\" y=\"38.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">y</text><polyline stroke=\"#34c759\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" points=\"30.00,227.20 35.60,223.68 41.20,220.16 46.80,216.64 52.40,213.12 58.00,209.60 63.60,206.08 69.20,202.56 74.80,199.04 80.40,195.52 86.00,192.00 91.60,188.48 97.20,184.96 102.80,181.44 108.40,177.92 114.00,174.40 119.60,170.88 125.20,167.36 130.80,163.84 136.40,160.32 142.00,156.80 147.60,153.28 153.20,149.76 158.80,146.24 164.40,142.72 170.00,139.20 175.60,135.68 181.20,132.16 186.80,128.64 192.40,125.12 198.00,121.60 203.60,118.08 209.20,114.56 214.80,111.04 220.40,107.52 226.00,104.00 231.60,100.48 237.20,96.96 242.80,93.44 248.40,89.92 254.00,86.40 259.60,82.88 265.20,79.36 270.80,75.84 276.40,72.32 282.00,68.80\" /><polyline stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" points=\"30.00,183.20 35.60,179.68 41.20,176.16 46.80,172.64 52.40,169.12 58.00,165.60 63.60,162.08 69.20,158.56 74.80,155.04 80.40,151.52 86.00,148.00 91.60,144.48 97.20,140.96 102.80,137.44 108.40,133.92 114.00,130.40 119.60,126.88 125.20,123.36 130.80,119.84 136.40,116.32 142.00,112.80 147.60,109.28 153.20,105.76 158.80,102.24 164.40,98.72 170.00,95.20 175.60,91.68 181.20,88.16 186.80,84.64 192.40,81.12 198.00,77.60\" /><circle cx=\"86.0\" cy=\"192.0\" r=\"4.5\" fill=\"#1d1d1f\" /><line stroke=\"#34c759\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"274.0\" y1=\"64.0\" x2=\"296.0\" y2=\"64.0\" /><text x=\"332.0\" y=\"69.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">y=0.8x</text><line stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"274.0\" y1=\"88.0\" x2=\"296.0\" y2=\"88.0\" /><text x=\"332.0\" y=\"93.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">y=0.8x+2</text><text x=\"218.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">正比例函数经过原点，一次函数可整体上移/下移</text></svg></figure>",
+    "ownerId": "g8-v2-c04-t02",
     "ownerType": "topic",
-    "sectionType": "topic-example",
+    "sectionType": "topic-diagram",
     "pageRange": [
-      10,
-      12
+      11,
+      15
     ]
   },
   {
     "id": "g8-v2-c04-p13",
     "pageNo": 13,
-    "label": "待定系数法",
-    "html": "<div class=\"page-tag\">知识点</div><h2>待定系数法</h2><p>根据已知条件反求一次函数解析式。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>",
-    "ownerId": "g8-v2-c04-t04",
+    "label": "一次函数与正比例函数 · 图例说明",
+    "html": "<div class=\"page-tag\">图例说明</div><h2>一次函数与正比例函数</h2><ul><li>绿色直线表示正比例函数 <code>y=kx</code>，图像一定经过原点。</li><li>蓝色直线表示一次函数 <code>y=kx+b</code>，当 <code>b≠0</code> 时图像不经过原点。</li><li>两条直线斜率相同，说明它们平行；差异主要体现在截距。</li></ul>",
+    "ownerId": "g8-v2-c04-t02",
     "ownerType": "topic",
-    "sectionType": "topic-summary",
+    "sectionType": "topic-legend",
     "pageRange": [
-      13,
+      11,
       15
     ]
   },
   {
     "id": "g8-v2-c04-p14",
     "pageNo": 14,
-    "label": "待定系数法 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>待定系数法</h2><ul><li>待定系数法是求函数解析式的常见方法。</li></ul>",
-    "ownerId": "g8-v2-c04-t04",
+    "label": "一次函数与正比例函数 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>一次函数与正比例函数</h2><ul><li><code>k</code> 决定直线的倾斜方向和增减性，<code>b</code> 决定直线与 <code>y</code> 轴交点的位置。</li></ul>",
+    "ownerId": "g8-v2-c04-t02",
     "ownerType": "topic",
     "sectionType": "topic-detail",
     "pageRange": [
-      13,
+      11,
       15
     ]
   },
   {
     "id": "g8-v2-c04-p15",
     "pageNo": 15,
-    "label": "待定系数法 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>待定系数法</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>",
-    "ownerId": "g8-v2-c04-t04",
+    "label": "一次函数与正比例函数 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>一次函数与正比例函数</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>",
+    "ownerId": "g8-v2-c04-t02",
     "ownerType": "topic",
     "sectionType": "topic-example",
     "pageRange": [
-      13,
+      11,
       15
     ]
   },
   {
     "id": "g8-v2-c04-p16",
     "pageNo": 16,
+    "label": "图像与性质",
+    "html": "<div class=\"page-tag\">知识点</div><h2>图像与性质</h2><p>通过直线图像理解增减性和截距。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>",
+    "ownerId": "g8-v2-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      16,
+      20
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p17",
+    "pageNo": 17,
+    "label": "图像与性质 · 函数图像示意图",
+    "html": "<div class=\"page-tag\">函数图像示意图</div><h2>图像与性质</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"260\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"60.0\" x2=\"30.0\" y2=\"236.0\" /><text x=\"30.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"60.0\" x2=\"58.0\" y2=\"236.0\" /><text x=\"58.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"60.0\" x2=\"86.0\" y2=\"236.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"114.0\" y1=\"60.0\" x2=\"114.0\" y2=\"236.0\" /><text x=\"114.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"142.0\" y1=\"60.0\" x2=\"142.0\" y2=\"236.0\" /><text x=\"142.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"170.0\" y1=\"60.0\" x2=\"170.0\" y2=\"236.0\" /><text x=\"170.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"198.0\" y1=\"60.0\" x2=\"198.0\" y2=\"236.0\" /><text x=\"198.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"226.0\" y1=\"60.0\" x2=\"226.0\" y2=\"236.0\" /><text x=\"226.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"254.0\" y1=\"60.0\" x2=\"254.0\" y2=\"236.0\" /><text x=\"254.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"282.0\" y1=\"60.0\" x2=\"282.0\" y2=\"236.0\" /><text x=\"282.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">7</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"310.0\" y1=\"60.0\" x2=\"310.0\" y2=\"236.0\" /><text x=\"310.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">8</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"236.0\" x2=\"310.0\" y2=\"236.0\" /><text x=\"68.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"214.0\" x2=\"310.0\" y2=\"214.0\" /><text x=\"68.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"192.0\" x2=\"310.0\" y2=\"192.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"170.0\" x2=\"310.0\" y2=\"170.0\" /><text x=\"68.0\" y=\"174.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"148.0\" x2=\"310.0\" y2=\"148.0\" /><text x=\"68.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"126.0\" x2=\"310.0\" y2=\"126.0\" /><text x=\"68.0\" y=\"130.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"104.0\" x2=\"310.0\" y2=\"104.0\" /><text x=\"68.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"82.0\" x2=\"310.0\" y2=\"82.0\" /><text x=\"68.0\" y=\"86.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"30.0\" y1=\"60.0\" x2=\"310.0\" y2=\"60.0\" /><text x=\"68.0\" y=\"64.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"30.0\" y1=\"192.0\" x2=\"322.0\" y2=\"192.0\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"86.0\" y1=\"236.0\" x2=\"86.0\" y2=\"48.0\" /><text x=\"334.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">x</text><text x=\"80.0\" y=\"38.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">y</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"148.0\" x2=\"86.0\" y2=\"192.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"142.0\" y1=\"95.2\" x2=\"142.0\" y2=\"192.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"142.0\" y1=\"95.2\" x2=\"86.0\" y2=\"95.19999999999999\" /><polyline stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" points=\"30.00,200.80 35.60,195.52 41.20,190.24 46.80,184.96 52.40,179.68 58.00,174.40 63.60,169.12 69.20,163.84 74.80,158.56 80.40,153.28 86.00,148.00 91.60,142.72 97.20,137.44 102.80,132.16 108.40,126.88 114.00,121.60 119.60,116.32 125.20,111.04 130.80,105.76 136.40,100.48 142.00,95.20 147.60,89.92 153.20,84.64 158.80,79.36 164.40,74.08 170.00,68.80 175.60,63.52\" /><circle cx=\"86.0\" cy=\"192.0\" r=\"4.5\" fill=\"#1d1d1f\" /><circle cx=\"86.0\" cy=\"148.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"98.0\" y=\"164.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">P</text><circle cx=\"142.0\" cy=\"95.2\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"152.0\" y=\"85.2\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">Q</text><line stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"254.0\" y1=\"64.0\" x2=\"276.0\" y2=\"64.0\" /><text x=\"312.0\" y=\"69.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">函数图像 y=1.2x+2</text><line stroke=\"#b4bcc8\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" stroke-dasharray=\"8 6\" x1=\"254.0\" y1=\"88.0\" x2=\"276.0\" y2=\"88.0\" /><text x=\"312.0\" y=\"93.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">虚线读坐标</text><text x=\"220.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">直线向右上升 → k&gt;0，P 是 y 轴截距</text></svg></figure>",
+    "ownerId": "g8-v2-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      16,
+      20
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p18",
+    "pageNo": 18,
+    "label": "图像与性质 · 图例说明",
+    "html": "<div class=\"page-tag\">图例说明</div><h2>图像与性质</h2><ul><li>蓝色直线表示一次函数图像，向右上升说明 <code>k&gt;0</code>。</li><li>点 <code>P</code> 表示与 <code>y</code> 轴的交点，也就是截距 <code>b</code>。</li><li>虚线用于从图像读取点的坐标和变化趋势。</li></ul>",
+    "ownerId": "g8-v2-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-legend",
+    "pageRange": [
+      16,
+      20
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p19",
+    "pageNo": 19,
+    "label": "图像与性质 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>图像与性质</h2><ul><li>已知两个点可以确定一条直线，因此也能确定一个一次函数解析式。</li></ul>",
+    "ownerId": "g8-v2-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      16,
+      20
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p20",
+    "pageNo": 20,
+    "label": "图像与性质 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>图像与性质</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>",
+    "ownerId": "g8-v2-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      16,
+      20
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p21",
+    "pageNo": 21,
+    "label": "待定系数法",
+    "html": "<div class=\"page-tag\">知识点</div><h2>待定系数法</h2><p>根据已知条件反求一次函数解析式。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>",
+    "ownerId": "g8-v2-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      21,
+      25
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p22",
+    "pageNo": 22,
+    "label": "待定系数法 · 函数图像示意图",
+    "html": "<div class=\"page-tag\">函数图像示意图</div><h2>待定系数法</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"260\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"60.0\" x2=\"58.0\" y2=\"236.0\" /><text x=\"58.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"60.0\" x2=\"86.0\" y2=\"236.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"114.0\" y1=\"60.0\" x2=\"114.0\" y2=\"236.0\" /><text x=\"114.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"142.0\" y1=\"60.0\" x2=\"142.0\" y2=\"236.0\" /><text x=\"142.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"170.0\" y1=\"60.0\" x2=\"170.0\" y2=\"236.0\" /><text x=\"170.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"198.0\" y1=\"60.0\" x2=\"198.0\" y2=\"236.0\" /><text x=\"198.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"226.0\" y1=\"60.0\" x2=\"226.0\" y2=\"236.0\" /><text x=\"226.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"254.0\" y1=\"60.0\" x2=\"254.0\" y2=\"236.0\" /><text x=\"254.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"282.0\" y1=\"60.0\" x2=\"282.0\" y2=\"236.0\" /><text x=\"282.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">7</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"310.0\" y1=\"60.0\" x2=\"310.0\" y2=\"236.0\" /><text x=\"310.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">8</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"236.0\" x2=\"310.0\" y2=\"236.0\" /><text x=\"68.0\" y=\"240.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"214.0\" x2=\"310.0\" y2=\"214.0\" /><text x=\"68.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">-1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"192.0\" x2=\"310.0\" y2=\"192.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"170.0\" x2=\"310.0\" y2=\"170.0\" /><text x=\"68.0\" y=\"174.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"148.0\" x2=\"310.0\" y2=\"148.0\" /><text x=\"68.0\" y=\"152.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"126.0\" x2=\"310.0\" y2=\"126.0\" /><text x=\"68.0\" y=\"130.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"104.0\" x2=\"310.0\" y2=\"104.0\" /><text x=\"68.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"82.0\" x2=\"310.0\" y2=\"82.0\" /><text x=\"68.0\" y=\"86.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"58.0\" y1=\"60.0\" x2=\"310.0\" y2=\"60.0\" /><text x=\"68.0\" y=\"64.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"58.0\" y1=\"192.0\" x2=\"322.0\" y2=\"192.0\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"86.0\" y1=\"236.0\" x2=\"86.0\" y2=\"48.0\" /><text x=\"334.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">x</text><text x=\"80.0\" y=\"38.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">y</text><polyline stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" points=\"58.00,214.00 60.80,209.60 63.60,205.20 66.40,200.80 69.20,196.40 72.00,192.00 74.80,187.60 77.60,183.20 80.40,178.80 83.20,174.40 86.00,170.00 88.80,165.60 91.60,161.20 94.40,156.80 97.20,152.40 100.00,148.00 102.80,143.60 105.60,139.20 108.40,134.80 111.20,130.40 114.00,126.00 116.80,121.60 119.60,117.20 122.40,112.80 125.20,108.40 128.00,104.00 130.80,99.60 133.60,95.20 136.40,90.80 139.20,86.40 142.00,82.00 144.80,77.60 147.60,73.20 150.40,68.80 153.20,64.40 156.00,60.00\" /><circle cx=\"86.0\" cy=\"192.0\" r=\"4.5\" fill=\"#1d1d1f\" /><circle cx=\"86.0\" cy=\"170.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"76.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"142.0\" cy=\"82.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"152.0\" y=\"72.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><line stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"234.0\" y1=\"64.0\" x2=\"256.0\" y2=\"64.0\" /><text x=\"292.0\" y=\"69.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">所求直线 y=2x+1</text><line stroke=\"#1d1d1f\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"234.0\" y1=\"88.0\" x2=\"256.0\" y2=\"88.0\" /><circle cx=\"245.0\" cy=\"88.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"292.0\" y=\"93.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">已知点 A(0,1)、B(2,5)</text><text x=\"214.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">两个已知点唯一确定一条直线</text></svg></figure>",
+    "ownerId": "g8-v2-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      21,
+      25
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p23",
+    "pageNo": 23,
+    "label": "待定系数法 · 图例说明",
+    "html": "<div class=\"page-tag\">图例说明</div><h2>待定系数法</h2><ul><li>点 <code>A</code>、<code>B</code> 表示题目给出的两个已知点。</li><li>蓝色直线表示唯一经过这两个点的函数图像。</li><li>待定系数法的核心就是利用点坐标确定斜率和截距。</li></ul>",
+    "ownerId": "g8-v2-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-legend",
+    "pageRange": [
+      21,
+      25
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p24",
+    "pageNo": 24,
+    "label": "待定系数法 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>待定系数法</h2><ul><li>待定系数法是求函数解析式的常见方法。</li></ul>",
+    "ownerId": "g8-v2-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      21,
+      25
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p25",
+    "pageNo": 25,
+    "label": "待定系数法 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>待定系数法</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>",
+    "ownerId": "g8-v2-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      21,
+      25
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p26",
+    "pageNo": 26,
     "label": "函数应用",
     "html": "<div class=\"page-tag\">知识点</div><h2>函数应用</h2><p>用一次函数表示匀速变化和线性关系。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>",
     "ownerId": "g8-v2-c04-t05",
     "ownerType": "topic",
     "sectionType": "topic-summary",
     "pageRange": [
-      16,
-      18
+      26,
+      30
     ]
   },
   {
-    "id": "g8-v2-c04-p17",
-    "pageNo": 17,
+    "id": "g8-v2-c04-p27",
+    "pageNo": 27,
+    "label": "函数应用 · 函数图像示意图",
+    "html": "<div class=\"page-tag\">函数图像示意图</div><h2>函数应用</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"260\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"48.0\" x2=\"86.0\" y2=\"192.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"116.0\" y1=\"48.0\" x2=\"116.0\" y2=\"192.0\" /><text x=\"116.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"146.0\" y1=\"48.0\" x2=\"146.0\" y2=\"192.0\" /><text x=\"146.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"176.0\" y1=\"48.0\" x2=\"176.0\" y2=\"192.0\" /><text x=\"176.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"206.0\" y1=\"48.0\" x2=\"206.0\" y2=\"192.0\" /><text x=\"206.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"236.0\" y1=\"48.0\" x2=\"236.0\" y2=\"192.0\" /><text x=\"236.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"266.0\" y1=\"48.0\" x2=\"266.0\" y2=\"192.0\" /><text x=\"266.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"296.0\" y1=\"48.0\" x2=\"296.0\" y2=\"192.0\" /><text x=\"296.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">7</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"326.0\" y1=\"48.0\" x2=\"326.0\" y2=\"192.0\" /><text x=\"326.0\" y=\"210.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">8</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"192.0\" x2=\"326.0\" y2=\"192.0\" /><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"174.0\" x2=\"326.0\" y2=\"174.0\" /><text x=\"68.0\" y=\"178.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">1</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"156.0\" x2=\"326.0\" y2=\"156.0\" /><text x=\"68.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">2</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"138.0\" x2=\"326.0\" y2=\"138.0\" /><text x=\"68.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">3</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"120.0\" x2=\"326.0\" y2=\"120.0\" /><text x=\"68.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">4</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"102.0\" x2=\"326.0\" y2=\"102.0\" /><text x=\"68.0\" y=\"106.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">5</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"84.0\" x2=\"326.0\" y2=\"84.0\" /><text x=\"68.0\" y=\"88.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">6</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"66.0\" x2=\"326.0\" y2=\"66.0\" /><text x=\"68.0\" y=\"70.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">7</text><line stroke=\"#b4bcc8\" stroke-width=\"1.8\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"86.0\" y1=\"48.0\" x2=\"326.0\" y2=\"48.0\" /><text x=\"68.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"12\" fill=\"#6e6e73\">8</text><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"86.0\" y1=\"192.0\" x2=\"338.0\" y2=\"192.0\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"86.0\" y1=\"192.0\" x2=\"86.0\" y2=\"36.0\" /><text x=\"350.0\" y=\"196.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">x</text><text x=\"80.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">y</text><polyline stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" points=\"86.00,156.00 92.00,152.40 98.00,148.80 104.00,145.20 110.00,141.60 116.00,138.00 122.00,134.40 128.00,130.80 134.00,127.20 140.00,123.60 146.00,120.00 152.00,116.40 158.00,112.80 164.00,109.20 170.00,105.60 176.00,102.00 182.00,98.40 188.00,94.80 194.00,91.20 200.00,87.60 206.00,84.00 212.00,80.40 218.00,76.80 224.00,73.20 230.00,69.60 236.00,66.00 242.00,62.40 248.00,58.80 254.00,55.20 260.00,51.60 266.00,48.00\" /><circle cx=\"86.0\" cy=\"192.0\" r=\"4.5\" fill=\"#1d1d1f\" /><circle cx=\"86.0\" cy=\"156.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"98.0\" y=\"172.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><circle cx=\"206.0\" cy=\"84.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"216.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">D</text><line stroke=\"#0071e3\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"236.0\" y1=\"64.0\" x2=\"258.0\" y2=\"64.0\" /><text x=\"294.0\" y=\"69.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">费用模型 y=x+2</text><line stroke=\"#34c759\" stroke-width=\"3.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"236.0\" y1=\"88.0\" x2=\"258.0\" y2=\"88.0\" /><text x=\"294.0\" y=\"93.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"13\" fill=\"#1d1d1f\">固定费用对应 y 轴截距</text><text x=\"218.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">示例：总费用 = 单价 × 数量 + 固定费用</text></svg></figure>",
+    "ownerId": "g8-v2-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      26,
+      30
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p28",
+    "pageNo": 28,
+    "label": "函数应用 · 图例说明",
+    "html": "<div class=\"page-tag\">图例说明</div><h2>函数应用</h2><ul><li>蓝色直线表示现实问题中的线性模型，例如“总费用—数量”关系。</li><li>纵轴截距对应固定费用，斜率对应每增加一个单位带来的变化量。</li><li>样本点帮助把实际数据和解析式联系起来。</li></ul>",
+    "ownerId": "g8-v2-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-legend",
+    "pageRange": [
+      26,
+      30
+    ]
+  },
+  {
+    "id": "g8-v2-c04-p29",
+    "pageNo": 29,
     "label": "函数应用 · 讲解",
     "html": "<div class=\"page-tag\">详细讲解</div><h2>函数应用</h2><ul><li>一次函数常用于路程—时间、费用—数量、温度变化等线性问题。</li></ul>",
     "ownerId": "g8-v2-c04-t05",
     "ownerType": "topic",
     "sectionType": "topic-detail",
     "pageRange": [
-      16,
-      18
+      26,
+      30
     ]
   },
   {
-    "id": "g8-v2-c04-p18",
-    "pageNo": 18,
+    "id": "g8-v2-c04-p30",
+    "pageNo": 30,
     "label": "函数应用 · 示例",
     "html": "<div class=\"page-tag\">例题解析</div><h2>函数应用</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>",
     "ownerId": "g8-v2-c04-t05",
     "ownerType": "topic",
     "sectionType": "topic-example",
     "pageRange": [
-      16,
-      18
+      26,
+      30
     ]
   },
   {
-    "id": "g8-v2-c04-p19",
-    "pageNo": 19,
+    "id": "g8-v2-c04-p31",
+    "pageNo": 31,
     "label": "章节收束",
     "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
     "ownerId": "g8-v2-c04",
     "ownerType": "chapter",
     "sectionType": "chapter-outro",
     "pageRange": [
-      19,
-      19
+      31,
+      31
     ]
   }
 ]

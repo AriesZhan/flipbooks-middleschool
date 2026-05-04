@@ -9,11 +9,11 @@ window.addEventListener('DOMContentLoaded', () => {
     const next = reader.querySelector('[data-action="next"]');
     const counter = reader.querySelector('[data-counter]');
     const mobileTrack = reader.querySelector('[data-mobile-track]');
-    const treeNodes = Array.from(reader.querySelectorAll('[data-tree-node]'));
-    const treeToggle = reader.querySelector('[data-tree-toggle]');
-    const treePanel = reader.querySelector('[data-tree-panel]');
-    const treeClosers = Array.from(reader.querySelectorAll('[data-tree-close]'));
-    const treeBackdrop = reader.querySelector('[data-tree-backdrop]');
+    const treeNodes = Array.from(document.querySelectorAll('[data-global-tree-node]'));
+    const treeToggle = document.querySelector('[data-global-tree-toggle]');
+    const treePanel = document.querySelector('[data-global-tree-panel]');
+    const treeClosers = Array.from(document.querySelectorAll('[data-global-tree-close]'));
+    const treeBackdrop = document.querySelector('[data-global-tree-backdrop]');
     const storageKey = reader.getAttribute('data-storage-key') || '';
     let current = 0;
     let syncingMobile = false;

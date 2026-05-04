@@ -9,7 +9,7 @@
     "sectionType": "cover",
     "pageRange": [
       1,
-      3
+      4
     ]
   },
   {
@@ -22,12 +22,25 @@
     "sectionType": "chapter-summary",
     "pageRange": [
       1,
-      3
+      4
     ]
   },
   {
     "id": "g8-v2-c02-p03",
     "pageNo": 3,
+    "label": "几何示意图",
+    "html": "<div class=\"page-tag\">几何示意图</div><h2>第十七章 勾股定理</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><polygon stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"rgba(0,113,227,0.06)\" points=\"78.00,172.00 250.00,172.00 250.00,70.00\" /><polyline points=\"234.00,172.00 234.00,156.00 250.00,156.00\" fill=\"none\" stroke=\"#0071e3\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"78.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"68.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"250.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"260.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><circle cx=\"250.0\" cy=\"70.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"250.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><text x=\"170.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">直角三角形</text></svg></figure>",
+    "ownerId": "g8-v2-c02",
+    "ownerType": "chapter",
+    "sectionType": "chapter-diagram",
+    "pageRange": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "g8-v2-c02-p04",
+    "pageNo": 4,
     "label": "章节详解",
     "html": "<div class=\"page-tag\">章节详解</div><ol><li>在直角三角形中，若两条直角边长分别为 <code>a</code>、<code>b</code>，斜边长为 <code>c</code>，则 <code>a²+b²=c²</code>。</li><li>勾股定理可以由已知两边求第三边，也可以判断图形中是否存在直角关系。</li><li>逆定理说明：若三边满足 <code>a²+b²=c²</code>，则这个三角形是直角三角形。</li><li>许多实际问题都可通过建立直角三角形模型来解决，如梯子、旗杆、最短路径等。</li><li>常见勾股数如 <code>3,4,5</code>，<code>5,12,13</code>，能提高计算效率。</li></ol>",
     "ownerId": "g8-v2-c02",
@@ -35,176 +48,228 @@
     "sectionType": "chapter-detail",
     "pageRange": [
       1,
-      3
-    ]
-  },
-  {
-    "id": "g8-v2-c02-p04",
-    "pageNo": 4,
-    "label": "勾股定理",
-    "html": "<div class=\"page-tag\">知识点</div><h2>勾股定理</h2><p>掌握直角三角形三边的平方关系。</p>\n<p>勾股定理揭示直角三角形三边之间的平方关系，是初中几何与实际测量中的核心定理之一。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
-    "ownerId": "g8-v2-c02-t01",
-    "ownerType": "topic",
-    "sectionType": "topic-summary",
-    "pageRange": [
-      4,
-      6
+      4
     ]
   },
   {
     "id": "g8-v2-c02-p05",
     "pageNo": 5,
+    "label": "勾股定理",
+    "html": "<div class=\"page-tag\">知识点</div><h2>勾股定理</h2><p>掌握直角三角形三边的平方关系。</p>\n<p>勾股定理揭示直角三角形三边之间的平方关系，是初中几何与实际测量中的核心定理之一。</p>",
+    "ownerId": "g8-v2-c02-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      5,
+      8
+    ]
+  },
+  {
+    "id": "g8-v2-c02-p06",
+    "pageNo": 6,
+    "label": "勾股定理 · 几何示意图",
+    "html": "<div class=\"page-tag\">几何示意图</div><h2>勾股定理</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"220\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"勾股定理直角三角形示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"64.0\" y1=\"164.0\" x2=\"224.0\" y2=\"164.0\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"224.0\" y1=\"164.0\" x2=\"224.0\" y2=\"64.0\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"224.0\" y1=\"64.0\" x2=\"64.0\" y2=\"164.0\" /><polyline points=\"206.00,164.00 206.00,146.00 224.00,146.00\" fill=\"none\" stroke=\"#0071e3\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"64.0\" cy=\"164.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"54.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"224.0\" cy=\"164.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"238.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><circle cx=\"224.0\" cy=\"64.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"224.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><text x=\"144.0\" y=\"184.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">a</text><text x=\"242.0\" y=\"114.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">b</text><text x=\"148.0\" y=\"102.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">c</text></svg></figure>",
+    "ownerId": "g8-v2-c02-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      5,
+      8
+    ]
+  },
+  {
+    "id": "g8-v2-c02-p07",
+    "pageNo": 7,
     "label": "勾股定理 · 讲解",
     "html": "<div class=\"page-tag\">详细讲解</div><h2>勾股定理</h2><ul><li>在直角三角形中，若两条直角边长分别为 <code>a</code>、<code>b</code>，斜边长为 <code>c</code>，则 <code>a²+b²=c²</code>。</li></ul>",
     "ownerId": "g8-v2-c02-t01",
     "ownerType": "topic",
     "sectionType": "topic-detail",
     "pageRange": [
-      4,
-      6
+      5,
+      8
     ]
   },
   {
-    "id": "g8-v2-c02-p06",
-    "pageNo": 6,
+    "id": "g8-v2-c02-p08",
+    "pageNo": 8,
     "label": "勾股定理 · 示例",
     "html": "<div class=\"page-tag\">例题解析</div><h2>勾股定理</h2><p><strong>示例 1</strong>：直角三角形两直角边长为 <code>6</code> 和 <code>8</code>，求斜边长。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>由勾股定理：<code>c²=6²+8²=36+64=100</code></li><li><code>c=10</code></li><li>所以斜边长为 <code>10</code>。</li></ul>",
     "ownerId": "g8-v2-c02-t01",
     "ownerType": "topic",
     "sectionType": "topic-example",
     "pageRange": [
-      4,
-      6
-    ]
-  },
-  {
-    "id": "g8-v2-c02-p07",
-    "pageNo": 7,
-    "label": "定理应用求边",
-    "html": "<div class=\"page-tag\">知识点</div><h2>定理应用求边</h2><p>利用已知两边求第三边，解决长度问题。</p>\n<p>勾股定理揭示直角三角形三边之间的平方关系，是初中几何与实际测量中的核心定理之一。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
-    "ownerId": "g8-v2-c02-t02",
-    "ownerType": "topic",
-    "sectionType": "topic-summary",
-    "pageRange": [
-      7,
-      9
-    ]
-  },
-  {
-    "id": "g8-v2-c02-p08",
-    "pageNo": 8,
-    "label": "定理应用求边 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>定理应用求边</h2><ul><li>勾股定理可以由已知两边求第三边，也可以判断图形中是否存在直角关系。</li></ul>",
-    "ownerId": "g8-v2-c02-t02",
-    "ownerType": "topic",
-    "sectionType": "topic-detail",
-    "pageRange": [
-      7,
-      9
+      5,
+      8
     ]
   },
   {
     "id": "g8-v2-c02-p09",
     "pageNo": 9,
-    "label": "定理应用求边 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>定理应用求边</h2><p><strong>示例 1</strong>：直角三角形两直角边长为 <code>6</code> 和 <code>8</code>，求斜边长。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>由勾股定理：<code>c²=6²+8²=36+64=100</code></li><li><code>c=10</code></li><li>所以斜边长为 <code>10</code>。</li></ul>",
+    "label": "定理应用求边",
+    "html": "<div class=\"page-tag\">知识点</div><h2>定理应用求边</h2><p>利用已知两边求第三边，解决长度问题。</p>\n<p>勾股定理揭示直角三角形三边之间的平方关系，是初中几何与实际测量中的核心定理之一。</p>",
     "ownerId": "g8-v2-c02-t02",
     "ownerType": "topic",
-    "sectionType": "topic-example",
+    "sectionType": "topic-summary",
     "pageRange": [
-      7,
-      9
+      9,
+      12
     ]
   },
   {
     "id": "g8-v2-c02-p10",
     "pageNo": 10,
-    "label": "勾股定理的逆定理",
-    "html": "<div class=\"page-tag\">知识点</div><h2>勾股定理的逆定理</h2><p>由边长关系判断一个三角形是否直角。</p>\n<p>勾股定理揭示直角三角形三边之间的平方关系，是初中几何与实际测量中的核心定理之一。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
-    "ownerId": "g8-v2-c02-t03",
+    "label": "定理应用求边 · 几何示意图",
+    "html": "<div class=\"page-tag\">几何示意图</div><h2>定理应用求边</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><polygon stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"rgba(0,113,227,0.06)\" points=\"78.00,172.00 250.00,172.00 250.00,70.00\" /><polyline points=\"234.00,172.00 234.00,156.00 250.00,156.00\" fill=\"none\" stroke=\"#0071e3\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"78.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"68.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"250.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"260.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><circle cx=\"250.0\" cy=\"70.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"250.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><text x=\"170.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">直角三角形</text></svg></figure>",
+    "ownerId": "g8-v2-c02-t02",
     "ownerType": "topic",
-    "sectionType": "topic-summary",
+    "sectionType": "topic-diagram",
     "pageRange": [
-      10,
+      9,
       12
     ]
   },
   {
     "id": "g8-v2-c02-p11",
     "pageNo": 11,
-    "label": "勾股定理的逆定理 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>勾股定理的逆定理</h2><ul><li>逆定理说明：若三边满足 <code>a²+b²=c²</code>，则这个三角形是直角三角形。</li></ul>",
-    "ownerId": "g8-v2-c02-t03",
+    "label": "定理应用求边 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>定理应用求边</h2><ul><li>勾股定理可以由已知两边求第三边，也可以判断图形中是否存在直角关系。</li></ul>",
+    "ownerId": "g8-v2-c02-t02",
     "ownerType": "topic",
     "sectionType": "topic-detail",
     "pageRange": [
-      10,
+      9,
       12
     ]
   },
   {
     "id": "g8-v2-c02-p12",
     "pageNo": 12,
-    "label": "勾股定理的逆定理 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>勾股定理的逆定理</h2><p><strong>示例 1</strong>：直角三角形两直角边长为 <code>6</code> 和 <code>8</code>，求斜边长。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>由勾股定理：<code>c²=6²+8²=36+64=100</code></li><li><code>c=10</code></li><li>所以斜边长为 <code>10</code>。</li></ul>",
-    "ownerId": "g8-v2-c02-t03",
+    "label": "定理应用求边 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>定理应用求边</h2><p><strong>示例 1</strong>：直角三角形两直角边长为 <code>6</code> 和 <code>8</code>，求斜边长。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>由勾股定理：<code>c²=6²+8²=36+64=100</code></li><li><code>c=10</code></li><li>所以斜边长为 <code>10</code>。</li></ul>",
+    "ownerId": "g8-v2-c02-t02",
     "ownerType": "topic",
     "sectionType": "topic-example",
     "pageRange": [
-      10,
+      9,
       12
     ]
   },
   {
     "id": "g8-v2-c02-p13",
     "pageNo": 13,
-    "label": "实际问题应用",
-    "html": "<div class=\"page-tag\">知识点</div><h2>实际问题应用</h2><p>把测量和路径问题转化为直角三角形模型。</p>\n<p>勾股定理揭示直角三角形三边之间的平方关系，是初中几何与实际测量中的核心定理之一。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
-    "ownerId": "g8-v2-c02-t04",
+    "label": "勾股定理的逆定理",
+    "html": "<div class=\"page-tag\">知识点</div><h2>勾股定理的逆定理</h2><p>由边长关系判断一个三角形是否直角。</p>\n<p>勾股定理揭示直角三角形三边之间的平方关系，是初中几何与实际测量中的核心定理之一。</p>",
+    "ownerId": "g8-v2-c02-t03",
     "ownerType": "topic",
     "sectionType": "topic-summary",
     "pageRange": [
       13,
-      15
+      16
     ]
   },
   {
     "id": "g8-v2-c02-p14",
     "pageNo": 14,
+    "label": "勾股定理的逆定理 · 几何示意图",
+    "html": "<div class=\"page-tag\">几何示意图</div><h2>勾股定理的逆定理</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><polygon stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"rgba(0,113,227,0.06)\" points=\"78.00,172.00 250.00,172.00 250.00,70.00\" /><polyline points=\"234.00,172.00 234.00,156.00 250.00,156.00\" fill=\"none\" stroke=\"#0071e3\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"78.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"68.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"250.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"260.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><circle cx=\"250.0\" cy=\"70.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"250.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><text x=\"170.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">直角三角形</text></svg></figure>",
+    "ownerId": "g8-v2-c02-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      13,
+      16
+    ]
+  },
+  {
+    "id": "g8-v2-c02-p15",
+    "pageNo": 15,
+    "label": "勾股定理的逆定理 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>勾股定理的逆定理</h2><ul><li>逆定理说明：若三边满足 <code>a²+b²=c²</code>，则这个三角形是直角三角形。</li></ul>",
+    "ownerId": "g8-v2-c02-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      16
+    ]
+  },
+  {
+    "id": "g8-v2-c02-p16",
+    "pageNo": 16,
+    "label": "勾股定理的逆定理 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>勾股定理的逆定理</h2><p><strong>示例 1</strong>：直角三角形两直角边长为 <code>6</code> 和 <code>8</code>，求斜边长。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>由勾股定理：<code>c²=6²+8²=36+64=100</code></li><li><code>c=10</code></li><li>所以斜边长为 <code>10</code>。</li></ul>",
+    "ownerId": "g8-v2-c02-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      16
+    ]
+  },
+  {
+    "id": "g8-v2-c02-p17",
+    "pageNo": 17,
+    "label": "实际问题应用",
+    "html": "<div class=\"page-tag\">知识点</div><h2>实际问题应用</h2><p>把测量和路径问题转化为直角三角形模型。</p>\n<p>勾股定理揭示直角三角形三边之间的平方关系，是初中几何与实际测量中的核心定理之一。</p>",
+    "ownerId": "g8-v2-c02-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      17,
+      20
+    ]
+  },
+  {
+    "id": "g8-v2-c02-p18",
+    "pageNo": 18,
+    "label": "实际问题应用 · 几何示意图",
+    "html": "<div class=\"page-tag\">几何示意图</div><h2>实际问题应用</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><polygon stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"rgba(0,113,227,0.06)\" points=\"78.00,172.00 250.00,172.00 250.00,70.00\" /><polyline points=\"234.00,172.00 234.00,156.00 250.00,156.00\" fill=\"none\" stroke=\"#0071e3\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"78.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"68.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"250.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"260.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><circle cx=\"250.0\" cy=\"70.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"250.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><text x=\"170.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">直角三角形</text></svg></figure>",
+    "ownerId": "g8-v2-c02-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      17,
+      20
+    ]
+  },
+  {
+    "id": "g8-v2-c02-p19",
+    "pageNo": 19,
     "label": "实际问题应用 · 讲解",
     "html": "<div class=\"page-tag\">详细讲解</div><h2>实际问题应用</h2><ul><li>许多实际问题都可通过建立直角三角形模型来解决，如梯子、旗杆、最短路径等。</li><li>常见勾股数如 <code>3,4,5</code>，<code>5,12,13</code>，能提高计算效率。</li></ul>",
     "ownerId": "g8-v2-c02-t04",
     "ownerType": "topic",
     "sectionType": "topic-detail",
     "pageRange": [
-      13,
-      15
+      17,
+      20
     ]
   },
   {
-    "id": "g8-v2-c02-p15",
-    "pageNo": 15,
+    "id": "g8-v2-c02-p20",
+    "pageNo": 20,
     "label": "实际问题应用 · 示例",
     "html": "<div class=\"page-tag\">例题解析</div><h2>实际问题应用</h2><p><strong>示例 1</strong>：直角三角形两直角边长为 <code>6</code> 和 <code>8</code>，求斜边长。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>由勾股定理：<code>c²=6²+8²=36+64=100</code></li><li><code>c=10</code></li><li>所以斜边长为 <code>10</code>。</li></ul>",
     "ownerId": "g8-v2-c02-t04",
     "ownerType": "topic",
     "sectionType": "topic-example",
     "pageRange": [
-      13,
-      15
+      17,
+      20
     ]
   },
   {
-    "id": "g8-v2-c02-p16",
-    "pageNo": 16,
+    "id": "g8-v2-c02-p21",
+    "pageNo": 21,
     "label": "章节收束",
     "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
     "ownerId": "g8-v2-c02",
     "ownerType": "chapter",
     "sectionType": "chapter-outro",
     "pageRange": [
-      16,
-      16
+      21,
+      21
     ]
   }
 ]
