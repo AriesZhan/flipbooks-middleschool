@@ -12,6 +12,8 @@ import subprocess
 import tempfile
 from typing import Dict, List, Tuple
 
+from render_geometry import render_geometry_svg
+
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO = SCRIPT_DIR.parent
 CONTENT_ROOT = REPO / 'content' / 'math'
@@ -83,6 +85,24 @@ def parse_markdown_doc(path: Path) -> dict:
         else:
             sections[current].append(line)
     return {'title': title, 'preface': preface, 'sections': sections}
+
+
+DIAGRAM_SECTION_TITLES = ('几何示意图', '函数图像示意图')
+LEGEND_SECTION_TITLES = ('图例说明',)
+
+
+def first_section_name(sections: dict, candidates: Tuple[str, ...]) -> str | None:
+    for name in candidates:
+        if name in sections:
+            return name
+    return None
+
+
+def render_optional_section(sections: dict, candidates: Tuple[str, ...], current_output: Path, source_path: Path) -> Tuple[str | None, str]:
+    section_name = first_section_name(sections, candidates)
+    if not section_name:
+        return None, ''
+    return section_name, markdown_fragment_to_html(sections.get(section_name, []), current_output, source_path)
 
 
 INTERACTIVE_BLOCK_RE = re.compile(r'<!--FLIPBOOK_INTERACTIVE\s*(\{.*?\})\s*FLIPBOOK_INTERACTIVE-->', re.S)
@@ -242,6 +262,128 @@ def inline_markup(text: str, current_output: Path, source_path: Path) -> str:
     return text
 
 
+def read_fenced_block(lines: List[str], start_index: int) -> Tuple[List[str], int]:
+    code_lines: List[str] = []
+    i = start_index + 1
+    while i < len(lines) and not lines[i].strip().startswith('```'):
+        code_lines.append(lines[i])
+        i += 1
+    return code_lines, i + 1
+
+
+def render_geometry_block(source: str, source_path: Path) -> str:
+    try:
+        svg = render_geometry_svg(source)
+    except ValueError as exc:
+        raise ValueError(f'Invalid geometry payload in {source_path}: {exc}') from exc
+    return f'<figure class="diagram-block diagram-block--geometry">{svg}</figure>'
+
+
+GEOMETRY_PRESET_BY_SOURCE: Dict[str, str] = {}
+
+
+def register_geometry_presets(prefix: str, mapping: Dict[str, str]) -> None:
+    for name, preset in mapping.items():
+        GEOMETRY_PRESET_BY_SOURCE[f'{prefix}/{name}'] = preset
+
+
+register_geometry_presets('grade-7/volume-1/04-几何图形初步', {
+    '02-线段-射线与直线.md': 'line-ray-segment',
+    '03-角的概念与度量.md': 'angle-measure',
+    '04-角平分线.md': 'angle-bisector',
+    '05-余角与补角.md': 'complementary-supplementary',
+    'index.md': 'angle-measure',
+})
+register_geometry_presets('grade-7/volume-2/01-相交线与平行线', {
+    '01-对顶角与邻补角.md': 'intersecting-angles',
+    '02-垂线及其性质.md': 'perpendicular',
+    '03-同位角-内错角-同旁内角.md': 'parallel-transversal',
+    '04-平行线的判定.md': 'parallel-transversal',
+    '05-平行线的性质与平移.md': 'parallel-transversal',
+    'index.md': 'parallel-transversal',
+})
+register_geometry_presets('grade-7/volume-2/03-平面直角坐标系', {
+    '01-有序数对.md': 'coordinate-point',
+    '03-点的坐标特征.md': 'coordinate-point',
+    '04-用坐标描述图形.md': 'coordinate-polygon',
+    'index.md': 'coordinate-point',
+})
+register_geometry_presets('grade-8/volume-1/01-三角形', {
+    '02-三边关系.md': 'triangle-sides',
+    '03-内角和与外角性质.md': 'triangle-exterior',
+    '04-多边形内角和.md': 'polygon-sum',
+    'index.md': 'triangle-basic',
+})
+register_geometry_presets('grade-8/volume-1/02-全等三角形', {
+    '01-全等三角形的意义.md': 'congruent',
+    '02-全等三角形的性质.md': 'congruent',
+    '03-全等三角形的判定.md': 'congruent',
+    '04-直角三角形全等.md': 'right-congruent',
+    '05-利用全等证明.md': 'congruent',
+    'index.md': 'congruent',
+})
+register_geometry_presets('grade-8/volume-1/03-轴对称', {
+    '01-轴对称图形与对称轴.md': 'symmetry',
+    '02-轴对称的性质.md': 'reflection',
+    '03-作轴对称图形.md': 'reflection',
+    '04-线段垂直平分线.md': 'perpendicular-bisector',
+    '05-等腰三角形.md': 'isosceles',
+    'index.md': 'symmetry',
+})
+register_geometry_presets('grade-8/volume-2/02-勾股定理', {
+    '02-定理应用求边.md': 'right-triangle',
+    '03-勾股定理的逆定理.md': 'right-triangle',
+    '04-实际问题应用.md': 'right-triangle',
+    'index.md': 'right-triangle',
+})
+register_geometry_presets('grade-8/volume-2/03-平行四边形', {
+    '01-平行四边形的性质.md': 'parallelogram',
+    '02-平行四边形的判定.md': 'parallelogram',
+    '03-矩形-菱形-正方形.md': 'parallelogram',
+    '04-特殊平行四边形的判定.md': 'parallelogram',
+    '05-图形综合应用.md': 'parallelogram',
+    'index.md': 'parallelogram',
+})
+register_geometry_presets('grade-9/volume-1/03-旋转', {
+    '01-旋转的概念.md': 'rotation',
+    '02-旋转的性质.md': 'rotation',
+    '03-旋转作图.md': 'rotation',
+    '04-中心对称.md': 'rotation',
+    'index.md': 'rotation',
+})
+register_geometry_presets('grade-9/volume-1/04-圆', {
+    '01-圆的基本元素.md': 'circle-basic',
+    '02-弦-弧-圆心角关系.md': 'chord-arc',
+    '03-垂径定理与圆周角定理.md': 'inscribed',
+    '04-直线与圆的位置关系.md': 'line-circle',
+    '05-切线与正多边形.md': 'tangent-polygon',
+    'index.md': 'circle-basic',
+})
+register_geometry_presets('grade-9/volume-2/02-相似', {
+    '01-相似图形与相似比.md': 'similar',
+    '02-相似三角形的判定.md': 'similar',
+    '03-相似三角形的性质.md': 'similar',
+    '04-位似.md': 'homothety',
+    '05-相似应用.md': 'similar',
+    'index.md': 'similar',
+})
+register_geometry_presets('grade-9/volume-2/03-锐角三角函数', {
+    '01-锐角三角函数的定义.md': 'trig',
+    '02-特殊角的三角函数值.md': 'trig',
+    '03-解直角三角形.md': 'trig',
+    '04-仰角-俯角与测量.md': 'elevation',
+    'index.md': 'trig',
+})
+
+
+def geometry_preset_for_source(source_path: Path) -> str | None:
+    try:
+        relative = source_path.resolve().relative_to(CONTENT_ROOT.resolve()).as_posix()
+    except ValueError:
+        return None
+    return GEOMETRY_PRESET_BY_SOURCE.get(relative)
+
+
 def markdown_fragment_to_html(lines: List[str], current_output: Path, source_path: Path) -> str:
     blocks: List[str] = []
     i = 0
@@ -254,14 +396,18 @@ def markdown_fragment_to_html(lines: List[str], current_output: Path, source_pat
             blocks.append('<hr />')
             i += 1
             continue
+        if stripped.startswith('```geometry'):
+            code_lines, i = read_fenced_block(lines, i)
+            blocks.append(render_geometry_block('\n'.join(code_lines), source_path))
+            continue
         if stripped.startswith('```mermaid'):
-            code_lines: List[str] = []
-            i += 1
-            while i < len(lines) and not lines[i].strip().startswith('```'):
-                code_lines.append(lines[i])
-                i += 1
-            i += 1
+            code_lines, i = read_fenced_block(lines, i)
             mermaid_source = '\n'.join(code_lines)
+            geometry_preset = geometry_preset_for_source(source_path)
+            if geometry_preset:
+                payload = json.dumps({'preset': geometry_preset, 'title': source_path.stem.replace('-', ' ')}, ensure_ascii=False)
+                blocks.append(render_geometry_block(payload, source_path))
+                continue
             svg_path, error_msg = renderer.render(mermaid_source, source_path)
             if svg_path is not None:
                 img_src = html.escape(rel_href(current_output, svg_path))
@@ -272,12 +418,7 @@ def markdown_fragment_to_html(lines: List[str], current_output: Path, source_pat
                 blocks.append(f'<figure class="diagram-block"><figcaption>示意图生成失败，已回退为源码展示。</figcaption><pre><code>{fallback}</code></pre><p class="search-empty">{error_html}</p></figure>')
             continue
         if stripped.startswith('```'):
-            code_lines: List[str] = []
-            i += 1
-            while i < len(lines) and not lines[i].strip().startswith('```'):
-                code_lines.append(lines[i])
-                i += 1
-            i += 1
+            code_lines, i = read_fenced_block(lines, i)
             blocks.append(f'<pre><code>{html.escape("\n".join(code_lines))}</code></pre>')
             continue
         if stripped.startswith('### '):
@@ -381,7 +522,7 @@ def rel_to_search(page_output: Path) -> str:
     return rel_href(page_output, HTML_ROOT / 'math' / 'search.html')
 
 
-def page_shell(page_output: Path, title: str, body: str, *, page_class: str = '', extra_scripts: List[Path] | None = None, head_extra: str = '') -> str:
+def page_shell(page_output: Path, title: str, body: str, *, page_class: str = '', extra_scripts: List[Path] | None = None, head_extra: str = '', global_tree_html: str = '') -> str:
     css_href = rel_href(page_output, CSS_DIR / 'main.css')
     site_js = rel_href(page_output, JS_DIR / 'site.js')
     script_tags = f'<script defer src="{site_js}"></script>'
@@ -390,6 +531,7 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
             script_tags += f'\n<script defer src="{rel_href(page_output, script_path)}"></script>'
     home_href = rel_to_math_root(page_output)
     search_href = rel_to_search(page_output)
+    tree_toggle = '<button class="btn btn--secondary reader-tree__drawer-toggle" type="button" data-global-tree-toggle aria-expanded="false">知识树</button>'
     return f'''<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -408,9 +550,14 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
         <a href="{home_href}">首页</a>
         <a href="{search_href}">搜索</a>
       </nav>
+      {tree_toggle}
     </div>
   </header>
-  {body}
+  <div class="app-layout" data-global-tree-layout>
+    <aside class="reader-sidebar global-reader-sidebar" data-global-tree-panel>{global_tree_html}</aside>
+    <button class="reader-sidebar__backdrop" type="button" data-global-tree-close data-global-tree-backdrop aria-label="关闭知识树"></button>
+    <div class="app-main">{body}</div>
+  </div>
   {script_tags}
 </body>
 </html>'''
@@ -548,6 +695,156 @@ def render_reader_tree(grade: dict, volume: dict, chapter: dict, page_output: Pa
     <a href="{volume_href}">{html.escape(volume['title'])}</a>
   </div>
   <div class="reader-tree">{''.join(chapter_links)}</div>
+</div>'''
+
+
+def render_page_tree(grade: dict, volume: dict, chapter: dict, page_output: Path, current_topic: dict | None = None) -> str:
+    chapter_links = []
+    for chapter_item in volume['chapters']:
+        is_current_chapter = chapter_item['id'] == chapter['id']
+        topic_links = []
+        for topic in chapter_item['topics']:
+            topic_href = rel_href(page_output, topic['output'])
+            topic_class = 'reader-tree__node reader-tree__node--link'
+            if current_topic and topic['id'] == current_topic['id']:
+                topic_class += ' is-current'
+            topic_links.append(
+                f'<li><a class="{topic_class}" href="{topic_href}"><span>{html.escape(topic["title"])}'
+                + '</span><span class="reader-tree__meta">知识点</span></a></li>'
+            )
+        chapter_href = rel_href(page_output, chapter_item['output'])
+        flip_href = rel_href(page_output, chapter_item['flipbook_output'])
+        overview_class = 'reader-tree__node reader-tree__node--link'
+        if is_current_chapter and current_topic is None:
+            overview_class += ' is-current'
+        chapter_links.append(f'''
+<details class="reader-tree__group reader-tree__group--chapter" {'open' if is_current_chapter else ''}>
+  <summary class="reader-tree__summary"><span>{html.escape(chapter_item['title'])}</span><span class="reader-tree__meta">{'当前章节' if is_current_chapter else '同册章节'}</span></summary>
+  <div class="reader-tree__children">
+    <a class="{overview_class}" href="{chapter_href}"><span>章节总览</span><span class="reader-tree__meta">概览</span></a>
+    <a class="reader-tree__link" href="{flip_href}">进入本章 Flipbook</a>
+    <ul class="reader-tree__topic-list">{''.join(topic_links)}</ul>
+  </div>
+</details>''')
+    grade_href = rel_href(page_output, grade['output'])
+    volume_href = rel_href(page_output, volume['output'])
+    current_label = '当前知识点' if current_topic else '章节导航'
+    return f'''
+<div class="reader-sidebar__panel" data-reader-tree>
+  <div class="reader-sidebar__header">
+    <div>
+      <div class="page-tag">树状目录</div>
+      <h2>知识点结构</h2>
+      <p>左侧展示当前册次的章节与知识点树，点击后在右侧切换对应页面内容。</p>
+    </div>
+    <button class="btn btn--secondary reader-sidebar__close" type="button" data-tree-close>收起</button>
+  </div>
+  <div class="reader-sidebar__context">
+    <a href="{grade_href}">{html.escape(grade['title'])}</a>
+    <span> / </span>
+    <a href="{volume_href}">{html.escape(volume['title'])}</a>
+    <span> / </span>
+    <span>{current_label}</span>
+  </div>
+  <div class="reader-tree">{''.join(chapter_links)}</div>
+</div>'''
+
+
+def render_global_tree(page_output: Path, *, current_grade_id: str | None = None, current_volume_id: str | None = None, current_chapter_id: str | None = None, current_topic_id: str | None = None, flipbook_context: dict | None = None) -> str:
+    grade_blocks = []
+    for grade in site['grades']:
+        grade_open = current_grade_id == grade['id']
+        volume_blocks = []
+        for volume in grade['volumes']:
+            volume_open = current_volume_id == volume['id']
+            chapter_blocks = []
+            for chapter in volume['chapters']:
+                chapter_open = current_chapter_id == chapter['id']
+                chapter_href = rel_href(page_output, chapter['output'])
+                flipbook_href = rel_href(page_output, chapter['flipbook_output'])
+                chapter_class = 'reader-tree__node reader-tree__node--link'
+                if chapter_open and current_topic_id is None:
+                    chapter_class += ' is-current'
+                topic_items = []
+                for topic in chapter['topics']:
+                    is_current_topic = current_topic_id == topic['id']
+                    if flipbook_context and chapter['id'] == flipbook_context['chapterId']:
+                        topic_range = flipbook_context['topicPageRanges'][topic['id']]
+                        topic_class = 'reader-tree__node reader-tree__node--topic'
+                        if is_current_topic:
+                            topic_class += ' is-current'
+                        topic_items.append(
+                            f'<li><button class="{topic_class}" type="button" data-global-tree-node data-owner-id="{topic["id"]}" data-target-page="{topic_range[0]}">'
+                            + f'<span>{html.escape(topic["title"])}'
+                            + '</span>'
+                            + f'<span class="reader-tree__meta">第 {topic_range[0]}-{topic_range[1]} 页</span></button></li>'
+                        )
+                    else:
+                        topic_href = rel_href(page_output, topic['output'])
+                        topic_class = 'reader-tree__node reader-tree__node--link'
+                        if is_current_topic:
+                            topic_class += ' is-current'
+                        topic_items.append(
+                            f'<li><a class="{topic_class}" href="{topic_href}"><span>{html.escape(topic["title"])}'
+                            + '</span>'
+                            + '<span class="reader-tree__meta">知识点</span></a></li>'
+                        )
+                current_reader_links = ''
+                if flipbook_context and chapter['id'] == flipbook_context['chapterId']:
+                    chapter_reader_class = 'reader-tree__node reader-tree__node--chapter'
+                    if current_chapter_id == chapter['id'] and current_topic_id is None:
+                        chapter_reader_class += ' is-current'
+                    current_reader_links = (
+                        f'<button class="{chapter_reader_class}" '
+                        f'type="button" data-global-tree-node data-owner-id="{chapter["id"]}" data-target-page="{flipbook_context["chapterRange"][0]}">'
+                        f'<span>章节导读与收束</span><span class="reader-tree__meta">第 {flipbook_context["chapterRange"][0]}-{flipbook_context["chapterRange"][1]} 页</span></button>'
+                    )
+                chapter_blocks.append(f'''
+<details class="reader-tree__group reader-tree__group--chapter" {'open' if chapter_open else ''}>
+  <summary class="reader-tree__summary"><span>{html.escape(chapter['title'])}</span><span class="reader-tree__meta">{'当前章节' if chapter_open else '章节'}</span></summary>
+  <div class="reader-tree__children">
+    <a class="{chapter_class}" href="{chapter_href}"><span>章节总览</span><span class="reader-tree__meta">概览</span></a>
+    <a class="reader-tree__link" href="{flipbook_href}">进入本章 Flipbook</a>
+    {current_reader_links}
+    <ul class="reader-tree__topic-list">{''.join(topic_items)}</ul>
+  </div>
+</details>''')
+            volume_href = rel_href(page_output, volume['output'])
+            volume_blocks.append(f'''
+<details class="reader-tree__group reader-tree__group--volume" {'open' if volume_open else ''}>
+  <summary class="reader-tree__summary"><span>{html.escape(volume['title'])}</span><span class="reader-tree__meta">册次</span></summary>
+  <div class="reader-tree__children">
+    <a class="reader-tree__link{' is-current' if volume_open and current_chapter_id is None else ''}" href="{volume_href}">进入册次总览</a>
+    <div class="reader-tree">{''.join(chapter_blocks)}</div>
+  </div>
+</details>''')
+        grade_href = rel_href(page_output, grade['output'])
+        grade_blocks.append(f'''
+<details class="reader-tree__group reader-tree__group--grade" {'open' if grade_open else ''}>
+  <summary class="reader-tree__summary"><span>{html.escape(grade['title'])}</span><span class="reader-tree__meta">年级</span></summary>
+  <div class="reader-tree__children">
+    <a class="reader-tree__link{' is-current' if grade_open and current_volume_id is None else ''}" href="{grade_href}">进入年级总览</a>
+    <div class="reader-tree">{''.join(volume_blocks)}</div>
+  </div>
+</details>''')
+    home_href = rel_href(page_output, HTML_ROOT / 'math' / 'index.html')
+    search_href = rel_href(page_output, HTML_ROOT / 'math' / 'search.html')
+    return f'''
+<div class="reader-sidebar__panel" data-reader-tree>
+  <div class="reader-sidebar__header">
+    <div>
+      <div class="page-tag">全局知识树</div>
+      <h2>知识点结构</h2>
+      <p>按年级、册次、章节、知识点组织，全站页面保持同一棵可折叠导航树。</p>
+    </div>
+    <button class="btn btn--secondary reader-sidebar__close" type="button" data-global-tree-close>收起</button>
+  </div>
+  <div class="reader-sidebar__context">
+    <a href="{home_href}">内容首页</a>
+    <span> / </span>
+    <a href="{search_href}">搜索</a>
+  </div>
+  <div class="reader-tree">{''.join(grade_blocks)}</div>
 </div>'''
 
 
@@ -721,6 +1018,7 @@ for grade in site['grades']:
   --shadow-medium: 0 12px 40px rgba(0, 0, 0, 0.12);
   --font-display: "SF Pro Display", "SF Pro Text", "PingFang SC", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "SF Pro Text", "PingFang SC", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --app-max: 1540px;
   --page-max: 1180px;
   --reading-max: 860px;
 }
@@ -732,9 +1030,11 @@ a:hover { text-decoration: underline; }
 img { max-width: 100%; display: block; }
 code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: rgba(0,0,0,0.04); border-radius: 6px; padding: 0.1em 0.35em; }
 .site-header { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,0.8); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--color-border-subtle); }
-.site-header__inner { max-width: var(--page-max); margin: 0 auto; padding: 0 24px; min-height: 52px; display: flex; align-items: center; justify-content: space-between; }
+.site-header__inner { max-width: var(--app-max); margin: 0 auto; padding: 0 24px; min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .site-header__brand { font-family: var(--font-display); font-size: 17px; font-weight: 600; color: var(--color-text); }
 .site-header__nav { display: flex; gap: 18px; font-size: 14px; }
+.app-layout { max-width: var(--app-max); margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: minmax(280px, 340px) minmax(0, 1fr); gap: 24px; align-items: start; }
+.app-main { min-width: 0; }
 .page-shell { max-width: var(--page-max); margin: 0 auto; padding: 40px 24px 80px; }
 .hero { padding: 72px 24px; border-radius: 28px; background: var(--color-bg-dark); color: var(--color-text-on-dark); margin-bottom: 28px; box-shadow: var(--shadow-medium); }
 .hero--light { background: var(--color-bg-subtle); color: var(--color-text); }
@@ -756,6 +1056,8 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 .prose ul, .prose ol { padding-left: 1.3rem; }
 .prose h2, .prose h3 { font-family: var(--font-display); color: var(--color-text); }
 .diagram-block { background: var(--color-surface-alt); border-radius: 20px; padding: 20px; border: 1px solid var(--color-border-subtle); margin: 16px 0; }
+.diagram-block svg { display: block; width: min(100%, 360px); height: auto; margin: 0 auto; }
+.diagram-block--geometry svg { overflow: visible; }
 .example-block { background: rgba(0, 113, 227, 0.06); border: 1px solid rgba(0,113,227,0.16); }
 .meta-list { display: flex; flex-wrap: wrap; gap: 10px 14px; margin: 0 0 18px; padding: 0; list-style: none; color: var(--color-text-tertiary); font-size: 14px; }
 .meta-list li { padding: 6px 10px; background: rgba(0,0,0,0.03); border-radius: 999px; }
@@ -786,10 +1088,12 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 .reader-tree__link, .reader-tree__node { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--color-border-subtle); background: rgba(245,245,247,0.9); color: var(--color-text); font: inherit; text-decoration: none; cursor: pointer; }
 .reader-tree__node:hover, .reader-tree__link:hover { text-decoration: none; border-color: rgba(0,113,227,0.28); }
 .reader-tree__node.is-active { border-color: rgba(0,113,227,0.48); background: rgba(0,113,227,0.10); box-shadow: inset 0 0 0 1px rgba(0,113,227,0.18); }
+.reader-tree__node.is-current, .reader-tree__link.is-current { border-color: rgba(0,113,227,0.48); background: rgba(0,113,227,0.10); box-shadow: inset 0 0 0 1px rgba(0,113,227,0.18); }
 .reader-tree__meta { color: var(--color-text-tertiary); font-size: 12px; white-space: nowrap; }
 .reader-tree__topic-list { display: grid; gap: 10px; padding: 0; margin: 0; list-style: none; }
 .reader-tree__drawer-toggle { display: none; }
 .reader-sidebar__backdrop { display: none; }
+.global-reader-sidebar { padding-top: 40px; }
 .interactive-widget { margin-top: 16px; padding: 18px; border-radius: 18px; border: 1px solid rgba(0,113,227,0.18); background: rgba(255,255,255,0.82); min-height: 120px; }
 .interactive-widget h3 { margin: 0 0 10px; font-size: 1rem; }
 .interactive-widget p { margin: 0 0 12px; line-height: 1.65; color: var(--color-text-secondary); }
@@ -815,6 +1119,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 @media (max-width: 1023px) {
   .flipbook-layout { display: block; }
   .reader-tree__drawer-toggle { display: inline-flex; }
+  .app-layout { display: block; padding: 0; }
   .reader-sidebar { display: none; position: fixed; inset: 0 auto 0 0; width: min(86vw, 340px); max-width: 340px; padding: 16px 12px; z-index: 60; overflow-y: auto; }
   .reader-sidebar.is-open { display: block; }
   .reader-sidebar__panel { min-height: calc(100vh - 32px); }
@@ -823,6 +1128,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
   .reader-sidebar__backdrop.is-open { display: block; }
   .flipbook-desktop { display: none; }
   .flipbook-mobile { display: block; }
+  .site-header__inner { padding: 0 16px; }
   .hero { padding: 56px 20px; }
   .page-shell { padding: 28px 16px 56px; }
 }
@@ -838,6 +1144,29 @@ window.addEventListener('DOMContentLoaded', () => {
   footer.className = 'site-footer';
   footer.innerHTML = '<div>Generated from <code>content/math</code> · Apple-inspired educational reading UI</div>';
   document.body.appendChild(footer);
+
+  document.querySelectorAll('[data-global-tree-layout]').forEach((layout) => {
+    const treeToggle = document.querySelector('[data-global-tree-toggle]');
+    const treePanel = layout.querySelector('[data-global-tree-panel]');
+    const treeBackdrop = layout.querySelector('[data-global-tree-backdrop]');
+    const treeClosers = Array.from(layout.querySelectorAll('[data-global-tree-close]'));
+    if (!treeToggle || !treePanel || !treeBackdrop) return;
+    const closeTree = () => {
+      treePanel.classList.remove('is-open');
+      treeBackdrop.classList.remove('is-open');
+      treeToggle.setAttribute('aria-expanded', 'false');
+    };
+    const openTree = () => {
+      treePanel.classList.add('is-open');
+      treeBackdrop.classList.add('is-open');
+      treeToggle.setAttribute('aria-expanded', 'true');
+    };
+    treeToggle.addEventListener('click', () => {
+      if (treePanel.classList.contains('is-open')) closeTree();
+      else openTree();
+    });
+    treeClosers.forEach((closer) => closer.addEventListener('click', closeTree));
+  });
 });
 ''', encoding='utf-8')
 
@@ -852,11 +1181,11 @@ window.addEventListener('DOMContentLoaded', () => {
     const next = reader.querySelector('[data-action="next"]');
     const counter = reader.querySelector('[data-counter]');
     const mobileTrack = reader.querySelector('[data-mobile-track]');
-    const treeNodes = Array.from(reader.querySelectorAll('[data-tree-node]'));
-    const treeToggle = reader.querySelector('[data-tree-toggle]');
-    const treePanel = reader.querySelector('[data-tree-panel]');
-    const treeClosers = Array.from(reader.querySelectorAll('[data-tree-close]'));
-    const treeBackdrop = reader.querySelector('[data-tree-backdrop]');
+    const treeNodes = Array.from(document.querySelectorAll('[data-global-tree-node]'));
+    const treeToggle = document.querySelector('[data-global-tree-toggle]');
+    const treePanel = document.querySelector('[data-global-tree-panel]');
+    const treeClosers = Array.from(document.querySelectorAll('[data-global-tree-close]'));
+    const treeBackdrop = document.querySelector('[data-global-tree-backdrop]');
     const storageKey = reader.getAttribute('data-storage-key') || '';
     let current = 0;
     let syncingMobile = false;
@@ -1068,7 +1397,7 @@ root_body = '''
   </section>
 </main>
 '''
-write_page(HTML_ROOT / 'index.html', page_shell(HTML_ROOT / 'index.html', '初中数学 Flipbooks', root_body))
+write_page(HTML_ROOT / 'index.html', page_shell(HTML_ROOT / 'index.html', '初中数学 Flipbooks', root_body, global_tree_html=render_global_tree(HTML_ROOT / 'index.html')))
 
 math_cards = []
 for grade in site['grades']:
@@ -1090,7 +1419,7 @@ math_body = f'''
   <section class="cards-grid">{''.join(math_cards)}</section>
 </main>
 '''
-write_page(HTML_ROOT / 'math' / 'index.html', page_shell(HTML_ROOT / 'math' / 'index.html', '内容首页', math_body))
+write_page(HTML_ROOT / 'math' / 'index.html', page_shell(HTML_ROOT / 'math' / 'index.html', '内容首页', math_body, global_tree_html=render_global_tree(HTML_ROOT / 'math' / 'index.html')))
 
 search_body = '''
 <main class="page-shell">
@@ -1102,7 +1431,7 @@ search_body = '''
   <section class="search-results" data-search-results></section>
 </main>
 '''
-write_page(HTML_ROOT / 'math' / 'search.html', page_shell(HTML_ROOT / 'math' / 'search.html', '搜索', search_body, extra_scripts=[JS_DIR / 'search.js']))
+write_page(HTML_ROOT / 'math' / 'search.html', page_shell(HTML_ROOT / 'math' / 'search.html', '搜索', search_body, extra_scripts=[JS_DIR / 'search.js'], global_tree_html=render_global_tree(HTML_ROOT / 'math' / 'search.html')))
 
 for grade in site['grades']:
     grade_cards = []
@@ -1116,7 +1445,7 @@ for grade in site['grades']:
   <section class="cards-grid">{''.join(grade_cards)}</section>
 </main>
 '''
-    write_page(grade['output'], page_shell(grade['output'], grade['title'], grade_body))
+    write_page(grade['output'], page_shell(grade['output'], grade['title'], grade_body, global_tree_html=render_global_tree(grade['output'], current_grade_id=grade['id'])))
 
     for volume in grade['volumes']:
         chapter_cards = []
@@ -1131,10 +1460,12 @@ for grade in site['grades']:
   <section class="cards-grid">{''.join(chapter_cards)}</section>
 </main>
 '''
-        write_page(volume['output'], page_shell(volume['output'], volume['title'], volume_body))
+        write_page(volume['output'], page_shell(volume['output'], volume['title'], volume_body, global_tree_html=render_global_tree(volume['output'], current_grade_id=grade['id'], current_volume_id=volume['id'])))
 
         for chapter in volume['chapters']:
             sections = chapter['doc']['sections']
+            diagram_title, diagram_html = render_optional_section(sections, DIAGRAM_SECTION_TITLES, chapter['output'], chapter['source'])
+            legend_title, legend_html = render_optional_section(sections, LEGEND_SECTION_TITLES, chapter['output'], chapter['source'])
             chapter_breadcrumbs = breadcrumb_html([
                 ('首页', rel_to_math_root(chapter['output'])),
                 (grade['title'], rel_href(chapter['output'], grade['output'])),
@@ -1145,19 +1476,19 @@ for grade in site['grades']:
             for topic in chapter['topics']:
                 href = rel_href(chapter['output'], topic['output'])
                 topic_links.append(f'<li><a href="{href}"><strong>{html.escape(topic["title"])}' + '</strong><br /><span>' + f'{html.escape(topic_summary(topic))}</span></a></li>')
-            diagram_html = markdown_fragment_to_html(sections.get('几何示意图', []), chapter['output'], chapter['source']) if '几何示意图' in sections else ''
             chapter_body = f'''
 <main class="page-shell">
   {chapter_breadcrumbs}
   <section class="hero"><h1>{html.escape(chapter['title'])}</h1><p>{html.escape(chapter_summary(chapter))}</p><div class="hero__actions"><a class="btn btn--primary" href="{rel_href(chapter['output'], chapter['flipbook_output'])}">进入 Flipbook</a><a class="btn btn--ghost" href="#topic-list">查看知识点目录</a></div></section>
   <section class="section-card prose"><h2>概括总结</h2>{markdown_fragment_to_html(sections.get('概括总结', []), chapter['output'], chapter['source'])}</section>
-  {f'<section class="section-card prose"><h2>几何示意图</h2>{diagram_html}</section>' if diagram_html else ''}
+  {f'<section class="section-card prose"><h2>{html.escape(diagram_title or "示意图")}</h2>{diagram_html}</section>' if diagram_html else ''}
+  {f'<section class="section-card prose"><h2>{html.escape(legend_title or "图例说明")}</h2>{legend_html}</section>' if legend_html else ''}
   <section class="section-card prose"><h2>详细讲解</h2>{markdown_fragment_to_html(sections.get('详细讲解', []), chapter['output'], chapter['source'])}</section>
   <section class="section-card prose example-block"><h2>示例与解答分析</h2>{markdown_fragment_to_html(sections.get('示例与解答分析', []), chapter['output'], chapter['source'])}</section>
   <section class="section-card"><h2 id="topic-list">单知识点目录</h2><ul class="toc-list">{''.join(topic_links)}</ul></section>
 </main>
 '''
-            write_page(chapter['output'], page_shell(chapter['output'], chapter['title'], chapter_body))
+            write_page(chapter['output'], page_shell(chapter['output'], chapter['title'], chapter_body, global_tree_html=render_global_tree(chapter['output'], current_grade_id=grade['id'], current_volume_id=volume['id'], current_chapter_id=chapter['id'])))
 
             pages = []
             page_no = 1
@@ -1171,6 +1502,20 @@ for grade in site['grades']:
                     'label': '章节概括',
                     'sectionType': 'chapter-summary',
                     'html': f'<div class="page-tag">章节概括</div>{markdown_fragment_to_html(sections.get("概括总结", []), chapter["flipbook_output"], chapter["source"])}'
+                })
+            diagram_title, diagram_html = render_optional_section(sections, DIAGRAM_SECTION_TITLES, chapter['flipbook_output'], chapter['source'])
+            if diagram_html:
+                chapter_specs.append({
+                    'label': diagram_title or '章节示意图',
+                    'sectionType': 'chapter-diagram',
+                    'html': f'<div class="page-tag">{html.escape(diagram_title or "示意图")}</div><h2>{html.escape(chapter["title"])}' + f'</h2>{diagram_html}'
+                })
+            legend_title, legend_html = render_optional_section(sections, LEGEND_SECTION_TITLES, chapter['flipbook_output'], chapter['source'])
+            if legend_html:
+                chapter_specs.append({
+                    'label': legend_title or '图例说明',
+                    'sectionType': 'chapter-legend',
+                    'html': f'<div class="page-tag">{html.escape(legend_title or "图例说明")}</div><h2>{html.escape(chapter["title"])}' + f'</h2>{legend_html}'
                 })
             if '详细讲解' in sections:
                 chapter_specs.append({
@@ -1188,8 +1533,6 @@ for grade in site['grades']:
                 combo.extend([''])
                 combo.extend(tsections.get('关联章节总结', []))
                 summary_html = markdown_fragment_to_html(combo, chapter['flipbook_output'], topic['source'])
-                if '几何示意图' in tsections:
-                    summary_html += markdown_fragment_to_html(tsections.get('几何示意图', []), chapter['flipbook_output'], topic['source'])
                 example_html = ''
                 example_interactives: List[dict] = []
                 if '关联例题与解答分析' in tsections:
@@ -1199,6 +1542,20 @@ for grade in site['grades']:
                     'sectionType': 'topic-summary',
                     'html': f'<div class="page-tag">知识点</div><h2>{html.escape(topic["title"])}' + f'</h2>{summary_html}'
                 }]
+                diagram_title, topic_diagram_html = render_optional_section(tsections, DIAGRAM_SECTION_TITLES, chapter['flipbook_output'], topic['source'])
+                if topic_diagram_html:
+                    topic_specs.append({
+                        'label': topic['title'] + ' · ' + (diagram_title or '示意图'),
+                        'sectionType': 'topic-diagram',
+                        'html': f'<div class="page-tag">{html.escape(diagram_title or "示意图")}</div><h2>{html.escape(topic["title"])}' + f'</h2>{topic_diagram_html}'
+                    })
+                legend_title, topic_legend_html = render_optional_section(tsections, LEGEND_SECTION_TITLES, chapter['flipbook_output'], topic['source'])
+                if topic_legend_html:
+                    topic_specs.append({
+                        'label': topic['title'] + ' · ' + (legend_title or '图例说明'),
+                        'sectionType': 'topic-legend',
+                        'html': f'<div class="page-tag">{html.escape(legend_title or "图例说明")}</div><h2>{html.escape(topic["title"])}' + f'</h2>{topic_legend_html}'
+                    })
                 if '详细讲解' in tsections:
                     topic_specs.append({
                         'label': topic['title'] + ' · 讲解',
@@ -1257,25 +1614,22 @@ for grade in site['grades']:
   {breadcrumb_html([('首页', rel_to_math_root(chapter['flipbook_output'])), (grade['title'], rel_href(chapter['flipbook_output'], grade['output'])), (volume['title'], rel_href(chapter['flipbook_output'], volume['output'])), (chapter['title'], rel_href(chapter['flipbook_output'], chapter['output'])), ('Flipbook', '#')])}
   <section class="hero hero--light"><h1>{html.escape(chapter['title'])} · Flipbook</h1><p>桌面端提供章节级翻页阅读，移动端自动退化为 scroll-snap slipbook。</p><div class="hero__actions"><a class="btn btn--secondary" href="{rel_href(chapter['flipbook_output'], chapter['output'])}">返回章节总览</a></div></section>
   <section class="flipbook-shell" data-reader data-storage-key="reading::{chapter['id']}">
-    <div class="flipbook-toolbar"><div class="hero__actions"><button class="btn btn--secondary" type="button" data-tree-toggle aria-expanded="false">目录</button><button class="btn btn--secondary" type="button" data-action="prev">上一页</button><button class="btn btn--primary" type="button" data-action="next">下一页</button></div><div class="flipbook-counter" data-counter></div></div>
-    <div class="flipbook-layout">
-      <aside class="reader-sidebar" data-tree-panel>{reader_tree_html}</aside>
-      <button class="reader-sidebar__backdrop" type="button" data-tree-close data-tree-backdrop aria-label="关闭目录"></button>
-      <div class="reader-main"><div class="flipbook-desktop">{desktop_pages}</div><div class="flipbook-mobile"><div class="flipbook-mobile__track" data-mobile-track>{mobile_pages}</div></div></div>
-    </div>
+    <div class="flipbook-toolbar"><div class="hero__actions"><button class="btn btn--secondary" type="button" data-action="prev">上一页</button><button class="btn btn--primary" type="button" data-action="next">下一页</button></div><div class="flipbook-counter" data-counter></div></div>
+    <div class="reader-main"><div class="flipbook-desktop">{desktop_pages}</div><div class="flipbook-mobile"><div class="flipbook-mobile__track" data-mobile-track>{mobile_pages}</div></div></div>
   </section>
 </main>
 '''
             flipbook_scripts = [JS_DIR / 'reader.js']
             if any(page.get('interactives') for page in pages):
                 flipbook_scripts.append(JS_DIR / 'interactive.js')
-            write_page(chapter['flipbook_output'], page_shell(chapter['flipbook_output'], chapter['title'] + ' Flipbook', flipbook_body, page_class='reader-page', extra_scripts=flipbook_scripts))
+            write_page(chapter['flipbook_output'], page_shell(chapter['flipbook_output'], chapter['title'] + ' Flipbook', flipbook_body, page_class='reader-page', extra_scripts=flipbook_scripts, global_tree_html=render_global_tree(chapter['flipbook_output'], current_grade_id=grade['id'], current_volume_id=volume['id'], current_chapter_id=chapter['id'], flipbook_context={'chapterId': chapter['id'], 'chapterRange': chapter_range, 'topicPageRanges': topic_page_ranges})))
 
             for idx, topic in enumerate(chapter['topics']):
                 prev_topic = chapter['topics'][idx - 1] if idx > 0 else None
                 next_topic = chapter['topics'][idx + 1] if idx + 1 < len(chapter['topics']) else None
                 tsections = topic['doc']['sections']
-                diagram_html = markdown_fragment_to_html(tsections.get('几何示意图', []), topic['output'], topic['source']) if '几何示意图' in tsections else ''
+                diagram_title, diagram_html = render_optional_section(tsections, DIAGRAM_SECTION_TITLES, topic['output'], topic['source'])
+                legend_title, legend_html = render_optional_section(tsections, LEGEND_SECTION_TITLES, topic['output'], topic['source'])
                 topic_example_html, topic_interactives, _, _ = render_interactive_section(tsections.get('关联例题与解答分析', []), topic['output'], topic['source']) if '关联例题与解答分析' in tsections else ('', [], '', [])
                 nav_links = []
                 if prev_topic:
@@ -1290,14 +1644,15 @@ for grade in site['grades']:
   <ul class="meta-list"><li><a href="{rel_href(topic['output'], chapter['output'])}">所属章节</a></li><li><a href="{rel_href(topic['output'], volume['output'])}">所属册次</a></li><li><a href="{rel_href(topic['output'], grade['output'])}">所属年级</a></li></ul>
   <section class="section-card prose"><h2>知识点概括</h2>{markdown_fragment_to_html(tsections.get('知识点概括', []), topic['output'], topic['source'])}</section>
   <section class="section-card prose"><h2>关联章节总结</h2>{markdown_fragment_to_html(tsections.get('关联章节总结', []), topic['output'], topic['source'])}</section>
-  {f'<section class="section-card prose"><h2>几何示意图</h2>{diagram_html}</section>' if diagram_html else ''}
+  {f'<section class="section-card prose"><h2>{html.escape(diagram_title or "示意图")}</h2>{diagram_html}</section>' if diagram_html else ''}
+  {f'<section class="section-card prose"><h2>{html.escape(legend_title or "图例说明")}</h2>{legend_html}</section>' if legend_html else ''}
   <section class="section-card prose"><h2>详细讲解</h2>{markdown_fragment_to_html(tsections.get('详细讲解', []), topic['output'], topic['source'])}</section>
   <section class="section-card prose example-block"><h2>关联例题与解答分析</h2>{topic_example_html}</section>
   <section class="section-card"><h2>继续学习</h2><div class="topic-nav">{''.join(nav_links)}</div></section>
 </main>
 '''
                 topic_scripts = [JS_DIR / 'interactive.js'] if topic_interactives else None
-                write_page(topic['output'], page_shell(topic['output'], topic['title'], topic_body, extra_scripts=topic_scripts))
+                write_page(topic['output'], page_shell(topic['output'], topic['title'], topic_body, extra_scripts=topic_scripts, global_tree_html=render_global_tree(topic['output'], current_grade_id=grade['id'], current_volume_id=volume['id'], current_chapter_id=chapter['id'], current_topic_id=topic['id'])))
 
 (DATA_DIR / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
 (DATA_DIR / 'tree.json').write_text(json.dumps(tree, ensure_ascii=False, indent=2), encoding='utf-8')

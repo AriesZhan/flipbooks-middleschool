@@ -118,10 +118,36 @@ page_data_checked = 0
 reader_layout_errors: list[str] = []
 interactive_errors: list[str] = []
 interactive_topic_ids = {'g7-v1-c01-t02', 'g7-v1-c03-t03'}
+geometry_topic_ids: set[str] = set()
+geometry_chapter_ids: set[str] = set()
+geometry_errors: list[str] = []
+tree_page_errors: list[str] = []
 search_topics: dict[str, dict] = {}
 for item in load_json(html_root / '_data' / 'search-core.json') or []:
     if isinstance(item, dict) and item.get('type') == 'topic':
         search_topics[item['id']] = item
+
+for path in topic_files:
+    if '```geometry' not in path.read_text(encoding='utf-8'):
+        continue
+    grade_code = f'g{path.parents[2].name.split("-")[-1]}'
+    volume_code = f'v{path.parents[1].name.split("-")[-1]}'
+    chapter_match = re.match(r'(\d+)', path.parent.name)
+    topic_match = re.match(r'(\d+)', path.stem)
+    if chapter_match and topic_match:
+        geometry_topic_ids.add(
+            f'{grade_code}-{volume_code}-c{int(chapter_match.group(1)):02d}-t{int(topic_match.group(1)):02d}'
+        )
+
+for path in chapter_dirs:
+    index_path = path / 'index.md'
+    if not index_path.exists() or '```geometry' not in index_path.read_text(encoding='utf-8'):
+        continue
+    grade_code = f'g{path.parents[1].name.split("-")[-1]}'
+    volume_code = f'v{path.parents[0].name.split("-")[-1]}'
+    chapter_match = re.match(r'(\d+)', path.name)
+    if chapter_match:
+        geometry_chapter_ids.add(f'{grade_code}-{volume_code}-c{int(chapter_match.group(1)):02d}')
 
 if isinstance(manifest, dict):
     for chapter in manifest.get('chapters', []):
@@ -155,6 +181,14 @@ if isinstance(manifest, dict):
                     page_data_errors.append(f'owner-not-in-tree:{page_path.name}:{page["ownerId"]}')
                 if not valid_range(page.get('pageRange'), total_pages):
                     page_data_errors.append(f'invalid-page-range:{page_path.name}:{page["pageNo"]}:{page.get("pageRange")}')
+                if page['ownerId'] in geometry_topic_ids and page.get('sectionType') == 'topic-diagram':
+                    page_html = str(page.get('html', ''))
+                    if 'diagram-block--geometry' not in page_html:
+                        geometry_errors.append(f'missing-page-geometry-block:{page_path.name}:{page["ownerId"]}:{page["pageNo"]}')
+                    if '<svg' not in page_html:
+                        geometry_errors.append(f'missing-page-inline-svg:{page_path.name}:{page["ownerId"]}:{page["pageNo"]}')
+                    if '示意图生成失败，已回退为源码展示。' in page_html:
+                        geometry_errors.append(f'unexpected-geometry-fallback:{page_path.name}:{page["ownerId"]}:{page["pageNo"]}')
             for topic in (item for item in manifest.get('topics', []) if item['chapterId'] == chapter['id']):
                 topic_range = topic.get('pageRange', {}).get(variant) if isinstance(topic.get('pageRange'), dict) else None
                 if not valid_range(topic_range, total_pages):
@@ -175,11 +209,11 @@ if isinstance(manifest, dict):
             flipbook_html = flipbook_path.read_text(encoding='utf-8')
             required_tokens = [
                 'data-reader-tree',
-                'data-tree-toggle',
-                'data-tree-node',
+                'data-global-tree-toggle',
+                'data-global-tree-node',
+                'data-global-tree-panel',
                 'data-mobile-track',
                 'reader-sidebar',
-                'flipbook-layout',
             ]
             missing_tokens = [token for token in required_tokens if token not in flipbook_html]
             if missing_tokens:
@@ -207,6 +241,40 @@ if isinstance(manifest, dict):
         for token in ['data-interactive-id', 'data-interactive-payload', '_assets/js/interactive.js']:
             if token not in topic_html:
                 interactive_errors.append(f'missing-topic-hook:{topic["id"]}:{token}')
+
+    for topic in manifest.get('topics', []):
+        if topic['id'] not in geometry_topic_ids:
+            continue
+        topic_path = html_root / Path(topic['href'])
+        if not topic_path.exists():
+            geometry_errors.append(f'missing-geometry-topic-page:{topic["id"]}')
+            continue
+        topic_html = topic_path.read_text(encoding='utf-8')
+        for token in ['diagram-block--geometry', '<svg', 'aria-label=']:
+            if token not in topic_html:
+                geometry_errors.append(f'missing-geometry-topic-hook:{topic["id"]}:{token}')
+        if '示意图生成失败，已回退为源码展示。' in topic_html:
+            geometry_errors.append(f'geometry-topic-used-fallback:{topic["id"]}')
+
+    for chapter in manifest.get('chapters', []):
+        if chapter['id'] not in geometry_chapter_ids:
+            continue
+        chapter_path = html_root / Path(chapter['href'])
+        if not chapter_path.exists():
+            geometry_errors.append(f'missing-geometry-chapter-page:{chapter["id"]}')
+            continue
+        chapter_html = chapter_path.read_text(encoding='utf-8')
+        for token in ['diagram-block--geometry', '<svg', 'aria-label=']:
+            if token not in chapter_html:
+                geometry_errors.append(f'missing-geometry-chapter-hook:{chapter["id"]}:{token}')
+        if '示意图生成失败，已回退为源码展示。' in chapter_html:
+            geometry_errors.append(f'geometry-chapter-used-fallback:{chapter["id"]}')
+
+    for html_file in actual_html_files:
+        html_text = html_file.read_text(encoding='utf-8')
+        for token in ['data-global-tree-layout', 'data-global-tree-panel', 'data-global-tree-toggle', 'data-reader-tree']:
+            if token not in html_text:
+                tree_page_errors.append(f'missing-global-tree-hook:{html_file.relative_to(root)}:{token}')
 
 broken_refs: list[dict[str, str]] = []
 checked_refs = 0
@@ -247,6 +315,8 @@ report = {
     'pageDataErrors': page_data_errors,
     'readerLayoutErrors': reader_layout_errors,
     'interactiveErrors': interactive_errors,
+    'geometryErrors': geometry_errors,
+    'treePageErrors': tree_page_errors,
     'checkedReferenceCount': checked_refs,
     'missingRequiredFiles': missing_required,
     'brokenReferences': broken_refs,
@@ -268,6 +338,10 @@ print('EXPECTED_READER_LAYOUT_ERRORS=0')
 print(f'ACTUAL_READER_LAYOUT_ERRORS={len(reader_layout_errors)}')
 print('EXPECTED_INTERACTIVE_ERRORS=0')
 print(f'ACTUAL_INTERACTIVE_ERRORS={len(interactive_errors)}')
+print('EXPECTED_GEOMETRY_ERRORS=0')
+print(f'ACTUAL_GEOMETRY_ERRORS={len(geometry_errors)}')
+print('EXPECTED_TREE_PAGE_ERRORS=0')
+print(f'ACTUAL_TREE_PAGE_ERRORS={len(tree_page_errors)}')
 print(f'EXPECTED_BROKEN_REFERENCES=0')
 print(f'ACTUAL_BROKEN_REFERENCES={len(broken_refs)}')
 print(f'ACTUAL_CHECKED_REFERENCES={checked_refs}')
@@ -282,6 +356,8 @@ if (
     or page_data_errors
     or reader_layout_errors
     or interactive_errors
+    or geometry_errors
+    or tree_page_errors
 ):
     raise SystemExit(1)
 PY
