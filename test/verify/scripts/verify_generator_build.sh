@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)"
 TMP_DIR="$ROOT_DIR/test/tmp"
 LOG_PATH="$TMP_DIR/generator-build.log"
-GENERATOR_PATH="/tmp/generate_flipbooks.py"
+GENERATOR_PATH="$ROOT_DIR/scripts/generate_flipbooks.py"
 
 mkdir -p "$TMP_DIR"
 
@@ -13,6 +13,9 @@ if [[ ! -f "$GENERATOR_PATH" ]]; then
   echo "ACTUAL_GENERATOR_PATH=missing"
   exit 1
 fi
+
+echo "EXPECTED_GENERATOR_PATH=$GENERATOR_PATH"
+echo "ACTUAL_GENERATOR_PATH=$GENERATOR_PATH"
 
 python3 -W error::SyntaxWarning "$GENERATOR_PATH" >"$LOG_PATH" 2>&1
 
