@@ -437,6 +437,61 @@ def build_page_group(chapter_id: str, start_page_no: int, owner_id: str, owner_t
     return group_pages, page_no, page_range
 
 
+def render_reader_tree(grade: dict, volume: dict, chapter: dict, page_output: Path, chapter_range: List[int], topic_page_ranges: Dict[str, List[int]]) -> str:
+    chapter_links = []
+    for chapter_item in volume['chapters']:
+        if chapter_item['id'] == chapter['id']:
+            topic_links = []
+            for topic in chapter['topics']:
+                topic_range = topic_page_ranges[topic['id']]
+                topic_links.append(
+                    f'<li><button class="reader-tree__node reader-tree__node--topic" type="button" '
+                    f'data-tree-node data-owner-id="{topic["id"]}" data-target-page="{topic_range[0]}">'
+                    f'<span>{html.escape(topic["title"])}' + '</span>'
+                    + f'<span class="reader-tree__meta">第 {topic_range[0]}-{topic_range[1]} 页</span></button></li>'
+                )
+            chapter_links.append(f'''
+<details class="reader-tree__group reader-tree__group--chapter" open>
+  <summary class="reader-tree__summary"><span>{html.escape(chapter_item['title'])}</span><span class="reader-tree__meta">当前章节</span></summary>
+  <div class="reader-tree__children">
+    <button class="reader-tree__node reader-tree__node--chapter" type="button" data-tree-node data-owner-id="{chapter_item['id']}" data-target-page="{chapter_range[0]}">
+      <span>章节导读与收束</span><span class="reader-tree__meta">第 {chapter_range[0]}-{chapter_range[1]} 页</span>
+    </button>
+    <ul class="reader-tree__topic-list">{''.join(topic_links)}</ul>
+  </div>
+</details>''')
+            continue
+        flip_href = rel_href(page_output, chapter_item['flipbook_output'])
+        chapter_href = rel_href(page_output, chapter_item['output'])
+        chapter_links.append(f'''
+<details class="reader-tree__group reader-tree__group--chapter">
+  <summary class="reader-tree__summary"><span>{html.escape(chapter_item['title'])}</span><span class="reader-tree__meta">其他章节</span></summary>
+  <div class="reader-tree__children">
+    <a class="reader-tree__link" href="{flip_href}">进入本章 Flipbook</a>
+    <a class="reader-tree__link" href="{chapter_href}">查看章节总览</a>
+  </div>
+</details>''')
+    grade_href = rel_href(page_output, grade['output'])
+    volume_href = rel_href(page_output, volume['output'])
+    return f'''
+<div class="reader-sidebar__panel" data-reader-tree>
+  <div class="reader-sidebar__header">
+    <div>
+      <div class="page-tag">树状目录</div>
+      <h2>知识点结构</h2>
+      <p>左侧目录按册次组织，点击当前章节节点可在右侧跳页，其他章节可直接切换阅读。</p>
+    </div>
+    <button class="btn btn--secondary reader-sidebar__close" type="button" data-tree-close>收起</button>
+  </div>
+  <div class="reader-sidebar__context">
+    <a href="{grade_href}">{html.escape(grade['title'])}</a>
+    <span> / </span>
+    <a href="{volume_href}">{html.escape(volume['title'])}</a>
+  </div>
+  <div class="reader-tree">{''.join(chapter_links)}</div>
+</div>'''
+
+
 def build_manifest_and_tree(site_data: dict) -> Tuple[dict, dict]:
     manifest = {
         'grades': [],
@@ -651,7 +706,28 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 .search-results { display: grid; gap: 14px; }
 .search-empty { color: var(--color-text-tertiary); }
 .flipbook-page { background: rgba(255,255,255,0.98); border: 1px solid var(--color-border-subtle); border-radius: 26px; padding: 28px; min-height: 520px; box-shadow: var(--shadow-soft); }
-.flipbook-shell { max-width: 1040px; margin: 0 auto; }
+.flipbook-shell { max-width: var(--page-max); margin: 0 auto; }
+.flipbook-layout { display: grid; grid-template-columns: minmax(260px, 320px) minmax(0, 1fr); gap: 24px; align-items: start; }
+.reader-main { min-width: 0; }
+.reader-sidebar { position: sticky; top: 84px; }
+.reader-sidebar__panel { background: rgba(255,255,255,0.92); border: 1px solid var(--color-border-subtle); border-radius: 24px; padding: 20px; box-shadow: var(--shadow-soft); backdrop-filter: saturate(180%) blur(20px); }
+.reader-sidebar__header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.reader-sidebar__header h2 { margin: 8px 0 6px; font-family: var(--font-display); font-size: 1.25rem; }
+.reader-sidebar__header p { margin: 0; color: var(--color-text-tertiary); line-height: 1.6; font-size: 14px; }
+.reader-sidebar__context { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; color: var(--color-text-tertiary); font-size: 14px; }
+.reader-sidebar__close { display: none; }
+.reader-tree { display: grid; gap: 12px; }
+.reader-tree__group { margin: 0; border: 1px solid var(--color-border-subtle); border-radius: 18px; background: rgba(255,255,255,0.82); overflow: hidden; }
+.reader-tree__summary { list-style: none; cursor: pointer; padding: 14px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 600; }
+.reader-tree__summary::-webkit-details-marker { display: none; }
+.reader-tree__children { display: grid; gap: 10px; padding: 0 12px 12px; }
+.reader-tree__link, .reader-tree__node { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--color-border-subtle); background: rgba(245,245,247,0.9); color: var(--color-text); font: inherit; text-decoration: none; cursor: pointer; }
+.reader-tree__node:hover, .reader-tree__link:hover { text-decoration: none; border-color: rgba(0,113,227,0.28); }
+.reader-tree__node.is-active { border-color: rgba(0,113,227,0.48); background: rgba(0,113,227,0.10); box-shadow: inset 0 0 0 1px rgba(0,113,227,0.18); }
+.reader-tree__meta { color: var(--color-text-tertiary); font-size: 12px; white-space: nowrap; }
+.reader-tree__topic-list { display: grid; gap: 10px; padding: 0; margin: 0; list-style: none; }
+.reader-tree__drawer-toggle { display: none; }
+.reader-sidebar__backdrop { display: none; }
 .flipbook-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
 .flipbook-counter { color: var(--color-text-tertiary); font-size: 14px; }
 .flipbook-desktop { display: block; }
@@ -663,6 +739,14 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 .kpi-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
 .kpi { padding: 10px 14px; border-radius: 18px; background: rgba(255,255,255,0.1); color: inherit; border: 1px solid rgba(255,255,255,0.16); }
 @media (max-width: 1023px) {
+  .flipbook-layout { display: block; }
+  .reader-tree__drawer-toggle { display: inline-flex; }
+  .reader-sidebar { display: none; position: fixed; inset: 0 auto 0 0; width: min(86vw, 340px); max-width: 340px; padding: 16px 12px; z-index: 60; overflow-y: auto; }
+  .reader-sidebar.is-open { display: block; }
+  .reader-sidebar__panel { min-height: calc(100vh - 32px); }
+  .reader-sidebar__close { display: inline-flex; }
+  .reader-sidebar__backdrop { position: fixed; inset: 0; z-index: 50; border: 0; background: rgba(0,0,0,0.28); }
+  .reader-sidebar__backdrop.is-open { display: block; }
   .flipbook-desktop { display: none; }
   .flipbook-mobile { display: block; }
   .hero { padding: 56px 20px; }
@@ -686,29 +770,119 @@ window.addEventListener('DOMContentLoaded', () => {
 (JS_DIR / 'reader.js').write_text('''
 window.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-reader]').forEach((reader) => {
-    const pages = Array.from(reader.querySelectorAll('[data-page]'));
+    const desktopPages = Array.from(reader.querySelectorAll('[data-page-desktop]'));
+    const mobilePages = Array.from(reader.querySelectorAll('[data-page-mobile]'));
+    const pages = desktopPages.length ? desktopPages : mobilePages;
     if (!pages.length) return;
     const prev = reader.querySelector('[data-action="prev"]');
     const next = reader.querySelector('[data-action="next"]');
     const counter = reader.querySelector('[data-counter]');
+    const mobileTrack = reader.querySelector('[data-mobile-track]');
+    const treeNodes = Array.from(reader.querySelectorAll('[data-tree-node]'));
+    const treeToggle = reader.querySelector('[data-tree-toggle]');
+    const treePanel = reader.querySelector('[data-tree-panel]');
+    const treeClosers = Array.from(reader.querySelectorAll('[data-tree-close]'));
+    const treeBackdrop = reader.querySelector('[data-tree-backdrop]');
     const storageKey = reader.getAttribute('data-storage-key') || '';
     let current = 0;
+    let syncingMobile = false;
     const saved = storageKey ? Number(localStorage.getItem(storageKey)) : NaN;
     if (!Number.isNaN(saved) && saved >= 0 && saved < pages.length) current = saved;
-    const render = () => {
-      pages.forEach((page, index) => { page.hidden = index !== current; });
+    const closeTree = () => {
+      treePanel?.classList.remove('is-open');
+      treeBackdrop?.classList.remove('is-open');
+      if (treeToggle) treeToggle.setAttribute('aria-expanded', 'false');
+    };
+    const openTree = () => {
+      treePanel?.classList.add('is-open');
+      treeBackdrop?.classList.add('is-open');
+      if (treeToggle) treeToggle.setAttribute('aria-expanded', 'true');
+    };
+    const syncDesktop = () => {
+      desktopPages.forEach((page, index) => { page.hidden = index !== current; });
+    };
+    const syncMobile = (behavior = 'auto') => {
+      if (!mobilePages.length) return;
+      syncingMobile = true;
+      mobilePages[current]?.scrollIntoView({ behavior, block: 'nearest', inline: 'start' });
+      window.setTimeout(() => { syncingMobile = false; }, behavior === 'smooth' ? 240 : 80);
+    };
+    const syncTree = () => {
+      const ownerId = pages[current]?.dataset.ownerId || '';
+      treeNodes.forEach((node) => {
+        node.classList.toggle('is-active', node.dataset.ownerId === ownerId);
+      });
+    };
+    const render = (options = {}) => {
+      const shouldScrollMobile = Boolean(options.scrollMobile);
+      const behavior = options.behavior || 'auto';
+      syncDesktop();
       if (counter) counter.textContent = `${current + 1} / ${pages.length}`;
       if (prev) prev.disabled = current === 0;
       if (next) next.disabled = current === pages.length - 1;
       if (storageKey) localStorage.setItem(storageKey, String(current));
+      syncTree();
+      if (shouldScrollMobile) syncMobile(behavior);
     };
-    prev?.addEventListener('click', () => { if (current > 0) { current -= 1; render(); } });
-    next?.addEventListener('click', () => { if (current < pages.length - 1) { current += 1; render(); } });
-    document.addEventListener('keydown', (event) => {
-      if (event.key === 'ArrowLeft' && current > 0) { current -= 1; render(); }
-      if (event.key === 'ArrowRight' && current < pages.length - 1) { current += 1; render(); }
+    prev?.addEventListener('click', () => {
+      if (current > 0) {
+        current -= 1;
+        render({ scrollMobile: true, behavior: 'smooth' });
+      }
     });
-    render();
+    next?.addEventListener('click', () => {
+      if (current < pages.length - 1) {
+        current += 1;
+        render({ scrollMobile: true, behavior: 'smooth' });
+      }
+    });
+    treeToggle?.addEventListener('click', () => {
+      if (treePanel?.classList.contains('is-open')) closeTree();
+      else openTree();
+    });
+    treeClosers.forEach((closer) => closer.addEventListener('click', closeTree));
+    treeNodes.forEach((node) => {
+      node.addEventListener('click', () => {
+        const target = Number(node.dataset.targetPage || '1');
+        if (!Number.isNaN(target) && target >= 1 && target <= pages.length) {
+          current = target - 1;
+          render({ scrollMobile: true, behavior: 'smooth' });
+          closeTree();
+        }
+      });
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.target instanceof HTMLElement && ['INPUT', 'TEXTAREA'].includes(event.target.tagName)) return;
+      if (event.key === 'Escape') closeTree();
+      if (event.key === 'ArrowLeft' && current > 0) {
+        current -= 1;
+        render({ scrollMobile: true, behavior: 'smooth' });
+      }
+      if (event.key === 'ArrowRight' && current < pages.length - 1) {
+        current += 1;
+        render({ scrollMobile: true, behavior: 'smooth' });
+      }
+    });
+    mobileTrack?.addEventListener('scroll', () => {
+      if (syncingMobile) return;
+      let nextIndex = current;
+      let minOffset = Number.POSITIVE_INFINITY;
+      mobilePages.forEach((page, index) => {
+        const offset = Math.abs(page.offsetLeft - mobileTrack.scrollLeft);
+        if (offset < minOffset) {
+          minOffset = offset;
+          nextIndex = index;
+        }
+      });
+      if (nextIndex !== current) {
+        current = nextIndex;
+        render({ scrollMobile: false });
+      }
+    }, { passive: true });
+    render({ scrollMobile: false });
+    if (mobilePages.length && window.matchMedia('(max-width: 1023px)').matches) {
+      syncMobile('auto');
+    }
   });
 });
 ''', encoding='utf-8')
@@ -923,20 +1097,36 @@ for grade in site['grades']:
                 topic_range = topic_page_ranges[topic['id']]
                 manifest_lookup[topic['id']]['pageRange'] = device_page_range(topic_range[0], topic_range[1])
                 tree_lookup[topic['id']]['pageRange'] = device_page_range(topic_range[0], topic_range[1])
+            reader_tree_html = render_reader_tree(grade, volume, chapter, chapter['flipbook_output'], chapter_range, topic_page_ranges)
             desktop_json = PAGE_DATA_DIR / f'{chapter["id"]}.desktop.json'
             mobile_json = PAGE_DATA_DIR / f'{chapter["id"]}.mobile.json'
             desktop_json.write_text(json.dumps(pages, ensure_ascii=False, indent=2), encoding='utf-8')
             mobile_json.write_text(json.dumps(pages, ensure_ascii=False, indent=2), encoding='utf-8')
-            desktop_pages = ''.join([f'<article class="flipbook-page prose" data-page><div class="page-tag">第 {p["pageNo"]} 页 · {html.escape(p["label"])}' + f'</div>{p["html"]}</article>' for p in pages])
-            mobile_pages = ''.join([f'<article class="flipbook-page prose"><div class="page-tag">第 {p["pageNo"]} 页 · {html.escape(p["label"])}' + f'</div>{p["html"]}</article>' for p in pages])
+            desktop_pages = ''.join([
+                f'<article class="flipbook-page prose" data-page-desktop data-page-no="{p["pageNo"]}" '
+                f'data-owner-id="{p["ownerId"]}" data-owner-type="{p["ownerType"]}" '
+                f'data-section-type="{p["sectionType"]}" hidden><div class="page-tag">第 {p["pageNo"]} 页 · {html.escape(p["label"])}'
+                + f'</div>{p["html"]}</article>'
+                for p in pages
+            ])
+            mobile_pages = ''.join([
+                f'<article class="flipbook-page prose" data-page-mobile data-page-no="{p["pageNo"]}" '
+                f'data-owner-id="{p["ownerId"]}" data-owner-type="{p["ownerType"]}" '
+                f'data-section-type="{p["sectionType"]}"><div class="page-tag">第 {p["pageNo"]} 页 · {html.escape(p["label"])}'
+                + f'</div>{p["html"]}</article>'
+                for p in pages
+            ])
             flipbook_body = f'''
 <main class="page-shell">
   {breadcrumb_html([('首页', rel_to_math_root(chapter['flipbook_output'])), (grade['title'], rel_href(chapter['flipbook_output'], grade['output'])), (volume['title'], rel_href(chapter['flipbook_output'], volume['output'])), (chapter['title'], rel_href(chapter['flipbook_output'], chapter['output'])), ('Flipbook', '#')])}
   <section class="hero hero--light"><h1>{html.escape(chapter['title'])} · Flipbook</h1><p>桌面端提供章节级翻页阅读，移动端自动退化为 scroll-snap slipbook。</p><div class="hero__actions"><a class="btn btn--secondary" href="{rel_href(chapter['flipbook_output'], chapter['output'])}">返回章节总览</a></div></section>
   <section class="flipbook-shell" data-reader data-storage-key="reading::{chapter['id']}">
-    <div class="flipbook-toolbar"><div class="hero__actions"><button class="btn btn--secondary" type="button" data-action="prev">上一页</button><button class="btn btn--primary" type="button" data-action="next">下一页</button></div><div class="flipbook-counter" data-counter></div></div>
-    <div class="flipbook-desktop">{desktop_pages}</div>
-    <div class="flipbook-mobile"><div class="flipbook-mobile__track">{mobile_pages}</div></div>
+    <div class="flipbook-toolbar"><div class="hero__actions"><button class="btn btn--secondary" type="button" data-tree-toggle aria-expanded="false">目录</button><button class="btn btn--secondary" type="button" data-action="prev">上一页</button><button class="btn btn--primary" type="button" data-action="next">下一页</button></div><div class="flipbook-counter" data-counter></div></div>
+    <div class="flipbook-layout">
+      <aside class="reader-sidebar" data-tree-panel>{reader_tree_html}</aside>
+      <button class="reader-sidebar__backdrop" type="button" data-tree-close data-tree-backdrop aria-label="关闭目录"></button>
+      <div class="reader-main"><div class="flipbook-desktop">{desktop_pages}</div><div class="flipbook-mobile"><div class="flipbook-mobile__track" data-mobile-track>{mobile_pages}</div></div></div>
+    </div>
   </section>
 </main>
 '''

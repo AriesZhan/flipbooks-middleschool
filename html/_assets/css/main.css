@@ -69,7 +69,28 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 .search-results { display: grid; gap: 14px; }
 .search-empty { color: var(--color-text-tertiary); }
 .flipbook-page { background: rgba(255,255,255,0.98); border: 1px solid var(--color-border-subtle); border-radius: 26px; padding: 28px; min-height: 520px; box-shadow: var(--shadow-soft); }
-.flipbook-shell { max-width: 1040px; margin: 0 auto; }
+.flipbook-shell { max-width: var(--page-max); margin: 0 auto; }
+.flipbook-layout { display: grid; grid-template-columns: minmax(260px, 320px) minmax(0, 1fr); gap: 24px; align-items: start; }
+.reader-main { min-width: 0; }
+.reader-sidebar { position: sticky; top: 84px; }
+.reader-sidebar__panel { background: rgba(255,255,255,0.92); border: 1px solid var(--color-border-subtle); border-radius: 24px; padding: 20px; box-shadow: var(--shadow-soft); backdrop-filter: saturate(180%) blur(20px); }
+.reader-sidebar__header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.reader-sidebar__header h2 { margin: 8px 0 6px; font-family: var(--font-display); font-size: 1.25rem; }
+.reader-sidebar__header p { margin: 0; color: var(--color-text-tertiary); line-height: 1.6; font-size: 14px; }
+.reader-sidebar__context { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; color: var(--color-text-tertiary); font-size: 14px; }
+.reader-sidebar__close { display: none; }
+.reader-tree { display: grid; gap: 12px; }
+.reader-tree__group { margin: 0; border: 1px solid var(--color-border-subtle); border-radius: 18px; background: rgba(255,255,255,0.82); overflow: hidden; }
+.reader-tree__summary { list-style: none; cursor: pointer; padding: 14px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 600; }
+.reader-tree__summary::-webkit-details-marker { display: none; }
+.reader-tree__children { display: grid; gap: 10px; padding: 0 12px 12px; }
+.reader-tree__link, .reader-tree__node { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--color-border-subtle); background: rgba(245,245,247,0.9); color: var(--color-text); font: inherit; text-decoration: none; cursor: pointer; }
+.reader-tree__node:hover, .reader-tree__link:hover { text-decoration: none; border-color: rgba(0,113,227,0.28); }
+.reader-tree__node.is-active { border-color: rgba(0,113,227,0.48); background: rgba(0,113,227,0.10); box-shadow: inset 0 0 0 1px rgba(0,113,227,0.18); }
+.reader-tree__meta { color: var(--color-text-tertiary); font-size: 12px; white-space: nowrap; }
+.reader-tree__topic-list { display: grid; gap: 10px; padding: 0; margin: 0; list-style: none; }
+.reader-tree__drawer-toggle { display: none; }
+.reader-sidebar__backdrop { display: none; }
 .flipbook-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
 .flipbook-counter { color: var(--color-text-tertiary); font-size: 14px; }
 .flipbook-desktop { display: block; }
@@ -81,6 +102,14 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 .kpi-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
 .kpi { padding: 10px 14px; border-radius: 18px; background: rgba(255,255,255,0.1); color: inherit; border: 1px solid rgba(255,255,255,0.16); }
 @media (max-width: 1023px) {
+  .flipbook-layout { display: block; }
+  .reader-tree__drawer-toggle { display: inline-flex; }
+  .reader-sidebar { display: none; position: fixed; inset: 0 auto 0 0; width: min(86vw, 340px); max-width: 340px; padding: 16px 12px; z-index: 60; overflow-y: auto; }
+  .reader-sidebar.is-open { display: block; }
+  .reader-sidebar__panel { min-height: calc(100vh - 32px); }
+  .reader-sidebar__close { display: inline-flex; }
+  .reader-sidebar__backdrop { position: fixed; inset: 0; z-index: 50; border: 0; background: rgba(0,0,0,0.28); }
+  .reader-sidebar__backdrop.is-open { display: block; }
   .flipbook-desktop { display: none; }
   .flipbook-mobile { display: block; }
   .hero { padding: 56px 20px; }

@@ -114,6 +114,7 @@ if isinstance(manifest, dict):
 tree_ids = collect_tree_ids(tree) if isinstance(tree, dict) else set()
 page_data_errors: list[str] = []
 page_data_checked = 0
+reader_layout_errors: list[str] = []
 
 if isinstance(manifest, dict):
     for chapter in manifest.get('chapters', []):
@@ -154,6 +155,22 @@ if isinstance(manifest, dict):
                     continue
                 if topic['id'] not in owners:
                     page_data_errors.append(f'topic-owner-missing:{topic["id"]}:{variant}')
+        flipbook_path = html_root / Path(chapter['flipbookHref'])
+        if not flipbook_path.exists():
+            reader_layout_errors.append(f'missing-flipbook:{chapter["id"]}')
+        else:
+            flipbook_html = flipbook_path.read_text(encoding='utf-8')
+            required_tokens = [
+                'data-reader-tree',
+                'data-tree-toggle',
+                'data-tree-node',
+                'data-mobile-track',
+                'reader-sidebar',
+                'flipbook-layout',
+            ]
+            missing_tokens = [token for token in required_tokens if token not in flipbook_html]
+            if missing_tokens:
+                reader_layout_errors.append(f'missing-reader-hooks:{chapter["id"]}:{"|".join(missing_tokens)}')
 
 broken_refs: list[dict[str, str]] = []
 checked_refs = 0
@@ -192,6 +209,7 @@ report = {
     'actualManifestVolumeCount': manifest_volume_count,
     'checkedPageDataEntries': page_data_checked,
     'pageDataErrors': page_data_errors,
+    'readerLayoutErrors': reader_layout_errors,
     'checkedReferenceCount': checked_refs,
     'missingRequiredFiles': missing_required,
     'brokenReferences': broken_refs,
@@ -209,6 +227,8 @@ print(f'ACTUAL_MANIFEST_TOPIC_COUNT={manifest_topic_count if manifest_topic_coun
 print('EXPECTED_PAGE_DATA_ERRORS=0')
 print(f'ACTUAL_PAGE_DATA_ERRORS={len(page_data_errors)}')
 print(f'ACTUAL_CHECKED_PAGE_DATA_ENTRIES={page_data_checked}')
+print('EXPECTED_READER_LAYOUT_ERRORS=0')
+print(f'ACTUAL_READER_LAYOUT_ERRORS={len(reader_layout_errors)}')
 print(f'EXPECTED_BROKEN_REFERENCES=0')
 print(f'ACTUAL_BROKEN_REFERENCES={len(broken_refs)}')
 print(f'ACTUAL_CHECKED_REFERENCES={checked_refs}')
@@ -221,6 +241,7 @@ if (
     or tree_topic_count != len(topic_files)
     or manifest_topic_count != len(topic_files)
     or page_data_errors
+    or reader_layout_errors
 ):
     raise SystemExit(1)
 PY
