@@ -380,29 +380,141 @@ def chapter_summary(chapter: dict) -> str:
     return '\n'.join(chapter['doc']['sections'].get('概括总结', [])).strip()
 
 
-manifest = {'grades': [], 'chapters': [], 'topics': []}
+def build_manifest_and_tree(site_data: dict) -> Tuple[dict, dict]:
+    manifest = {
+        'grades': [],
+        'volumes': [],
+        'chapters': [],
+        'topics': [],
+        'counts': {
+            'gradeCount': len(site_data['grades']),
+            'volumeCount': 0,
+            'chapterCount': 0,
+            'topicCount': 0,
+        }
+    }
+    tree = {
+        'id': 'math',
+        'type': 'root',
+        'title': site_data['title'],
+        'href': 'math/index.html',
+        'children': [],
+    }
+    for grade in site_data['grades']:
+        grade_href = f'math/{grade["id"]}/index.html'
+        grade_entry = {
+            'id': grade['id'],
+            'title': grade['title'],
+            'href': grade_href,
+            'volumeIds': [],
+            'chapterCount': 0,
+            'topicCount': 0,
+        }
+        grade_node = {
+            'id': grade['id'],
+            'type': 'grade',
+            'title': grade['title'],
+            'href': grade_href,
+            'children': [],
+        }
+        for volume in grade['volumes']:
+            manifest['counts']['volumeCount'] += 1
+            volume_href = f'math/{grade["id"]}/{volume["code"]}/index.html'
+            volume_entry = {
+                'id': volume['id'],
+                'title': volume['title'],
+                'gradeId': grade['id'],
+                'href': volume_href,
+                'chapterIds': [],
+                'chapterCount': len(volume['chapters']),
+                'topicCount': sum(len(chapter['topics']) for chapter in volume['chapters']),
+            }
+            volume_node = {
+                'id': volume['id'],
+                'type': 'volume',
+                'title': volume['title'],
+                'gradeId': grade['id'],
+                'href': volume_href,
+                'children': [],
+            }
+            grade_entry['volumeIds'].append(volume['id'])
+            grade_entry['chapterCount'] += len(volume['chapters'])
+            grade_entry['topicCount'] += volume_entry['topicCount']
+            for chapter in volume['chapters']:
+                manifest['counts']['chapterCount'] += 1
+                chapter_href = f'math/{grade["id"]}/{volume["code"]}/{chapter["code"]}/index.html'
+                flipbook_href = f'math/{grade["id"]}/{volume["code"]}/{chapter["code"]}/flipbook/index.html'
+                chapter_entry = {
+                    'id': chapter['id'],
+                    'title': chapter['title'],
+                    'gradeId': grade['id'],
+                    'volumeId': volume['id'],
+                    'href': chapter_href,
+                    'flipbookHref': flipbook_href,
+                    'summary': chapter_summary(chapter),
+                    'order': chapter['order'],
+                    'topicIds': [],
+                }
+                chapter_node = {
+                    'id': chapter['id'],
+                    'type': 'chapter',
+                    'title': chapter['title'],
+                    'gradeId': grade['id'],
+                    'volumeId': volume['id'],
+                    'href': chapter_href,
+                    'flipbookHref': flipbook_href,
+                    'summary': chapter_entry['summary'],
+                    'children': [],
+                }
+                volume_entry['chapterIds'].append(chapter['id'])
+                for topic in chapter['topics']:
+                    manifest['counts']['topicCount'] += 1
+                    topic_href = f'math/{grade["id"]}/{volume["code"]}/{chapter["code"]}/{topic["code"]}/index.html'
+                    topic_entry = {
+                        'id': topic['id'],
+                        'title': topic['title'],
+                        'gradeId': grade['id'],
+                        'volumeId': volume['id'],
+                        'chapterId': chapter['id'],
+                        'href': topic_href,
+                        'summary': topic_summary(topic),
+                        'order': topic['order'],
+                    }
+                    topic_node = {
+                        'id': topic['id'],
+                        'type': 'topic',
+                        'title': topic['title'],
+                        'gradeId': grade['id'],
+                        'volumeId': volume['id'],
+                        'chapterId': chapter['id'],
+                        'href': topic_href,
+                        'summary': topic_entry['summary'],
+                        'children': [],
+                    }
+                    chapter_entry['topicIds'].append(topic['id'])
+                    chapter_node['children'].append(topic_node)
+                    manifest['topics'].append(topic_entry)
+                volume_node['children'].append(chapter_node)
+                manifest['chapters'].append(chapter_entry)
+            grade_node['children'].append(volume_node)
+            manifest['volumes'].append(volume_entry)
+        manifest['grades'].append(grade_entry)
+        tree['children'].append(grade_node)
+    tree['counts'] = manifest['counts']
+    return manifest, tree
+
+
+manifest, tree = build_manifest_and_tree(site)
 search_entries = []
 
 for grade in site['grades']:
-    manifest['grades'].append({'id': grade['id'], 'title': grade['title'], 'href': f'math/{grade["id"]}/index.html'})
     for volume in grade['volumes']:
         for chapter in volume['chapters']:
-            manifest['chapters'].append({
-                'id': chapter['id'], 'title': chapter['title'], 'gradeId': grade['id'], 'volumeId': volume['id'],
-                'href': f'math/{grade["id"]}/{volume["code"]}/{chapter["code"]}/index.html',
-                'flipbookHref': f'math/{grade["id"]}/{volume["code"]}/{chapter["code"]}/flipbook/index.html',
-                'summary': chapter_summary(chapter)
-            })
             search_entries.append({
                 'id': chapter['id'], 'type': 'chapter', 'title': chapter['title'], 'summary': chapter_summary(chapter),
                 'grade': grade['title'], 'volume': volume['title'], 'href': f'../{grade["id"]}/{volume["code"]}/{chapter["code"]}/index.html'
             })
             for topic in chapter['topics']:
-                manifest['topics'].append({
-                    'id': topic['id'], 'title': topic['title'], 'gradeId': grade['id'], 'volumeId': volume['id'],
-                    'chapterId': chapter['id'], 'href': f'math/{grade["id"]}/{volume["code"]}/{chapter["code"]}/{topic["code"]}/index.html',
-                    'summary': topic_summary(topic)
-                })
                 search_entries.append({
                     'id': topic['id'], 'type': 'topic', 'title': topic['title'], 'summary': topic_summary(topic),
                     'grade': grade['title'], 'volume': volume['title'], 'chapter': chapter['title'],
@@ -579,6 +691,7 @@ window.addEventListener('DOMContentLoaded', async () => {
 ''', encoding='utf-8')
 
 (DATA_DIR / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
+(DATA_DIR / 'tree.json').write_text(json.dumps(tree, ensure_ascii=False, indent=2), encoding='utf-8')
 (DATA_DIR / 'search-core.json').write_text(json.dumps(search_entries, ensure_ascii=False, indent=2), encoding='utf-8')
 
 root_body = '''

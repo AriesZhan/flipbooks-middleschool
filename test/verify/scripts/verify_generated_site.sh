@@ -52,12 +52,28 @@ topic_files = sorted(
 )
 expected_html_count = 3 + len(grade_dirs) + len(volume_dirs) + len(chapter_dirs) * 2 + len(topic_files)
 actual_html_files = sorted(html_root.glob('**/*.html'))
+manifest_path = html_root / '_data' / 'manifest.json'
+tree_path = html_root / '_data' / 'tree.json'
+
+
+def load_json(path: Path) -> dict | list | None:
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def count_tree_topics(node: dict) -> int:
+    total = 1 if node.get('type') == 'topic' else 0
+    for child in node.get('children', []):
+        total += count_tree_topics(child)
+    return total
 
 required_paths = [
     html_root / 'index.html',
     html_root / 'math' / 'index.html',
     html_root / 'math' / 'search.html',
-    html_root / '_data' / 'manifest.json',
+    manifest_path,
+    tree_path,
     html_root / '_data' / 'search-core.json',
     html_root / 'sitemap.xml',
     html_root / '_assets' / 'css' / 'main.css',
@@ -66,6 +82,11 @@ required_paths = [
     html_root / '_assets' / 'js' / 'search.js',
 ]
 missing_required = [str(path.relative_to(root)) for path in required_paths if not path.exists()]
+manifest = load_json(manifest_path)
+tree = load_json(tree_path)
+tree_topic_count = count_tree_topics(tree) if isinstance(tree, dict) else None
+manifest_topic_count = len(manifest.get('topics', [])) if isinstance(manifest, dict) else None
+manifest_volume_count = len(manifest.get('volumes', [])) if isinstance(manifest, dict) else None
 
 broken_refs: list[dict[str, str]] = []
 checked_refs = 0
@@ -98,6 +119,10 @@ for html_file in actual_html_files:
 report = {
     'expectedHtmlCount': expected_html_count,
     'actualHtmlCount': len(actual_html_files),
+    'expectedTopicCount': len(topic_files),
+    'actualTreeTopicCount': tree_topic_count,
+    'actualManifestTopicCount': manifest_topic_count,
+    'actualManifestVolumeCount': manifest_volume_count,
     'checkedReferenceCount': checked_refs,
     'missingRequiredFiles': missing_required,
     'brokenReferences': broken_refs,
@@ -108,11 +133,21 @@ print(f'EXPECTED_HTML_COUNT={expected_html_count}')
 print(f'ACTUAL_HTML_COUNT={len(actual_html_files)}')
 print(f'EXPECTED_REQUIRED_FILES=0 missing')
 print(f'ACTUAL_MISSING_REQUIRED_FILES={len(missing_required)}')
+print(f'EXPECTED_TREE_TOPIC_COUNT={len(topic_files)}')
+print(f'ACTUAL_TREE_TOPIC_COUNT={tree_topic_count if tree_topic_count is not None else "missing-tree"}')
+print(f'EXPECTED_MANIFEST_TOPIC_COUNT={len(topic_files)}')
+print(f'ACTUAL_MANIFEST_TOPIC_COUNT={manifest_topic_count if manifest_topic_count is not None else "missing-manifest"}')
 print(f'EXPECTED_BROKEN_REFERENCES=0')
 print(f'ACTUAL_BROKEN_REFERENCES={len(broken_refs)}')
 print(f'ACTUAL_CHECKED_REFERENCES={checked_refs}')
 print(f'REPORT_PATH={report_path.relative_to(root)}')
 
-if len(actual_html_files) != expected_html_count or missing_required or broken_refs:
+if (
+    len(actual_html_files) != expected_html_count
+    or missing_required
+    or broken_refs
+    or tree_topic_count != len(topic_files)
+    or manifest_topic_count != len(topic_files)
+):
     raise SystemExit(1)
 PY
