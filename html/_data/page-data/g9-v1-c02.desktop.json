@@ -1,0 +1,97 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第二十二章 二次函数</h2><p>二次函数通过抛物线描述变量之间的二次关系，重点是解析式形式、图像性质、顶点、对称轴及最值问题。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>二次函数通过抛物线描述变量之间的二次关系，重点是解析式形式、图像性质、顶点、对称轴及最值问题。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>二次函数的一般形式为 <code>y=ax²+bx+c(a≠0)</code>。</li><li>当 <code>a&gt;0</code> 时，抛物线开口向上；当 <code>a&lt;0</code> 时，开口向下。</li><li>对称轴为 <code>x=-b/(2a)</code>，顶点是图像最关键的位置。</li><li>顶点式 <code>y=a(x-h)²+k</code> 更适合直接观察顶点和图像平移。</li><li>二次函数最常见的应用是最值问题，例如最大面积、最短时间、最低成本等。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "二次函数的表达形式",
+    "html": "<div class=\"page-tag\">知识点</div><h2>二次函数的表达形式</h2><p>理解一般式和顶点式各自适合的场景。</p>\n<p>二次函数通过抛物线描述变量之间的二次关系，重点是解析式形式、图像性质、顶点、对称轴及最值问题。</p>"
+  },
+  {
+    "pageNo": 5,
+    "label": "二次函数的表达形式 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>二次函数的表达形式</h2><ul><li>二次函数的一般形式为 <code>y=ax²+bx+c(a≠0)</code>。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "二次函数的表达形式 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>二次函数的表达形式</h2><p><strong>示例 1</strong>：求函数 <code>y=x²-4x+3</code> 的顶点坐标。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>对称轴 <code>x=-(-4)/(2×1)=2</code></li><li>代入 <code>x=2</code>，得 <code>y=4-8+3=-1</code></li><li>所以顶点坐标为 <code>(2,-1)</code>。</li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "图像与开口方向",
+    "html": "<div class=\"page-tag\">知识点</div><h2>图像与开口方向</h2><p>由系数判断抛物线的形状和方向。</p>\n<p>二次函数通过抛物线描述变量之间的二次关系，重点是解析式形式、图像性质、顶点、对称轴及最值问题。</p>"
+  },
+  {
+    "pageNo": 8,
+    "label": "图像与开口方向 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>图像与开口方向</h2><ul><li>当 <code>a&gt;0</code> 时，抛物线开口向上；当 <code>a&lt;0</code> 时，开口向下。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "图像与开口方向 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>图像与开口方向</h2><p><strong>示例 1</strong>：求函数 <code>y=x²-4x+3</code> 的顶点坐标。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>对称轴 <code>x=-(-4)/(2×1)=2</code></li><li>代入 <code>x=2</code>，得 <code>y=4-8+3=-1</code></li><li>所以顶点坐标为 <code>(2,-1)</code>。</li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "顶点与对称轴",
+    "html": "<div class=\"page-tag\">知识点</div><h2>顶点与对称轴</h2><p>抓住抛物线最关键的结构特征。</p>\n<p>二次函数通过抛物线描述变量之间的二次关系，重点是解析式形式、图像性质、顶点、对称轴及最值问题。</p>"
+  },
+  {
+    "pageNo": 11,
+    "label": "顶点与对称轴 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>顶点与对称轴</h2><ul><li>对称轴为 <code>x=-b/(2a)</code>，顶点是图像最关键的位置。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "顶点与对称轴 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>顶点与对称轴</h2><p><strong>示例 1</strong>：求函数 <code>y=x²-4x+3</code> 的顶点坐标。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>对称轴 <code>x=-(-4)/(2×1)=2</code></li><li>代入 <code>x=2</code>，得 <code>y=4-8+3=-1</code></li><li>所以顶点坐标为 <code>(2,-1)</code>。</li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "平移变换",
+    "html": "<div class=\"page-tag\">知识点</div><h2>平移变换</h2><p>理解函数图像位置变化与式子的对应关系。</p>\n<p>二次函数通过抛物线描述变量之间的二次关系，重点是解析式形式、图像性质、顶点、对称轴及最值问题。</p>"
+  },
+  {
+    "pageNo": 14,
+    "label": "平移变换 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>平移变换</h2><ul><li>顶点式 <code>y=a(x-h)²+k</code> 更适合直接观察顶点和图像平移。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "平移变换 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>平移变换</h2><p><strong>示例 1</strong>：求函数 <code>y=x²-4x+3</code> 的顶点坐标。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>对称轴 <code>x=-(-4)/(2×1)=2</code></li><li>代入 <code>x=2</code>，得 <code>y=4-8+3=-1</code></li><li>所以顶点坐标为 <code>(2,-1)</code>。</li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "最值与应用",
+    "html": "<div class=\"page-tag\">知识点</div><h2>最值与应用</h2><p>利用抛物线解决最优方案与最值问题。</p>\n<p>二次函数通过抛物线描述变量之间的二次关系，重点是解析式形式、图像性质、顶点、对称轴及最值问题。</p>"
+  },
+  {
+    "pageNo": 17,
+    "label": "最值与应用 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>最值与应用</h2><ul><li>二次函数最常见的应用是最值问题，例如最大面积、最短时间、最低成本等。</li></ul>"
+  },
+  {
+    "pageNo": 18,
+    "label": "最值与应用 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>最值与应用</h2><p><strong>示例 1</strong>：求函数 <code>y=x²-4x+3</code> 的顶点坐标。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>对称轴 <code>x=-(-4)/(2×1)=2</code></li><li>代入 <code>x=2</code>，得 <code>y=4-8+3=-1</code></li><li>所以顶点坐标为 <code>(2,-1)</code>。</li></ul>"
+  },
+  {
+    "pageNo": 19,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]

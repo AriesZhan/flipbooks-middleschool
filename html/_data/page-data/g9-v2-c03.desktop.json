@@ -1,0 +1,82 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第二十八章 锐角三角函数</h2><p>锐角三角函数把直角三角形中的边长关系与角联系起来，是解决测量与解直角三角形问题的核心工具。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>锐角三角函数把直角三角形中的边长关系与角联系起来，是解决测量与解直角三角形问题的核心工具。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>在直角三角形中，对某个锐角而言，<code>sin</code>、<code>cos</code>、<code>tan</code> 分别表示不同边比。</li><li>特殊角 <code>30°</code>、<code>45°</code>、<code>60°</code> 的三角函数值必须熟练掌握。</li><li>已知边求角、已知角求边，都是解直角三角形的常见任务。</li><li>仰角与俯角问题本质上都是把实际情境转化为直角三角形。</li><li>三角函数与勾股定理结合使用时最有效。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "锐角三角函数的定义",
+    "html": "<div class=\"page-tag\">知识点</div><h2>锐角三角函数的定义</h2><p>用边比刻画锐角大小特征。</p>\n<p>锐角三角函数把直角三角形中的边长关系与角联系起来，是解决测量与解直角三角形问题的核心工具。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 5,
+    "label": "锐角三角函数的定义 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>锐角三角函数的定义</h2><ul><li>在直角三角形中，对某个锐角而言，<code>sin</code>、<code>cos</code>、<code>tan</code> 分别表示不同边比。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "锐角三角函数的定义 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>锐角三角函数的定义</h2><p><strong>示例 1</strong>：在直角三角形中，若某锐角的对边长为 <code>3</code>，邻边长为 <code>4</code>，求该角的正切值。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>tan</code> 的定义是对边比邻边。</li><li>所以 <code>tanθ=3/4</code></li><li>结果：<code>3/4</code></li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "特殊角的三角函数值",
+    "html": "<div class=\"page-tag\">知识点</div><h2>特殊角的三角函数值</h2><p>熟记 30°、45°、60° 的标准结果。</p>\n<p>锐角三角函数把直角三角形中的边长关系与角联系起来，是解决测量与解直角三角形问题的核心工具。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 8,
+    "label": "特殊角的三角函数值 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>特殊角的三角函数值</h2><ul><li>特殊角 <code>30°</code>、<code>45°</code>、<code>60°</code> 的三角函数值必须熟练掌握。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "特殊角的三角函数值 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>特殊角的三角函数值</h2><p><strong>示例 1</strong>：在直角三角形中，若某锐角的对边长为 <code>3</code>，邻边长为 <code>4</code>，求该角的正切值。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>tan</code> 的定义是对边比邻边。</li><li>所以 <code>tanθ=3/4</code></li><li>结果：<code>3/4</code></li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "解直角三角形",
+    "html": "<div class=\"page-tag\">知识点</div><h2>解直角三角形</h2><p>把边角关系转化为可计算的模型。</p>\n<p>锐角三角函数把直角三角形中的边长关系与角联系起来，是解决测量与解直角三角形问题的核心工具。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 11,
+    "label": "解直角三角形 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>解直角三角形</h2><ul><li>已知边求角、已知角求边，都是解直角三角形的常见任务。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "解直角三角形 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>解直角三角形</h2><p><strong>示例 1</strong>：在直角三角形中，若某锐角的对边长为 <code>3</code>，邻边长为 <code>4</code>，求该角的正切值。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>tan</code> 的定义是对边比邻边。</li><li>所以 <code>tanθ=3/4</code></li><li>结果：<code>3/4</code></li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "仰角、俯角与测量",
+    "html": "<div class=\"page-tag\">知识点</div><h2>仰角、俯角与测量</h2><p>在实际问题中应用三角函数求距离与高度。</p>\n<p>锐角三角函数把直角三角形中的边长关系与角联系起来，是解决测量与解直角三角形问题的核心工具。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 14,
+    "label": "仰角、俯角与测量 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>仰角、俯角与测量</h2><ul><li>仰角与俯角问题本质上都是把实际情境转化为直角三角形。</li><li>三角函数与勾股定理结合使用时最有效。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "仰角、俯角与测量 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>仰角、俯角与测量</h2><p><strong>示例 1</strong>：在直角三角形中，若某锐角的对边长为 <code>3</code>，邻边长为 <code>4</code>，求该角的正切值。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>tan</code> 的定义是对边比邻边。</li><li>所以 <code>tanθ=3/4</code></li><li>结果：<code>3/4</code></li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]

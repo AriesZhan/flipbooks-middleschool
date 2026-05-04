@@ -1,0 +1,97 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第十三章 轴对称</h2><p>轴对称体现了图形的对称美和规律性，重点包括轴对称图形、对称轴、线段垂直平分线、等腰三角形的性质与判定。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>轴对称体现了图形的对称美和规律性，重点包括轴对称图形、对称轴、线段垂直平分线、等腰三角形的性质与判定。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>轴对称图形沿某条直线折叠后，图形的两部分可以完全重合。</li><li>对称点到对称轴的距离相等，对称点连线被对称轴垂直平分。</li><li>线段垂直平分线上的点到线段两个端点距离相等，反过来也成立。</li><li>等腰三角形具有“等边对等角、三线合一”等典型性质。</li><li>轴对称常用于最短路径、作图和证明图形相等关系。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "轴对称图形与对称轴",
+    "html": "<div class=\"page-tag\">知识点</div><h2>轴对称图形与对称轴</h2><p>认识图形沿一条直线翻折重合的特征。</p>\n<p>轴对称体现了图形的对称美和规律性，重点包括轴对称图形、对称轴、线段垂直平分线、等腰三角形的性质与判定。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/cab4b008114669f7.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 5,
+    "label": "轴对称图形与对称轴 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>轴对称图形与对称轴</h2><ul><li>轴对称图形沿某条直线折叠后，图形的两部分可以完全重合。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "轴对称图形与对称轴 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>轴对称图形与对称轴</h2><p><strong>示例 1</strong>：已知 <code>AB=AC</code>，则在 <code>△ABC</code> 中，<code>∠B</code> 与 <code>∠C</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这是等腰三角形。</li><li>等腰三角形两底角相等。</li><li>所以 <code>∠B=∠C</code>。</li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "轴对称的性质",
+    "html": "<div class=\"page-tag\">知识点</div><h2>轴对称的性质</h2><p>理解对应点、对应线段与对称轴之间的关系。</p>\n<p>轴对称体现了图形的对称美和规律性，重点包括轴对称图形、对称轴、线段垂直平分线、等腰三角形的性质与判定。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/cab4b008114669f7.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 8,
+    "label": "轴对称的性质 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>轴对称的性质</h2><ul><li>对称点到对称轴的距离相等，对称点连线被对称轴垂直平分。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "轴对称的性质 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>轴对称的性质</h2><p><strong>示例 1</strong>：已知 <code>AB=AC</code>，则在 <code>△ABC</code> 中，<code>∠B</code> 与 <code>∠C</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这是等腰三角形。</li><li>等腰三角形两底角相等。</li><li>所以 <code>∠B=∠C</code>。</li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "作轴对称图形",
+    "html": "<div class=\"page-tag\">知识点</div><h2>作轴对称图形</h2><p>掌握根据对称轴作出对应图形的方法。</p>\n<p>轴对称体现了图形的对称美和规律性，重点包括轴对称图形、对称轴、线段垂直平分线、等腰三角形的性质与判定。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/cab4b008114669f7.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 11,
+    "label": "作轴对称图形 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>作轴对称图形</h2><ul><li>线段垂直平分线上的点到线段两个端点距离相等，反过来也成立。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "作轴对称图形 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>作轴对称图形</h2><p><strong>示例 1</strong>：已知 <code>AB=AC</code>，则在 <code>△ABC</code> 中，<code>∠B</code> 与 <code>∠C</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这是等腰三角形。</li><li>等腰三角形两底角相等。</li><li>所以 <code>∠B=∠C</code>。</li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "线段垂直平分线",
+    "html": "<div class=\"page-tag\">知识点</div><h2>线段垂直平分线</h2><p>理解垂直平分线的性质和判定。</p>\n<p>轴对称体现了图形的对称美和规律性，重点包括轴对称图形、对称轴、线段垂直平分线、等腰三角形的性质与判定。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/cab4b008114669f7.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 14,
+    "label": "线段垂直平分线 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>线段垂直平分线</h2><ul><li>等腰三角形具有“等边对等角、三线合一”等典型性质。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "线段垂直平分线 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>线段垂直平分线</h2><p><strong>示例 1</strong>：已知 <code>AB=AC</code>，则在 <code>△ABC</code> 中，<code>∠B</code> 与 <code>∠C</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这是等腰三角形。</li><li>等腰三角形两底角相等。</li><li>所以 <code>∠B=∠C</code>。</li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "等腰三角形",
+    "html": "<div class=\"page-tag\">知识点</div><h2>等腰三角形</h2><p>体会轴对称思想在线段和角关系中的应用。</p>\n<p>轴对称体现了图形的对称美和规律性，重点包括轴对称图形、对称轴、线段垂直平分线、等腰三角形的性质与判定。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/cab4b008114669f7.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 17,
+    "label": "等腰三角形 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>等腰三角形</h2><ul><li>轴对称常用于最短路径、作图和证明图形相等关系。</li></ul>"
+  },
+  {
+    "pageNo": 18,
+    "label": "等腰三角形 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>等腰三角形</h2><p><strong>示例 1</strong>：已知 <code>AB=AC</code>，则在 <code>△ABC</code> 中，<code>∠B</code> 与 <code>∠C</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这是等腰三角形。</li><li>等腰三角形两底角相等。</li><li>所以 <code>∠B=∠C</code>。</li></ul>"
+  },
+  {
+    "pageNo": 19,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]

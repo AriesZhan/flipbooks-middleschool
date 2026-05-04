@@ -1,0 +1,97 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第二十七章 相似</h2><p>相似研究“形状相同、大小不同”的图形关系，核心内容包括相似三角形的判定、性质、比例线段和位似。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>相似研究“形状相同、大小不同”的图形关系，核心内容包括相似三角形的判定、性质、比例线段和位似。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>相似图形的对应角相等，对应边成比例。</li><li>相似三角形常用判定包括两角对应相等、两边成比例且夹角相等、三边成比例。</li><li>相似三角形的周长比等于相似比，面积比等于相似比的平方。</li><li>位似是特殊的相似，位似中心到对应点的距离成比例。</li><li>相似常用于测高、测距、放大缩小图样等实际问题。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "相似图形与相似比",
+    "html": "<div class=\"page-tag\">知识点</div><h2>相似图形与相似比</h2><p>理解形状相同而大小成比例的本质。</p>\n<p>相似研究“形状相同、大小不同”的图形关系，核心内容包括相似三角形的判定、性质、比例线段和位似。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/094ac3ffcbc58b1c.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 5,
+    "label": "相似图形与相似比 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>相似图形与相似比</h2><ul><li>相似图形的对应角相等，对应边成比例。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "相似图形与相似比 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>相似图形与相似比</h2><p><strong>示例 1</strong>：若 <code>△ABC∽△DEF</code>，且相似比为 <code>2:3</code>，<code>△ABC</code> 的面积为 <code>8</code>，求 <code>△DEF</code> 的面积。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>面积比等于相似比平方。</li><li><code>S_ABC:S_DEF=4:9</code></li><li>所以 <code>S_DEF=8×9/4=18</code></li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "相似三角形的判定",
+    "html": "<div class=\"page-tag\">知识点</div><h2>相似三角形的判定</h2><p>掌握判断三角形相似的常见条件。</p>\n<p>相似研究“形状相同、大小不同”的图形关系，核心内容包括相似三角形的判定、性质、比例线段和位似。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/094ac3ffcbc58b1c.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 8,
+    "label": "相似三角形的判定 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>相似三角形的判定</h2><ul><li>相似三角形常用判定包括两角对应相等、两边成比例且夹角相等、三边成比例。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "相似三角形的判定 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>相似三角形的判定</h2><p><strong>示例 1</strong>：若 <code>△ABC∽△DEF</code>，且相似比为 <code>2:3</code>，<code>△ABC</code> 的面积为 <code>8</code>，求 <code>△DEF</code> 的面积。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>面积比等于相似比平方。</li><li><code>S_ABC:S_DEF=4:9</code></li><li>所以 <code>S_DEF=8×9/4=18</code></li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "相似三角形的性质",
+    "html": "<div class=\"page-tag\">知识点</div><h2>相似三角形的性质</h2><p>会用对应边成比例和对应角相等解决问题。</p>\n<p>相似研究“形状相同、大小不同”的图形关系，核心内容包括相似三角形的判定、性质、比例线段和位似。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/094ac3ffcbc58b1c.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 11,
+    "label": "相似三角形的性质 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>相似三角形的性质</h2><ul><li>相似三角形的周长比等于相似比，面积比等于相似比的平方。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "相似三角形的性质 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>相似三角形的性质</h2><p><strong>示例 1</strong>：若 <code>△ABC∽△DEF</code>，且相似比为 <code>2:3</code>，<code>△ABC</code> 的面积为 <code>8</code>，求 <code>△DEF</code> 的面积。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>面积比等于相似比平方。</li><li><code>S_ABC:S_DEF=4:9</code></li><li>所以 <code>S_DEF=8×9/4=18</code></li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "位似",
+    "html": "<div class=\"page-tag\">知识点</div><h2>位似</h2><p>把相似变换与中心缩放联系起来。</p>\n<p>相似研究“形状相同、大小不同”的图形关系，核心内容包括相似三角形的判定、性质、比例线段和位似。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/094ac3ffcbc58b1c.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 14,
+    "label": "位似 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>位似</h2><ul><li>位似是特殊的相似，位似中心到对应点的距离成比例。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "位似 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>位似</h2><p><strong>示例 1</strong>：若 <code>△ABC∽△DEF</code>，且相似比为 <code>2:3</code>，<code>△ABC</code> 的面积为 <code>8</code>，求 <code>△DEF</code> 的面积。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>面积比等于相似比平方。</li><li><code>S_ABC:S_DEF=4:9</code></li><li>所以 <code>S_DEF=8×9/4=18</code></li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "相似应用",
+    "html": "<div class=\"page-tag\">知识点</div><h2>相似应用</h2><p>用比例思想解决测高、测距和图形计算。</p>\n<p>相似研究“形状相同、大小不同”的图形关系，核心内容包括相似三角形的判定、性质、比例线段和位似。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/094ac3ffcbc58b1c.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 17,
+    "label": "相似应用 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>相似应用</h2><ul><li>相似常用于测高、测距、放大缩小图样等实际问题。</li></ul>"
+  },
+  {
+    "pageNo": 18,
+    "label": "相似应用 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>相似应用</h2><p><strong>示例 1</strong>：若 <code>△ABC∽△DEF</code>，且相似比为 <code>2:3</code>，<code>△ABC</code> 的面积为 <code>8</code>，求 <code>△DEF</code> 的面积。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>面积比等于相似比平方。</li><li><code>S_ABC:S_DEF=4:9</code></li><li>所以 <code>S_DEF=8×9/4=18</code></li></ul>"
+  },
+  {
+    "pageNo": 19,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第十六章 二次根式</h2><p>二次根式研究含有根号的代数式，重点是有意义条件、最简二次根式、化简和运算规则。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>二次根式研究含有根号的代数式，重点是有意义条件、最简二次根式、化简和运算规则。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>二次根式 <code>√a</code> 有意义时必须满足 <code>a≥0</code>。</li><li>最简二次根式要求被开方数中不含能开得尽方的因数，分母中通常不保留根号。</li><li>根式化简要善于把被开方数分解为完全平方因数与其余因数的乘积。</li><li>同类二次根式才能直接加减，乘除则可用根式性质处理。</li><li>二次根式是连接代数与几何长度计算的重要桥梁。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "二次根式的意义",
+    "html": "<div class=\"page-tag\">知识点</div><h2>二次根式的意义</h2><p>明确二次根式有意义时被开方数必须非负。</p>\n<p>二次根式研究含有根号的代数式，重点是有意义条件、最简二次根式、化简和运算规则。</p>"
+  },
+  {
+    "pageNo": 5,
+    "label": "二次根式的意义 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>二次根式的意义</h2><ul><li>二次根式 <code>√a</code> 有意义时必须满足 <code>a≥0</code>。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "二次根式的意义 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>二次根式的意义</h2><p><strong>示例 1</strong>：化简 <code>√50-2√8</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>√50=√(25×2)=5√2</code></li><li><code>√8=√(4×2)=2√2</code>，所以 <code>2√8=4√2</code></li><li>原式 <code>=5√2-4√2=√2</code></li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "最简二次根式",
+    "html": "<div class=\"page-tag\">知识点</div><h2>最简二次根式</h2><p>学会把根式整理成便于运算的标准形式。</p>\n<p>二次根式研究含有根号的代数式，重点是有意义条件、最简二次根式、化简和运算规则。</p>"
+  },
+  {
+    "pageNo": 8,
+    "label": "最简二次根式 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>最简二次根式</h2><ul><li>最简二次根式要求被开方数中不含能开得尽方的因数，分母中通常不保留根号。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "最简二次根式 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>最简二次根式</h2><p><strong>示例 1</strong>：化简 <code>√50-2√8</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>√50=√(25×2)=5√2</code></li><li><code>√8=√(4×2)=2√2</code>，所以 <code>2√8=4√2</code></li><li>原式 <code>=5√2-4√2=√2</code></li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "二次根式的化简",
+    "html": "<div class=\"page-tag\">知识点</div><h2>二次根式的化简</h2><p>利用完全平方因数对根式进行化简。</p>\n<p>二次根式研究含有根号的代数式，重点是有意义条件、最简二次根式、化简和运算规则。</p>"
+  },
+  {
+    "pageNo": 11,
+    "label": "二次根式的化简 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>二次根式的化简</h2><ul><li>根式化简要善于把被开方数分解为完全平方因数与其余因数的乘积。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "二次根式的化简 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>二次根式的化简</h2><p><strong>示例 1</strong>：化简 <code>√50-2√8</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>√50=√(25×2)=5√2</code></li><li><code>√8=√(4×2)=2√2</code>，所以 <code>2√8=4√2</code></li><li>原式 <code>=5√2-4√2=√2</code></li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "二次根式的运算",
+    "html": "<div class=\"page-tag\">知识点</div><h2>二次根式的运算</h2><p>掌握根式的加减乘除与分母有理化。</p>\n<p>二次根式研究含有根号的代数式，重点是有意义条件、最简二次根式、化简和运算规则。</p>"
+  },
+  {
+    "pageNo": 14,
+    "label": "二次根式的运算 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>二次根式的运算</h2><ul><li>同类二次根式才能直接加减，乘除则可用根式性质处理。</li><li>二次根式是连接代数与几何长度计算的重要桥梁。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "二次根式的运算 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>二次根式的运算</h2><p><strong>示例 1</strong>：化简 <code>√50-2√8</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>√50=√(25×2)=5√2</code></li><li><code>√8=√(4×2)=2√2</code>，所以 <code>2√8=4√2</code></li><li>原式 <code>=5√2-4√2=√2</code></li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]

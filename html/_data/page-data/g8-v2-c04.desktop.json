@@ -1,0 +1,97 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第十九章 一次函数</h2><p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>一次函数的一般形式是 <code>y=kx+b(k≠0)</code>，正比例函数是其特殊情况 <code>y=kx(k≠0)</code>。</li><li><code>k</code> 决定直线的倾斜方向和增减性，<code>b</code> 决定直线与 <code>y</code> 轴交点的位置。</li><li>已知两个点可以确定一条直线，因此也能确定一个一次函数解析式。</li><li>待定系数法是求函数解析式的常见方法。</li><li>一次函数常用于路程—时间、费用—数量、温度变化等线性问题。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "函数的概念",
+    "html": "<div class=\"page-tag\">知识点</div><h2>函数的概念</h2><p>理解一个变量随另一个变量变化的对应关系。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>"
+  },
+  {
+    "pageNo": 5,
+    "label": "函数的概念 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>函数的概念</h2><ul><li>一次函数的一般形式是 <code>y=kx+b(k≠0)</code>，正比例函数是其特殊情况 <code>y=kx(k≠0)</code>。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "函数的概念 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>函数的概念</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "一次函数与正比例函数",
+    "html": "<div class=\"page-tag\">知识点</div><h2>一次函数与正比例函数</h2><p>掌握两类线性函数的解析式特点。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>"
+  },
+  {
+    "pageNo": 8,
+    "label": "一次函数与正比例函数 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>一次函数与正比例函数</h2><ul><li><code>k</code> 决定直线的倾斜方向和增减性，<code>b</code> 决定直线与 <code>y</code> 轴交点的位置。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "一次函数与正比例函数 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>一次函数与正比例函数</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "图像与性质",
+    "html": "<div class=\"page-tag\">知识点</div><h2>图像与性质</h2><p>通过直线图像理解增减性和截距。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>"
+  },
+  {
+    "pageNo": 11,
+    "label": "图像与性质 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>图像与性质</h2><ul><li>已知两个点可以确定一条直线，因此也能确定一个一次函数解析式。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "图像与性质 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>图像与性质</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "待定系数法",
+    "html": "<div class=\"page-tag\">知识点</div><h2>待定系数法</h2><p>根据已知条件反求一次函数解析式。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>"
+  },
+  {
+    "pageNo": 14,
+    "label": "待定系数法 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>待定系数法</h2><ul><li>待定系数法是求函数解析式的常见方法。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "待定系数法 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>待定系数法</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "函数应用",
+    "html": "<div class=\"page-tag\">知识点</div><h2>函数应用</h2><p>用一次函数表示匀速变化和线性关系。</p>\n<p>一次函数用直线描述两个变量之间的线性关系，重点在于函数概念、解析式、图像性质和实际建模。</p>"
+  },
+  {
+    "pageNo": 17,
+    "label": "函数应用 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>函数应用</h2><ul><li>一次函数常用于路程—时间、费用—数量、温度变化等线性问题。</li></ul>"
+  },
+  {
+    "pageNo": 18,
+    "label": "函数应用 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>函数应用</h2><p><strong>示例 1</strong>：一次函数图像经过点 <code>(0,3)</code> 和 <code>(2,7)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=kx+b</code></li><li>因为经过 <code>(0,3)</code>，得 <code>b=3</code></li><li>再代入 <code>(2,7)</code>：<code>7=2k+3</code>，得 <code>k=2</code></li><li>所以解析式为 <code>y=2x+3</code></li></ul>"
+  },
+  {
+    "pageNo": 19,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]

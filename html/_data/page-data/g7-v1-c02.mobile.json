@@ -1,0 +1,97 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第二章 整式的加减</h2><p>整式的加减是代数运算的基础，重点在于认识单项式、多项式、同类项，以及掌握合并同类项、去括号、添括号等技能。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>整式的加减是代数运算的基础，重点在于认识单项式、多项式、同类项，以及掌握合并同类项、去括号、添括号等技能。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>单项式由数与字母的积组成，多项式由若干单项式相加减组成。</li><li>所谓同类项，是指所含字母完全相同、相同字母的指数也完全相同。</li><li>合并同类项本质上是把同一种“字母单位”相加减，只合并系数，字母部分不变。</li><li>去括号时要特别关注括号前的符号：若前面是负号，括号内各项符号都要改变。</li><li>整式加减广泛用于列代数式、化简周长面积公式和处理数量关系。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "单项式、多项式与整式",
+    "html": "<div class=\"page-tag\">知识点</div><h2>单项式、多项式与整式</h2><p>认识整式的基本组成和分类方式。</p>\n<p>整式的加减是代数运算的基础，重点在于认识单项式、多项式、同类项，以及掌握合并同类项、去括号、添括号等技能。</p>"
+  },
+  {
+    "pageNo": 5,
+    "label": "单项式、多项式与整式 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>单项式、多项式与整式</h2><ul><li>单项式由数与字母的积组成，多项式由若干单项式相加减组成。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "单项式、多项式与整式 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>单项式、多项式与整式</h2><p><strong>示例 1</strong>：化简 <code>3a-2b+5a+b-(2a-3b)</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先去括号：<code>3a-2b+5a+b-2a+3b</code></li><li>合并同类项：<code>(3a+5a-2a)+(-2b+b+3b)</code></li><li>得 <code>6a+2b</code></li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "同类项",
+    "html": "<div class=\"page-tag\">知识点</div><h2>同类项</h2><p>抓住字母与指数完全相同这一合并前提。</p>\n<p>整式的加减是代数运算的基础，重点在于认识单项式、多项式、同类项，以及掌握合并同类项、去括号、添括号等技能。</p>"
+  },
+  {
+    "pageNo": 8,
+    "label": "同类项 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>同类项</h2><ul><li>所谓同类项，是指所含字母完全相同、相同字母的指数也完全相同。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "同类项 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>同类项</h2><p><strong>示例 1</strong>：化简 <code>3a-2b+5a+b-(2a-3b)</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先去括号：<code>3a-2b+5a+b-2a+3b</code></li><li>合并同类项：<code>(3a+5a-2a)+(-2b+b+3b)</code></li><li>得 <code>6a+2b</code></li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "合并同类项",
+    "html": "<div class=\"page-tag\">知识点</div><h2>合并同类项</h2><p>把同类代数量合并，使式子更加简洁。</p>\n<p>整式的加减是代数运算的基础，重点在于认识单项式、多项式、同类项，以及掌握合并同类项、去括号、添括号等技能。</p>"
+  },
+  {
+    "pageNo": 11,
+    "label": "合并同类项 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>合并同类项</h2><ul><li>合并同类项本质上是把同一种“字母单位”相加减，只合并系数，字母部分不变。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "合并同类项 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>合并同类项</h2><p><strong>示例 1</strong>：化简 <code>3a-2b+5a+b-(2a-3b)</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先去括号：<code>3a-2b+5a+b-2a+3b</code></li><li>合并同类项：<code>(3a+5a-2a)+(-2b+b+3b)</code></li><li>得 <code>6a+2b</code></li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "去括号与添括号",
+    "html": "<div class=\"page-tag\">知识点</div><h2>去括号与添括号</h2><p>理解括号前符号变化对整式变形的影响。</p>\n<p>整式的加减是代数运算的基础，重点在于认识单项式、多项式、同类项，以及掌握合并同类项、去括号、添括号等技能。</p>"
+  },
+  {
+    "pageNo": 14,
+    "label": "去括号与添括号 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>去括号与添括号</h2><ul><li>去括号时要特别关注括号前的符号：若前面是负号，括号内各项符号都要改变。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "去括号与添括号 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>去括号与添括号</h2><p><strong>示例 1</strong>：化简 <code>3a-2b+5a+b-(2a-3b)</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先去括号：<code>3a-2b+5a+b-2a+3b</code></li><li>合并同类项：<code>(3a+5a-2a)+(-2b+b+3b)</code></li><li>得 <code>6a+2b</code></li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "整式加减的应用",
+    "html": "<div class=\"page-tag\">知识点</div><h2>整式加减的应用</h2><p>用整式表示数量关系并解决实际问题。</p>\n<p>整式的加减是代数运算的基础，重点在于认识单项式、多项式、同类项，以及掌握合并同类项、去括号、添括号等技能。</p>"
+  },
+  {
+    "pageNo": 17,
+    "label": "整式加减的应用 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>整式加减的应用</h2><ul><li>整式加减广泛用于列代数式、化简周长面积公式和处理数量关系。</li></ul>"
+  },
+  {
+    "pageNo": 18,
+    "label": "整式加减的应用 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>整式加减的应用</h2><p><strong>示例 1</strong>：化简 <code>3a-2b+5a+b-(2a-3b)</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先去括号：<code>3a-2b+5a+b-2a+3b</code></li><li>合并同类项：<code>(3a+5a-2a)+(-2b+b+3b)</code></li><li>得 <code>6a+2b</code></li></ul>"
+  },
+  {
+    "pageNo": 19,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]

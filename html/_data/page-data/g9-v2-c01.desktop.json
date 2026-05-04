@@ -1,0 +1,82 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第二十六章 反比例函数</h2><p>反比例函数描述“两个变量乘积保持不变”的关系，重点在于解析式、图像位置、增减性与实际应用。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>反比例函数描述“两个变量乘积保持不变”的关系，重点在于解析式、图像位置、增减性与实际应用。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>反比例函数一般写成 <code>y=k/x(k≠0)</code>。</li><li>它的图像是双曲线，且不会经过坐标原点。</li><li>当 <code>k&gt;0</code> 时，图像分布在第一、第三象限；当 <code>k&lt;0</code> 时，分布在第二、第四象限。</li><li>在每个象限内，函数具有单调性，但不能把两个分支连成一条连续曲线来判断。</li><li>反比例函数常用于工作效率、面积一定、压强、浓度等问题。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "反比例函数的概念",
+    "html": "<div class=\"page-tag\">知识点</div><h2>反比例函数的概念</h2><p>理解变量乘积保持不变的关系模型。</p>\n<p>反比例函数描述“两个变量乘积保持不变”的关系，重点在于解析式、图像位置、增减性与实际应用。</p>"
+  },
+  {
+    "pageNo": 5,
+    "label": "反比例函数的概念 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>反比例函数的概念</h2><ul><li>反比例函数一般写成 <code>y=k/x(k≠0)</code>。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "反比例函数的概念 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>反比例函数的概念</h2><p><strong>示例 1</strong>：已知反比例函数经过点 <code>(2,6)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=k/x</code></li><li>把点 <code>(2,6)</code> 代入：<code>6=k/2</code></li><li>得 <code>k=12</code></li><li>所以解析式是 <code>y=12/x</code></li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "图像特征",
+    "html": "<div class=\"page-tag\">知识点</div><h2>图像特征</h2><p>认识双曲线的分布位置和分支特点。</p>\n<p>反比例函数描述“两个变量乘积保持不变”的关系，重点在于解析式、图像位置、增减性与实际应用。</p>"
+  },
+  {
+    "pageNo": 8,
+    "label": "图像特征 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>图像特征</h2><ul><li>它的图像是双曲线，且不会经过坐标原点。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "图像特征 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>图像特征</h2><p><strong>示例 1</strong>：已知反比例函数经过点 <code>(2,6)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=k/x</code></li><li>把点 <code>(2,6)</code> 代入：<code>6=k/2</code></li><li>得 <code>k=12</code></li><li>所以解析式是 <code>y=12/x</code></li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "性质分析",
+    "html": "<div class=\"page-tag\">知识点</div><h2>性质分析</h2><p>根据系数判断函数的象限分布和单调性。</p>\n<p>反比例函数描述“两个变量乘积保持不变”的关系，重点在于解析式、图像位置、增减性与实际应用。</p>"
+  },
+  {
+    "pageNo": 11,
+    "label": "性质分析 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>性质分析</h2><ul><li>当 <code>k&gt;0</code> 时，图像分布在第一、第三象限；当 <code>k&lt;0</code> 时，分布在第二、第四象限。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "性质分析 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>性质分析</h2><p><strong>示例 1</strong>：已知反比例函数经过点 <code>(2,6)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=k/x</code></li><li>把点 <code>(2,6)</code> 代入：<code>6=k/2</code></li><li>得 <code>k=12</code></li><li>所以解析式是 <code>y=12/x</code></li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "实际应用",
+    "html": "<div class=\"page-tag\">知识点</div><h2>实际应用</h2><p>用反比例关系描述效率、面积和浓度问题。</p>\n<p>反比例函数描述“两个变量乘积保持不变”的关系，重点在于解析式、图像位置、增减性与实际应用。</p>"
+  },
+  {
+    "pageNo": 14,
+    "label": "实际应用 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>实际应用</h2><ul><li>在每个象限内，函数具有单调性，但不能把两个分支连成一条连续曲线来判断。</li><li>反比例函数常用于工作效率、面积一定、压强、浓度等问题。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "实际应用 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>实际应用</h2><p><strong>示例 1</strong>：已知反比例函数经过点 <code>(2,6)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设解析式为 <code>y=k/x</code></li><li>把点 <code>(2,6)</code> 代入：<code>6=k/2</code></li><li>得 <code>k=12</code></li><li>所以解析式是 <code>y=12/x</code></li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]

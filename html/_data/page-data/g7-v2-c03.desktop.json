@@ -1,0 +1,82 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第七章 平面直角坐标系</h2><p>平面直角坐标系把平面位置问题转化为数对问题，实现了“形”与“数”的统一，是函数学习与解析几何的起点。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>平面直角坐标系把平面位置问题转化为数对问题，实现了“形”与“数”的统一，是函数学习与解析几何的起点。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>有序数对 <code>(a,b)</code> 表示平面内一个点的位置，顺序不能颠倒。</li><li>横轴叫 <code>x</code> 轴，纵轴叫 <code>y</code> 轴，它们的交点是原点。</li><li>坐标平面被分成四个象限，象限中点的横纵坐标符号有固定规律。</li><li>点的平移可通过坐标变化来表示，如“向右平移 3 个单位”就是横坐标加 <code>3</code>。</li><li>坐标方法常用于描述图形位置、运动路径和函数图像。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "有序数对",
+    "html": "<div class=\"page-tag\">知识点</div><h2>有序数对</h2><p>用两个有序实数准确表示平面中一点的位置。</p>\n<p>平面直角坐标系把平面位置问题转化为数对问题，实现了“形”与“数”的统一，是函数学习与解析几何的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/8bf58f3813753904.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 5,
+    "label": "有序数对 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>有序数对</h2><ul><li>有序数对 <code>(a,b)</code> 表示平面内一个点的位置，顺序不能颠倒。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "有序数对 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>有序数对</h2><p><strong>示例 1</strong>：点 <code>A(-2,4)</code> 位于第几象限？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>横坐标 <code>-2&lt;0</code>，纵坐标 <code>4&gt;0</code></li><li>横负纵正，对应第二象限。</li><li>结果：点 <code>A</code> 在第二象限。</li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "平面直角坐标系",
+    "html": "<div class=\"page-tag\">知识点</div><h2>平面直角坐标系</h2><p>认识坐标轴、原点和象限的基本结构。</p>\n<p>平面直角坐标系把平面位置问题转化为数对问题，实现了“形”与“数”的统一，是函数学习与解析几何的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/8bf58f3813753904.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 8,
+    "label": "平面直角坐标系 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>平面直角坐标系</h2><ul><li>横轴叫 <code>x</code> 轴，纵轴叫 <code>y</code> 轴，它们的交点是原点。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "平面直角坐标系 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>平面直角坐标系</h2><p><strong>示例 1</strong>：点 <code>A(-2,4)</code> 位于第几象限？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>横坐标 <code>-2&lt;0</code>，纵坐标 <code>4&gt;0</code></li><li>横负纵正，对应第二象限。</li><li>结果：点 <code>A</code> 在第二象限。</li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "点的坐标特征",
+    "html": "<div class=\"page-tag\">知识点</div><h2>点的坐标特征</h2><p>根据横纵坐标符号判断点所在象限及变化规律。</p>\n<p>平面直角坐标系把平面位置问题转化为数对问题，实现了“形”与“数”的统一，是函数学习与解析几何的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/8bf58f3813753904.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 11,
+    "label": "点的坐标特征 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>点的坐标特征</h2><ul><li>坐标平面被分成四个象限，象限中点的横纵坐标符号有固定规律。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "点的坐标特征 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>点的坐标特征</h2><p><strong>示例 1</strong>：点 <code>A(-2,4)</code> 位于第几象限？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>横坐标 <code>-2&lt;0</code>，纵坐标 <code>4&gt;0</code></li><li>横负纵正，对应第二象限。</li><li>结果：点 <code>A</code> 在第二象限。</li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "用坐标描述图形",
+    "html": "<div class=\"page-tag\">知识点</div><h2>用坐标描述图形</h2><p>把位置关系转化为数的关系，便于分析图形运动。</p>\n<p>平面直角坐标系把平面位置问题转化为数对问题，实现了“形”与“数”的统一，是函数学习与解析几何的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/8bf58f3813753904.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+  },
+  {
+    "pageNo": 14,
+    "label": "用坐标描述图形 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>用坐标描述图形</h2><ul><li>点的平移可通过坐标变化来表示，如“向右平移 3 个单位”就是横坐标加 <code>3</code>。</li><li>坐标方法常用于描述图形位置、运动路径和函数图像。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "用坐标描述图形 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>用坐标描述图形</h2><p><strong>示例 1</strong>：点 <code>A(-2,4)</code> 位于第几象限？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>横坐标 <code>-2&lt;0</code>，纵坐标 <code>4&gt;0</code></li><li>横负纵正，对应第二象限。</li><li>结果：点 <code>A</code> 在第二象限。</li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]

@@ -1,0 +1,39 @@
+
+window.addEventListener('DOMContentLoaded', async () => {
+  const form = document.querySelector('[data-search-form]');
+  const input = document.querySelector('[data-search-input]');
+  const results = document.querySelector('[data-search-results]');
+  if (!form || !input || !results) return;
+  let entries = [];
+  try {
+    const response = await fetch('../_data/search-core.json');
+    entries = await response.json();
+  } catch (error) {
+    results.innerHTML = '<p class="search-empty">搜索索引加载失败，请通过本地静态服务访问 html 目录。</p>';
+    return;
+  }
+  const render = (items) => {
+    if (!items.length) {
+      results.innerHTML = '<p class="search-empty">未找到匹配内容。</p>';
+      return;
+    }
+    results.innerHTML = items.map((item) => `
+<article class="card">
+  <div class="page-tag">${item.type === 'chapter' ? '章节' : '知识点'} · ${item.grade} · ${item.volume || ''}</div>
+  <h2><a href="${item.href}">${item.title}</a></h2>
+  <p>${item.summary || ''}</p>
+</article>`).join('');
+  };
+  const run = () => {
+    const keyword = input.value.trim().toLowerCase();
+    if (!keyword) {
+      render(entries.slice(0, 16));
+      return;
+    }
+    const matches = entries.filter((item) => [item.title, item.summary || '', item.chapter || '', item.grade || '', item.volume || ''].join(' ').toLowerCase().includes(keyword));
+    render(matches.slice(0, 60));
+  };
+  form.addEventListener('submit', (event) => { event.preventDefault(); run(); });
+  input.addEventListener('input', run);
+  render(entries.slice(0, 16));
+});

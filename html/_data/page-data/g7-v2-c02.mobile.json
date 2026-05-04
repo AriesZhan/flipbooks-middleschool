@@ -1,0 +1,82 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第六章 实数</h2><p>实数是在有理数基础上的扩充，核心内容包括平方根、立方根、无理数和实数在数轴上的表示。学习目标是理解“数系扩充”的必要性。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>实数是在有理数基础上的扩充，核心内容包括平方根、立方根、无理数和实数在数轴上的表示。学习目标是理解“数系扩充”的必要性。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>若 <code>x²=a(a≥0)</code>，则 <code>x</code> 叫做 <code>a</code> 的平方根；其中非负的平方根叫算术平方根。</li><li>若 <code>x³=a</code>，则 <code>x</code> 叫做 <code>a</code> 的立方根，正负数都存在唯一立方根。</li><li>不是有理数、但能在数轴上表示的数叫无理数，如 <code>√2</code>、<code>π</code>。</li><li>有理数和无理数统称实数，实数都可以在数轴上找到对应点。</li><li>比较实数大小时，常借助近似值、平方关系或数轴位置进行判断。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "平方根与算术平方根",
+    "html": "<div class=\"page-tag\">知识点</div><h2>平方根与算术平方根</h2><p>理解开平方与平方互为逆运算。</p>\n<p>实数是在有理数基础上的扩充，核心内容包括平方根、立方根、无理数和实数在数轴上的表示。学习目标是理解“数系扩充”的必要性。</p>"
+  },
+  {
+    "pageNo": 5,
+    "label": "平方根与算术平方根 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>平方根与算术平方根</h2><ul><li>若 <code>x²=a(a≥0)</code>，则 <code>x</code> 叫做 <code>a</code> 的平方根；其中非负的平方根叫算术平方根。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "平方根与算术平方根 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>平方根与算术平方根</h2><p><strong>示例 1</strong>：求 <code>√49</code> 与 <code>∛(-8)</code> 的值。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>√49=7</code></li><li><code>∛(-8)=-2</code></li><li>一个是平方根运算，一个是立方根运算，要注意符号差异。</li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "立方根",
+    "html": "<div class=\"page-tag\">知识点</div><h2>立方根</h2><p>掌握立方根的意义和正负数的运算特点。</p>\n<p>实数是在有理数基础上的扩充，核心内容包括平方根、立方根、无理数和实数在数轴上的表示。学习目标是理解“数系扩充”的必要性。</p>"
+  },
+  {
+    "pageNo": 8,
+    "label": "立方根 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>立方根</h2><ul><li>若 <code>x³=a</code>，则 <code>x</code> 叫做 <code>a</code> 的立方根，正负数都存在唯一立方根。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "立方根 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>立方根</h2><p><strong>示例 1</strong>：求 <code>√49</code> 与 <code>∛(-8)</code> 的值。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>√49=7</code></li><li><code>∛(-8)=-2</code></li><li>一个是平方根运算，一个是立方根运算，要注意符号差异。</li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "无理数与实数",
+    "html": "<div class=\"page-tag\">知识点</div><h2>无理数与实数</h2><p>理解数系从有理数扩充到实数的必要性。</p>\n<p>实数是在有理数基础上的扩充，核心内容包括平方根、立方根、无理数和实数在数轴上的表示。学习目标是理解“数系扩充”的必要性。</p>"
+  },
+  {
+    "pageNo": 11,
+    "label": "无理数与实数 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>无理数与实数</h2><ul><li>不是有理数、但能在数轴上表示的数叫无理数，如 <code>√2</code>、<code>π</code>。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "无理数与实数 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>无理数与实数</h2><p><strong>示例 1</strong>：求 <code>√49</code> 与 <code>∛(-8)</code> 的值。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>√49=7</code></li><li><code>∛(-8)=-2</code></li><li>一个是平方根运算，一个是立方根运算，要注意符号差异。</li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "实数与数轴",
+    "html": "<div class=\"page-tag\">知识点</div><h2>实数与数轴</h2><p>把所有实数统一放到数轴上比较和表示。</p>\n<p>实数是在有理数基础上的扩充，核心内容包括平方根、立方根、无理数和实数在数轴上的表示。学习目标是理解“数系扩充”的必要性。</p>"
+  },
+  {
+    "pageNo": 14,
+    "label": "实数与数轴 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>实数与数轴</h2><ul><li>有理数和无理数统称实数，实数都可以在数轴上找到对应点。</li><li>比较实数大小时，常借助近似值、平方关系或数轴位置进行判断。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "实数与数轴 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>实数与数轴</h2><p><strong>示例 1</strong>：求 <code>√49</code> 与 <code>∛(-8)</code> 的值。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li><code>√49=7</code></li><li><code>∛(-8)=-2</code></li><li>一个是平方根运算，一个是立方根运算，要注意符号差异。</li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]

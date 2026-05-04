@@ -1,0 +1,97 @@
+[
+  {
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第十四章 整式的乘法与因式分解</h2><p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>"
+  },
+  {
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>"
+  },
+  {
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>幂的运算法则包括同底数幂相乘、幂的乘方、积的乘方等。</li><li>整式乘法要注意分配律，特别是多项式与多项式相乘的每一项都不能遗漏。</li><li>常用乘法公式有平方差公式与完全平方公式。</li><li>因式分解是整式乘法的逆过程，常见方法包括提公因式法和公式法。</li><li>因式分解常为分式化简、解方程、求最值等后续内容服务。</li></ol>"
+  },
+  {
+    "pageNo": 4,
+    "label": "幂的运算法则",
+    "html": "<div class=\"page-tag\">知识点</div><h2>幂的运算法则</h2><p>统一处理同底数幂、幂的乘方和积的乘方。</p>\n<p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>"
+  },
+  {
+    "pageNo": 5,
+    "label": "幂的运算法则 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>幂的运算法则</h2><ul><li>幂的运算法则包括同底数幂相乘、幂的乘方、积的乘方等。</li></ul>"
+  },
+  {
+    "pageNo": 6,
+    "label": "幂的运算法则 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>幂的运算法则</h2><p><strong>示例 1</strong>：分解因式 <code>x²-9</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>识别为平方差：<code>x²-3²</code></li><li>按公式 <code>a²-b²=(a+b)(a-b)</code></li><li>得 <code>x²-9=(x+3)(x-3)</code></li></ul>"
+  },
+  {
+    "pageNo": 7,
+    "label": "整式乘法",
+    "html": "<div class=\"page-tag\">知识点</div><h2>整式乘法</h2><p>掌握单项式、多项式之间的乘法规则。</p>\n<p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>"
+  },
+  {
+    "pageNo": 8,
+    "label": "整式乘法 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>整式乘法</h2><ul><li>整式乘法要注意分配律，特别是多项式与多项式相乘的每一项都不能遗漏。</li></ul>"
+  },
+  {
+    "pageNo": 9,
+    "label": "整式乘法 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>整式乘法</h2><p><strong>示例 1</strong>：分解因式 <code>x²-9</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>识别为平方差：<code>x²-3²</code></li><li>按公式 <code>a²-b²=(a+b)(a-b)</code></li><li>得 <code>x²-9=(x+3)(x-3)</code></li></ul>"
+  },
+  {
+    "pageNo": 10,
+    "label": "乘法公式",
+    "html": "<div class=\"page-tag\">知识点</div><h2>乘法公式</h2><p>用平方差和完全平方公式提高运算效率。</p>\n<p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>"
+  },
+  {
+    "pageNo": 11,
+    "label": "乘法公式 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>乘法公式</h2><ul><li>常用乘法公式有平方差公式与完全平方公式。</li></ul>"
+  },
+  {
+    "pageNo": 12,
+    "label": "乘法公式 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>乘法公式</h2><p><strong>示例 1</strong>：分解因式 <code>x²-9</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>识别为平方差：<code>x²-3²</code></li><li>按公式 <code>a²-b²=(a+b)(a-b)</code></li><li>得 <code>x²-9=(x+3)(x-3)</code></li></ul>"
+  },
+  {
+    "pageNo": 13,
+    "label": "因式分解",
+    "html": "<div class=\"page-tag\">知识点</div><h2>因式分解</h2><p>把多项式转化为多个整式乘积。</p>\n<p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>"
+  },
+  {
+    "pageNo": 14,
+    "label": "因式分解 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>因式分解</h2><ul><li>因式分解是整式乘法的逆过程，常见方法包括提公因式法和公式法。</li></ul>"
+  },
+  {
+    "pageNo": 15,
+    "label": "因式分解 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>因式分解</h2><p><strong>示例 1</strong>：分解因式 <code>x²-9</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>识别为平方差：<code>x²-3²</code></li><li>按公式 <code>a²-b²=(a+b)(a-b)</code></li><li>得 <code>x²-9=(x+3)(x-3)</code></li></ul>"
+  },
+  {
+    "pageNo": 16,
+    "label": "因式分解方法",
+    "html": "<div class=\"page-tag\">知识点</div><h2>因式分解方法</h2><p>熟练使用提公因式法和公式法。</p>\n<p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>"
+  },
+  {
+    "pageNo": 17,
+    "label": "因式分解方法 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>因式分解方法</h2><ul><li>因式分解常为分式化简、解方程、求最值等后续内容服务。</li></ul>"
+  },
+  {
+    "pageNo": 18,
+    "label": "因式分解方法 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>因式分解方法</h2><p><strong>示例 1</strong>：分解因式 <code>x²-9</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>识别为平方差：<code>x²-3²</code></li><li>按公式 <code>a²-b²=(a+b)(a-b)</code></li><li>得 <code>x²-9=(x+3)(x-3)</code></li></ul>"
+  },
+  {
+    "pageNo": 19,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+  }
+]
