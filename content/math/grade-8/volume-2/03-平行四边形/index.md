@@ -8,14 +8,10 @@
 本章研究平行四边形及其特殊形式矩形、菱形、正方形，重点是性质与判定的双向使用。
 
 ## 几何示意图
-```mermaid
-graph LR
-    A((A)) --- B((B))
-    B --- C((C))
-    C --- D((D))
-    D --- A
-    A --- C
-    B --- D
+```geometry
+{
+  "preset": "parallelogram"
+}
 ```
 
 ## 详细讲解
