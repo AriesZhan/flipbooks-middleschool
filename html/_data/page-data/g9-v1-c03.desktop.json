@@ -1,82 +1,210 @@
 [
   {
+    "id": "g9-v1-c03-p01",
     "pageNo": 1,
     "label": "章节封面",
-    "html": "<div class=\"page-tag\">章节封面</div><h2>第二十三章 旋转</h2><p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p>"
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第二十三章 旋转</h2><p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p>",
+    "ownerId": "g9-v1-c03",
+    "ownerType": "chapter",
+    "sectionType": "cover",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g9-v1-c03-p02",
     "pageNo": 2,
     "label": "章节概括",
-    "html": "<div class=\"page-tag\">章节概括</div><p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p>"
+    "html": "<div class=\"page-tag\">章节概括</div><p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p>",
+    "ownerId": "g9-v1-c03",
+    "ownerType": "chapter",
+    "sectionType": "chapter-summary",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g9-v1-c03-p03",
     "pageNo": 3,
     "label": "章节详解",
-    "html": "<div class=\"page-tag\">章节详解</div><ol><li>图形绕某一点按一定方向转动一定角度，叫做旋转。</li><li>旋转前后，对应线段长度不变，对应角大小不变。</li><li>若旋转角是 <code>180°</code>，就对应中心对称。</li><li>旋转常与作图、图形拼接和坐标变换一起出现。</li><li>研究旋转的关键是找准“中心—角度—对应点”。</li></ol>"
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>图形绕某一点按一定方向转动一定角度，叫做旋转。</li><li>旋转前后，对应线段长度不变，对应角大小不变。</li><li>若旋转角是 <code>180°</code>，就对应中心对称。</li><li>旋转常与作图、图形拼接和坐标变换一起出现。</li><li>研究旋转的关键是找准“中心—角度—对应点”。</li></ol>",
+    "ownerId": "g9-v1-c03",
+    "ownerType": "chapter",
+    "sectionType": "chapter-detail",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g9-v1-c03-p04",
     "pageNo": 4,
     "label": "旋转的概念",
-    "html": "<div class=\"page-tag\">知识点</div><h2>旋转的概念</h2><p>明确旋转中心、方向和角度三要素。</p>\n<p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/28764a546980e58e.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>旋转的概念</h2><p>明确旋转中心、方向和角度三要素。</p>\n<p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/28764a546980e58e.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g9-v1-c03-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g9-v1-c03-p05",
     "pageNo": 5,
     "label": "旋转的概念 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>旋转的概念</h2><ul><li>图形绕某一点按一定方向转动一定角度，叫做旋转。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>旋转的概念</h2><ul><li>图形绕某一点按一定方向转动一定角度，叫做旋转。</li></ul>",
+    "ownerId": "g9-v1-c03-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g9-v1-c03-p06",
     "pageNo": 6,
     "label": "旋转的概念 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>旋转的概念</h2><p><strong>示例 1</strong>：点 <code>A</code> 绕点 <code>O</code> 顺时针旋转 <code>90°</code> 到点 <code>A′</code>，则 <code>OA</code> 与 <code>OA′</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>旋转前后到旋转中心的距离不变。</li><li>所以 <code>OA=OA′</code></li><li>同时 <code>∠AOA′=90°</code>。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>旋转的概念</h2><p><strong>示例 1</strong>：点 <code>A</code> 绕点 <code>O</code> 顺时针旋转 <code>90°</code> 到点 <code>A′</code>，则 <code>OA</code> 与 <code>OA′</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>旋转前后到旋转中心的距离不变。</li><li>所以 <code>OA=OA′</code></li><li>同时 <code>∠AOA′=90°</code>。</li></ul>",
+    "ownerId": "g9-v1-c03-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g9-v1-c03-p07",
     "pageNo": 7,
     "label": "旋转的性质",
-    "html": "<div class=\"page-tag\">知识点</div><h2>旋转的性质</h2><p>旋转前后长度和角度保持不变。</p>\n<p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/28764a546980e58e.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>旋转的性质</h2><p>旋转前后长度和角度保持不变。</p>\n<p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/28764a546980e58e.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g9-v1-c03-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g9-v1-c03-p08",
     "pageNo": 8,
     "label": "旋转的性质 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>旋转的性质</h2><ul><li>旋转前后，对应线段长度不变，对应角大小不变。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>旋转的性质</h2><ul><li>旋转前后，对应线段长度不变，对应角大小不变。</li></ul>",
+    "ownerId": "g9-v1-c03-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g9-v1-c03-p09",
     "pageNo": 9,
     "label": "旋转的性质 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>旋转的性质</h2><p><strong>示例 1</strong>：点 <code>A</code> 绕点 <code>O</code> 顺时针旋转 <code>90°</code> 到点 <code>A′</code>，则 <code>OA</code> 与 <code>OA′</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>旋转前后到旋转中心的距离不变。</li><li>所以 <code>OA=OA′</code></li><li>同时 <code>∠AOA′=90°</code>。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>旋转的性质</h2><p><strong>示例 1</strong>：点 <code>A</code> 绕点 <code>O</code> 顺时针旋转 <code>90°</code> 到点 <code>A′</code>，则 <code>OA</code> 与 <code>OA′</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>旋转前后到旋转中心的距离不变。</li><li>所以 <code>OA=OA′</code></li><li>同时 <code>∠AOA′=90°</code>。</li></ul>",
+    "ownerId": "g9-v1-c03-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g9-v1-c03-p10",
     "pageNo": 10,
     "label": "旋转作图",
-    "html": "<div class=\"page-tag\">知识点</div><h2>旋转作图</h2><p>会作出点和图形旋转后的对应位置。</p>\n<p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/28764a546980e58e.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>旋转作图</h2><p>会作出点和图形旋转后的对应位置。</p>\n<p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/28764a546980e58e.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g9-v1-c03-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g9-v1-c03-p11",
     "pageNo": 11,
     "label": "旋转作图 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>旋转作图</h2><ul><li>若旋转角是 <code>180°</code>，就对应中心对称。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>旋转作图</h2><ul><li>若旋转角是 <code>180°</code>，就对应中心对称。</li></ul>",
+    "ownerId": "g9-v1-c03-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g9-v1-c03-p12",
     "pageNo": 12,
     "label": "旋转作图 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>旋转作图</h2><p><strong>示例 1</strong>：点 <code>A</code> 绕点 <code>O</code> 顺时针旋转 <code>90°</code> 到点 <code>A′</code>，则 <code>OA</code> 与 <code>OA′</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>旋转前后到旋转中心的距离不变。</li><li>所以 <code>OA=OA′</code></li><li>同时 <code>∠AOA′=90°</code>。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>旋转作图</h2><p><strong>示例 1</strong>：点 <code>A</code> 绕点 <code>O</code> 顺时针旋转 <code>90°</code> 到点 <code>A′</code>，则 <code>OA</code> 与 <code>OA′</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>旋转前后到旋转中心的距离不变。</li><li>所以 <code>OA=OA′</code></li><li>同时 <code>∠AOA′=90°</code>。</li></ul>",
+    "ownerId": "g9-v1-c03-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g9-v1-c03-p13",
     "pageNo": 13,
     "label": "中心对称",
-    "html": "<div class=\"page-tag\">知识点</div><h2>中心对称</h2><p>把 180° 旋转看作特殊的对称变换。</p>\n<p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/28764a546980e58e.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>中心对称</h2><p>把 180° 旋转看作特殊的对称变换。</p>\n<p>旋转是平面图形的一种基本变换，核心要素是旋转中心、旋转方向和旋转角，常与中心对称结合考查。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/28764a546980e58e.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g9-v1-c03-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g9-v1-c03-p14",
     "pageNo": 14,
     "label": "中心对称 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>中心对称</h2><ul><li>旋转常与作图、图形拼接和坐标变换一起出现。</li><li>研究旋转的关键是找准“中心—角度—对应点”。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>中心对称</h2><ul><li>旋转常与作图、图形拼接和坐标变换一起出现。</li><li>研究旋转的关键是找准“中心—角度—对应点”。</li></ul>",
+    "ownerId": "g9-v1-c03-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g9-v1-c03-p15",
     "pageNo": 15,
     "label": "中心对称 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>中心对称</h2><p><strong>示例 1</strong>：点 <code>A</code> 绕点 <code>O</code> 顺时针旋转 <code>90°</code> 到点 <code>A′</code>，则 <code>OA</code> 与 <code>OA′</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>旋转前后到旋转中心的距离不变。</li><li>所以 <code>OA=OA′</code></li><li>同时 <code>∠AOA′=90°</code>。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>中心对称</h2><p><strong>示例 1</strong>：点 <code>A</code> 绕点 <code>O</code> 顺时针旋转 <code>90°</code> 到点 <code>A′</code>，则 <code>OA</code> 与 <code>OA′</code> 有什么关系？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>旋转前后到旋转中心的距离不变。</li><li>所以 <code>OA=OA′</code></li><li>同时 <code>∠AOA′=90°</code>。</li></ul>",
+    "ownerId": "g9-v1-c03-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g9-v1-c03-p16",
     "pageNo": 16,
     "label": "章节收束",
-    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
+    "ownerId": "g9-v1-c03",
+    "ownerType": "chapter",
+    "sectionType": "chapter-outro",
+    "pageRange": [
+      16,
+      16
+    ]
   }
 ]

@@ -1,97 +1,249 @@
 [
   {
+    "id": "g7-v2-c01-p01",
     "pageNo": 1,
     "label": "章节封面",
-    "html": "<div class=\"page-tag\">章节封面</div><h2>第五章 相交线与平行线</h2><p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p>"
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第五章 相交线与平行线</h2><p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p>",
+    "ownerId": "g7-v2-c01",
+    "ownerType": "chapter",
+    "sectionType": "cover",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g7-v2-c01-p02",
     "pageNo": 2,
     "label": "章节概括",
-    "html": "<div class=\"page-tag\">章节概括</div><p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p>"
+    "html": "<div class=\"page-tag\">章节概括</div><p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p>",
+    "ownerId": "g7-v2-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-summary",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g7-v2-c01-p03",
     "pageNo": 3,
     "label": "章节详解",
-    "html": "<div class=\"page-tag\">章节详解</div><ol><li>两条直线相交会形成四个角，其中对顶角相等，邻补角和为 <code>180°</code>。</li><li>两条直线互相垂直时，夹角为 <code>90°</code>，垂线段最短常用于距离问题。</li><li>一条直线截两条直线时，会形成同位角、内错角、同旁内角等。</li><li>平行线判定常用“同位角相等”“内错角相等”“同旁内角互补”。</li><li>若两直线平行，则同位角相等、内错角相等、同旁内角互补；平移则保持图形形状与大小不变。</li></ol>"
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>两条直线相交会形成四个角，其中对顶角相等，邻补角和为 <code>180°</code>。</li><li>两条直线互相垂直时，夹角为 <code>90°</code>，垂线段最短常用于距离问题。</li><li>一条直线截两条直线时，会形成同位角、内错角、同旁内角等。</li><li>平行线判定常用“同位角相等”“内错角相等”“同旁内角互补”。</li><li>若两直线平行，则同位角相等、内错角相等、同旁内角互补；平移则保持图形形状与大小不变。</li></ol>",
+    "ownerId": "g7-v2-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-detail",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g7-v2-c01-p04",
     "pageNo": 4,
     "label": "对顶角与邻补角",
-    "html": "<div class=\"page-tag\">知识点</div><h2>对顶角与邻补角</h2><p>从相交线中认识两类最基础的角关系。</p>\n<p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/e3ce19870ac20a9a.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>对顶角与邻补角</h2><p>从相交线中认识两类最基础的角关系。</p>\n<p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/e3ce19870ac20a9a.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g7-v2-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g7-v2-c01-p05",
     "pageNo": 5,
     "label": "对顶角与邻补角 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>对顶角与邻补角</h2><ul><li>两条直线相交会形成四个角，其中对顶角相等，邻补角和为 <code>180°</code>。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>对顶角与邻补角</h2><ul><li>两条直线相交会形成四个角，其中对顶角相等，邻补角和为 <code>180°</code>。</li></ul>",
+    "ownerId": "g7-v2-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g7-v2-c01-p06",
     "pageNo": 6,
     "label": "对顶角与邻补角 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>对顶角与邻补角</h2><p><strong>示例 1</strong>：两条平行线被一条直线所截，若一个同位角是 <code>68°</code>，求对应的另一个同位角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线的性质：同位角相等。</li><li>所以另一个同位角也是 <code>68°</code>。</li><li>这类题的关键是先判断角之间的关系，再应用性质。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>对顶角与邻补角</h2><p><strong>示例 1</strong>：两条平行线被一条直线所截，若一个同位角是 <code>68°</code>，求对应的另一个同位角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线的性质：同位角相等。</li><li>所以另一个同位角也是 <code>68°</code>。</li><li>这类题的关键是先判断角之间的关系，再应用性质。</li></ul>",
+    "ownerId": "g7-v2-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g7-v2-c01-p07",
     "pageNo": 7,
     "label": "垂线及其性质",
-    "html": "<div class=\"page-tag\">知识点</div><h2>垂线及其性质</h2><p>理解垂直关系与垂线段最短的几何意义。</p>\n<p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/e3ce19870ac20a9a.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>垂线及其性质</h2><p>理解垂直关系与垂线段最短的几何意义。</p>\n<p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/e3ce19870ac20a9a.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g7-v2-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g7-v2-c01-p08",
     "pageNo": 8,
     "label": "垂线及其性质 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>垂线及其性质</h2><ul><li>两条直线互相垂直时，夹角为 <code>90°</code>，垂线段最短常用于距离问题。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>垂线及其性质</h2><ul><li>两条直线互相垂直时，夹角为 <code>90°</code>，垂线段最短常用于距离问题。</li></ul>",
+    "ownerId": "g7-v2-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g7-v2-c01-p09",
     "pageNo": 9,
     "label": "垂线及其性质 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>垂线及其性质</h2><p><strong>示例 1</strong>：两条平行线被一条直线所截，若一个同位角是 <code>68°</code>，求对应的另一个同位角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线的性质：同位角相等。</li><li>所以另一个同位角也是 <code>68°</code>。</li><li>这类题的关键是先判断角之间的关系，再应用性质。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>垂线及其性质</h2><p><strong>示例 1</strong>：两条平行线被一条直线所截，若一个同位角是 <code>68°</code>，求对应的另一个同位角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线的性质：同位角相等。</li><li>所以另一个同位角也是 <code>68°</code>。</li><li>这类题的关键是先判断角之间的关系，再应用性质。</li></ul>",
+    "ownerId": "g7-v2-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g7-v2-c01-p10",
     "pageNo": 10,
     "label": "同位角、内错角、同旁内角",
-    "html": "<div class=\"page-tag\">知识点</div><h2>同位角、内错角、同旁内角</h2><p>建立研究平行线性质与判定的语言基础。</p>\n<p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/e3ce19870ac20a9a.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>同位角、内错角、同旁内角</h2><p>建立研究平行线性质与判定的语言基础。</p>\n<p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/e3ce19870ac20a9a.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g7-v2-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g7-v2-c01-p11",
     "pageNo": 11,
     "label": "同位角、内错角、同旁内角 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>同位角、内错角、同旁内角</h2><ul><li>一条直线截两条直线时，会形成同位角、内错角、同旁内角等。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>同位角、内错角、同旁内角</h2><ul><li>一条直线截两条直线时，会形成同位角、内错角、同旁内角等。</li></ul>",
+    "ownerId": "g7-v2-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g7-v2-c01-p12",
     "pageNo": 12,
     "label": "同位角、内错角、同旁内角 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>同位角、内错角、同旁内角</h2><p><strong>示例 1</strong>：两条平行线被一条直线所截，若一个同位角是 <code>68°</code>，求对应的另一个同位角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线的性质：同位角相等。</li><li>所以另一个同位角也是 <code>68°</code>。</li><li>这类题的关键是先判断角之间的关系，再应用性质。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>同位角、内错角、同旁内角</h2><p><strong>示例 1</strong>：两条平行线被一条直线所截，若一个同位角是 <code>68°</code>，求对应的另一个同位角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线的性质：同位角相等。</li><li>所以另一个同位角也是 <code>68°</code>。</li><li>这类题的关键是先判断角之间的关系，再应用性质。</li></ul>",
+    "ownerId": "g7-v2-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g7-v2-c01-p13",
     "pageNo": 13,
     "label": "平行线的判定",
-    "html": "<div class=\"page-tag\">知识点</div><h2>平行线的判定</h2><p>由角之间的关系判断两条直线是否平行。</p>\n<p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/e3ce19870ac20a9a.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>平行线的判定</h2><p>由角之间的关系判断两条直线是否平行。</p>\n<p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/e3ce19870ac20a9a.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g7-v2-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g7-v2-c01-p14",
     "pageNo": 14,
     "label": "平行线的判定 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>平行线的判定</h2><ul><li>平行线判定常用“同位角相等”“内错角相等”“同旁内角互补”。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>平行线的判定</h2><ul><li>平行线判定常用“同位角相等”“内错角相等”“同旁内角互补”。</li></ul>",
+    "ownerId": "g7-v2-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g7-v2-c01-p15",
     "pageNo": 15,
     "label": "平行线的判定 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>平行线的判定</h2><p><strong>示例 1</strong>：两条平行线被一条直线所截，若一个同位角是 <code>68°</code>，求对应的另一个同位角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线的性质：同位角相等。</li><li>所以另一个同位角也是 <code>68°</code>。</li><li>这类题的关键是先判断角之间的关系，再应用性质。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>平行线的判定</h2><p><strong>示例 1</strong>：两条平行线被一条直线所截，若一个同位角是 <code>68°</code>，求对应的另一个同位角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线的性质：同位角相等。</li><li>所以另一个同位角也是 <code>68°</code>。</li><li>这类题的关键是先判断角之间的关系，再应用性质。</li></ul>",
+    "ownerId": "g7-v2-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g7-v2-c01-p16",
     "pageNo": 16,
     "label": "平行线的性质与平移",
-    "html": "<div class=\"page-tag\">知识点</div><h2>平行线的性质与平移</h2><p>由平行关系推出角关系，并理解平移不改变形状与大小。</p>\n<p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/e3ce19870ac20a9a.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>平行线的性质与平移</h2><p>由平行关系推出角关系，并理解平移不改变形状与大小。</p>\n<p>本章研究直线之间的位置关系，重点包括对顶角、邻补角、垂线、平行线的判定与性质以及平移思想，是后续证明题的基础。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/e3ce19870ac20a9a.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g7-v2-c01-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      16,
+      18
+    ]
   },
   {
+    "id": "g7-v2-c01-p17",
     "pageNo": 17,
     "label": "平行线的性质与平移 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>平行线的性质与平移</h2><ul><li>若两直线平行，则同位角相等、内错角相等、同旁内角互补；平移则保持图形形状与大小不变。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>平行线的性质与平移</h2><ul><li>若两直线平行，则同位角相等、内错角相等、同旁内角互补；平移则保持图形形状与大小不变。</li></ul>",
+    "ownerId": "g7-v2-c01-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      16,
+      18
+    ]
   },
   {
+    "id": "g7-v2-c01-p18",
     "pageNo": 18,
     "label": "平行线的性质与平移 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>平行线的性质与平移</h2><p><strong>示例 1</strong>：两条平行线被一条直线所截，若一个同位角是 <code>68°</code>，求对应的另一个同位角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线的性质：同位角相等。</li><li>所以另一个同位角也是 <code>68°</code>。</li><li>这类题的关键是先判断角之间的关系，再应用性质。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>平行线的性质与平移</h2><p><strong>示例 1</strong>：两条平行线被一条直线所截，若一个同位角是 <code>68°</code>，求对应的另一个同位角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线的性质：同位角相等。</li><li>所以另一个同位角也是 <code>68°</code>。</li><li>这类题的关键是先判断角之间的关系，再应用性质。</li></ul>",
+    "ownerId": "g7-v2-c01-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      16,
+      18
+    ]
   },
   {
+    "id": "g7-v2-c01-p19",
     "pageNo": 19,
     "label": "章节收束",
-    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
+    "ownerId": "g7-v2-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-outro",
+    "pageRange": [
+      19,
+      19
+    ]
   }
 ]

@@ -1,97 +1,249 @@
 [
   {
+    "id": "g7-v1-c04-p01",
     "pageNo": 1,
     "label": "章节封面",
-    "html": "<div class=\"page-tag\">章节封面</div><h2>第四章 几何图形初步</h2><p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p>"
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第四章 几何图形初步</h2><p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p>",
+    "ownerId": "g7-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "cover",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g7-v1-c04-p02",
     "pageNo": 2,
     "label": "章节概括",
-    "html": "<div class=\"page-tag\">章节概括</div><p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p>"
+    "html": "<div class=\"page-tag\">章节概括</div><p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p>",
+    "ownerId": "g7-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-summary",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g7-v1-c04-p03",
     "pageNo": 3,
     "label": "章节详解",
-    "html": "<div class=\"page-tag\">章节详解</div><ol><li>点表示位置，线表示路径，面表示平坦区域，体表示占有空间的物体。</li><li>线段有两个端点，射线有一个端点并向一侧无限延伸，直线向两侧无限延伸。</li><li>角是由两条有公共端点的射线组成的图形，公共端点叫顶点。</li><li>角的度量常用度、分、秒；角平分线把一个角分成两个相等的角。</li><li>若两个角的和为 <code>90°</code>，它们互为余角；和为 <code>180°</code>，它们互为补角。</li></ol>"
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>点表示位置，线表示路径，面表示平坦区域，体表示占有空间的物体。</li><li>线段有两个端点，射线有一个端点并向一侧无限延伸，直线向两侧无限延伸。</li><li>角是由两条有公共端点的射线组成的图形，公共端点叫顶点。</li><li>角的度量常用度、分、秒；角平分线把一个角分成两个相等的角。</li><li>若两个角的和为 <code>90°</code>，它们互为余角；和为 <code>180°</code>，它们互为补角。</li></ol>",
+    "ownerId": "g7-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-detail",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g7-v1-c04-p04",
     "pageNo": 4,
     "label": "点、线、面、体",
-    "html": "<div class=\"page-tag\">知识点</div><h2>点、线、面、体</h2><p>从现实物体中抽象出几何的基本元素。</p>\n<p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/3ad894946e83de60.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>点、线、面、体</h2><p>从现实物体中抽象出几何的基本元素。</p>\n<p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/3ad894946e83de60.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g7-v1-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g7-v1-c04-p05",
     "pageNo": 5,
     "label": "点、线、面、体 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>点、线、面、体</h2><ul><li>点表示位置，线表示路径，面表示平坦区域，体表示占有空间的物体。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>点、线、面、体</h2><ul><li>点表示位置，线表示路径，面表示平坦区域，体表示占有空间的物体。</li></ul>",
+    "ownerId": "g7-v1-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g7-v1-c04-p06",
     "pageNo": 6,
     "label": "点、线、面、体 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>点、线、面、体</h2><p><strong>示例 1</strong>：已知 <code>∠AOB=35°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把原角平均分成两部分。</li><li>所以 <code>∠AOC=35°÷2=17.5°</code></li><li>若写成度分，可表示为 <code>17°30′</code>。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>点、线、面、体</h2><p><strong>示例 1</strong>：已知 <code>∠AOB=35°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把原角平均分成两部分。</li><li>所以 <code>∠AOC=35°÷2=17.5°</code></li><li>若写成度分，可表示为 <code>17°30′</code>。</li></ul>",
+    "ownerId": "g7-v1-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g7-v1-c04-p07",
     "pageNo": 7,
     "label": "线段、射线与直线",
-    "html": "<div class=\"page-tag\">知识点</div><h2>线段、射线与直线</h2><p>分清三种基本图形的端点特征与延伸方式。</p>\n<p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/3ad894946e83de60.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>线段、射线与直线</h2><p>分清三种基本图形的端点特征与延伸方式。</p>\n<p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/3ad894946e83de60.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g7-v1-c04-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g7-v1-c04-p08",
     "pageNo": 8,
     "label": "线段、射线与直线 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>线段、射线与直线</h2><ul><li>线段有两个端点，射线有一个端点并向一侧无限延伸，直线向两侧无限延伸。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>线段、射线与直线</h2><ul><li>线段有两个端点，射线有一个端点并向一侧无限延伸，直线向两侧无限延伸。</li></ul>",
+    "ownerId": "g7-v1-c04-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g7-v1-c04-p09",
     "pageNo": 9,
     "label": "线段、射线与直线 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>线段、射线与直线</h2><p><strong>示例 1</strong>：已知 <code>∠AOB=35°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把原角平均分成两部分。</li><li>所以 <code>∠AOC=35°÷2=17.5°</code></li><li>若写成度分，可表示为 <code>17°30′</code>。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>线段、射线与直线</h2><p><strong>示例 1</strong>：已知 <code>∠AOB=35°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把原角平均分成两部分。</li><li>所以 <code>∠AOC=35°÷2=17.5°</code></li><li>若写成度分，可表示为 <code>17°30′</code>。</li></ul>",
+    "ownerId": "g7-v1-c04-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g7-v1-c04-p10",
     "pageNo": 10,
     "label": "角的概念与度量",
-    "html": "<div class=\"page-tag\">知识点</div><h2>角的概念与度量</h2><p>掌握角的表示、比较和度量方法。</p>\n<p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/3ad894946e83de60.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>角的概念与度量</h2><p>掌握角的表示、比较和度量方法。</p>\n<p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/3ad894946e83de60.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g7-v1-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g7-v1-c04-p11",
     "pageNo": 11,
     "label": "角的概念与度量 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>角的概念与度量</h2><ul><li>角是由两条有公共端点的射线组成的图形，公共端点叫顶点。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>角的概念与度量</h2><ul><li>角是由两条有公共端点的射线组成的图形，公共端点叫顶点。</li></ul>",
+    "ownerId": "g7-v1-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g7-v1-c04-p12",
     "pageNo": 12,
     "label": "角的概念与度量 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>角的概念与度量</h2><p><strong>示例 1</strong>：已知 <code>∠AOB=35°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把原角平均分成两部分。</li><li>所以 <code>∠AOC=35°÷2=17.5°</code></li><li>若写成度分，可表示为 <code>17°30′</code>。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>角的概念与度量</h2><p><strong>示例 1</strong>：已知 <code>∠AOB=35°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把原角平均分成两部分。</li><li>所以 <code>∠AOC=35°÷2=17.5°</code></li><li>若写成度分，可表示为 <code>17°30′</code>。</li></ul>",
+    "ownerId": "g7-v1-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g7-v1-c04-p13",
     "pageNo": 13,
     "label": "角平分线",
-    "html": "<div class=\"page-tag\">知识点</div><h2>角平分线</h2><p>理解角平分线把一个角分成两个相等角。</p>\n<p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/3ad894946e83de60.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>角平分线</h2><p>理解角平分线把一个角分成两个相等角。</p>\n<p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/3ad894946e83de60.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g7-v1-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g7-v1-c04-p14",
     "pageNo": 14,
     "label": "角平分线 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>角平分线</h2><ul><li>角的度量常用度、分、秒；角平分线把一个角分成两个相等的角。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>角平分线</h2><ul><li>角的度量常用度、分、秒；角平分线把一个角分成两个相等的角。</li></ul>",
+    "ownerId": "g7-v1-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g7-v1-c04-p15",
     "pageNo": 15,
     "label": "角平分线 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>角平分线</h2><p><strong>示例 1</strong>：已知 <code>∠AOB=35°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把原角平均分成两部分。</li><li>所以 <code>∠AOC=35°÷2=17.5°</code></li><li>若写成度分，可表示为 <code>17°30′</code>。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>角平分线</h2><p><strong>示例 1</strong>：已知 <code>∠AOB=35°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把原角平均分成两部分。</li><li>所以 <code>∠AOC=35°÷2=17.5°</code></li><li>若写成度分，可表示为 <code>17°30′</code>。</li></ul>",
+    "ownerId": "g7-v1-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g7-v1-c04-p16",
     "pageNo": 16,
     "label": "余角与补角",
-    "html": "<div class=\"page-tag\">知识点</div><h2>余角与补角</h2><p>认识角之间和为 90°、180° 的常见关系。</p>\n<p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/3ad894946e83de60.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>余角与补角</h2><p>认识角之间和为 90°、180° 的常见关系。</p>\n<p>本章建立几何学习的入门语言，内容包括点、线、面、体，线段、射线、直线，角及其度量、角平分线、余角与补角等，是后续平面几何学习的起点。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/3ad894946e83de60.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g7-v1-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      16,
+      18
+    ]
   },
   {
+    "id": "g7-v1-c04-p17",
     "pageNo": 17,
     "label": "余角与补角 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>余角与补角</h2><ul><li>若两个角的和为 <code>90°</code>，它们互为余角；和为 <code>180°</code>，它们互为补角。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>余角与补角</h2><ul><li>若两个角的和为 <code>90°</code>，它们互为余角；和为 <code>180°</code>，它们互为补角。</li></ul>",
+    "ownerId": "g7-v1-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      16,
+      18
+    ]
   },
   {
+    "id": "g7-v1-c04-p18",
     "pageNo": 18,
     "label": "余角与补角 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>余角与补角</h2><p><strong>示例 1</strong>：已知 <code>∠AOB=35°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把原角平均分成两部分。</li><li>所以 <code>∠AOC=35°÷2=17.5°</code></li><li>若写成度分，可表示为 <code>17°30′</code>。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>余角与补角</h2><p><strong>示例 1</strong>：已知 <code>∠AOB=35°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把原角平均分成两部分。</li><li>所以 <code>∠AOC=35°÷2=17.5°</code></li><li>若写成度分，可表示为 <code>17°30′</code>。</li></ul>",
+    "ownerId": "g7-v1-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      16,
+      18
+    ]
   },
   {
+    "id": "g7-v1-c04-p19",
     "pageNo": 19,
     "label": "章节收束",
-    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
+    "ownerId": "g7-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-outro",
+    "pageRange": [
+      19,
+      19
+    ]
   }
 ]

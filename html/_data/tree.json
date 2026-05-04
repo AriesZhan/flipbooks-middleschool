@@ -36,7 +36,17 @@
                   "chapterId": "g7-v1-c01",
                   "href": "math/g7/v1/c01/t01/index.html",
                   "summary": "用正负数和 0 表示相反意义的量，建立数的方向感。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c01-t02",
@@ -47,7 +57,17 @@
                   "chapterId": "g7-v1-c01",
                   "href": "math/g7/v1/c01/t02/index.html",
                   "summary": "借助数轴直观理解数的大小规律与位置关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c01-t03",
@@ -58,7 +78,17 @@
                   "chapterId": "g7-v1-c01",
                   "href": "math/g7/v1/c01/t03/index.html",
                   "summary": "从对称和距离的角度理解有理数的重要性质。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c01-t04",
@@ -69,7 +99,17 @@
                   "chapterId": "g7-v1-c01",
                   "href": "math/g7/v1/c01/t04/index.html",
                   "summary": "掌握加减乘除与乘方的符号法则和运算顺序。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c01-t05",
@@ -80,9 +120,51 @@
                   "chapterId": "g7-v1-c01",
                   "href": "math/g7/v1/c01/t05/index.html",
                   "summary": "学会简洁表示大数，并理解精确与近似的区别。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g7-v1-c02",
@@ -103,7 +185,17 @@
                   "chapterId": "g7-v1-c02",
                   "href": "math/g7/v1/c02/t01/index.html",
                   "summary": "认识整式的基本组成和分类方式。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c02-t02",
@@ -114,7 +206,17 @@
                   "chapterId": "g7-v1-c02",
                   "href": "math/g7/v1/c02/t02/index.html",
                   "summary": "抓住字母与指数完全相同这一合并前提。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c02-t03",
@@ -125,7 +227,17 @@
                   "chapterId": "g7-v1-c02",
                   "href": "math/g7/v1/c02/t03/index.html",
                   "summary": "把同类代数量合并，使式子更加简洁。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c02-t04",
@@ -136,7 +248,17 @@
                   "chapterId": "g7-v1-c02",
                   "href": "math/g7/v1/c02/t04/index.html",
                   "summary": "理解括号前符号变化对整式变形的影响。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c02-t05",
@@ -147,9 +269,51 @@
                   "chapterId": "g7-v1-c02",
                   "href": "math/g7/v1/c02/t05/index.html",
                   "summary": "用整式表示数量关系并解决实际问题。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g7-v1-c03",
@@ -170,7 +334,17 @@
                   "chapterId": "g7-v1-c03",
                   "href": "math/g7/v1/c03/t01/index.html",
                   "summary": "把含未知量的实际问题转化为等式模型。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c03-t02",
@@ -181,7 +355,17 @@
                   "chapterId": "g7-v1-c03",
                   "href": "math/g7/v1/c03/t02/index.html",
                   "summary": "理解解方程过程中每一步变形都要保持等式成立。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c03-t03",
@@ -192,7 +376,17 @@
                   "chapterId": "g7-v1-c03",
                   "href": "math/g7/v1/c03/t03/index.html",
                   "summary": "掌握去括号、移项、合并同类项等标准步骤。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c03-t04",
@@ -203,9 +397,51 @@
                   "chapterId": "g7-v1-c03",
                   "href": "math/g7/v1/c03/t04/index.html",
                   "summary": "从数量关系中列方程并解释结果的实际意义。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             },
             {
               "id": "g7-v1-c04",
@@ -226,7 +462,17 @@
                   "chapterId": "g7-v1-c04",
                   "href": "math/g7/v1/c04/t01/index.html",
                   "summary": "从现实物体中抽象出几何的基本元素。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c04-t02",
@@ -237,7 +483,17 @@
                   "chapterId": "g7-v1-c04",
                   "href": "math/g7/v1/c04/t02/index.html",
                   "summary": "分清三种基本图形的端点特征与延伸方式。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c04-t03",
@@ -248,7 +504,17 @@
                   "chapterId": "g7-v1-c04",
                   "href": "math/g7/v1/c04/t03/index.html",
                   "summary": "掌握角的表示、比较和度量方法。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c04-t04",
@@ -259,7 +525,17 @@
                   "chapterId": "g7-v1-c04",
                   "href": "math/g7/v1/c04/t04/index.html",
                   "summary": "理解角平分线把一个角分成两个相等角。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v1-c04-t05",
@@ -270,9 +546,51 @@
                   "chapterId": "g7-v1-c04",
                   "href": "math/g7/v1/c04/t05/index.html",
                   "summary": "认识角之间和为 90°、180° 的常见关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             }
           ]
         },
@@ -302,7 +620,17 @@
                   "chapterId": "g7-v2-c01",
                   "href": "math/g7/v2/c01/t01/index.html",
                   "summary": "从相交线中认识两类最基础的角关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c01-t02",
@@ -313,7 +641,17 @@
                   "chapterId": "g7-v2-c01",
                   "href": "math/g7/v2/c01/t02/index.html",
                   "summary": "理解垂直关系与垂线段最短的几何意义。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c01-t03",
@@ -324,7 +662,17 @@
                   "chapterId": "g7-v2-c01",
                   "href": "math/g7/v2/c01/t03/index.html",
                   "summary": "建立研究平行线性质与判定的语言基础。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c01-t04",
@@ -335,7 +683,17 @@
                   "chapterId": "g7-v2-c01",
                   "href": "math/g7/v2/c01/t04/index.html",
                   "summary": "由角之间的关系判断两条直线是否平行。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c01-t05",
@@ -346,9 +704,51 @@
                   "chapterId": "g7-v2-c01",
                   "href": "math/g7/v2/c01/t05/index.html",
                   "summary": "由平行关系推出角关系，并理解平移不改变形状与大小。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g7-v2-c02",
@@ -369,7 +769,17 @@
                   "chapterId": "g7-v2-c02",
                   "href": "math/g7/v2/c02/t01/index.html",
                   "summary": "理解开平方与平方互为逆运算。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c02-t02",
@@ -380,7 +790,17 @@
                   "chapterId": "g7-v2-c02",
                   "href": "math/g7/v2/c02/t02/index.html",
                   "summary": "掌握立方根的意义和正负数的运算特点。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c02-t03",
@@ -391,7 +811,17 @@
                   "chapterId": "g7-v2-c02",
                   "href": "math/g7/v2/c02/t03/index.html",
                   "summary": "理解数系从有理数扩充到实数的必要性。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c02-t04",
@@ -402,9 +832,51 @@
                   "chapterId": "g7-v2-c02",
                   "href": "math/g7/v2/c02/t04/index.html",
                   "summary": "把所有实数统一放到数轴上比较和表示。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             },
             {
               "id": "g7-v2-c03",
@@ -425,7 +897,17 @@
                   "chapterId": "g7-v2-c03",
                   "href": "math/g7/v2/c03/t01/index.html",
                   "summary": "用两个有序实数准确表示平面中一点的位置。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c03-t02",
@@ -436,7 +918,17 @@
                   "chapterId": "g7-v2-c03",
                   "href": "math/g7/v2/c03/t02/index.html",
                   "summary": "认识坐标轴、原点和象限的基本结构。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c03-t03",
@@ -447,7 +939,17 @@
                   "chapterId": "g7-v2-c03",
                   "href": "math/g7/v2/c03/t03/index.html",
                   "summary": "根据横纵坐标符号判断点所在象限及变化规律。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c03-t04",
@@ -458,9 +960,51 @@
                   "chapterId": "g7-v2-c03",
                   "href": "math/g7/v2/c03/t04/index.html",
                   "summary": "把位置关系转化为数的关系，便于分析图形运动。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             },
             {
               "id": "g7-v2-c04",
@@ -481,7 +1025,17 @@
                   "chapterId": "g7-v2-c04",
                   "href": "math/g7/v2/c04/t01/index.html",
                   "summary": "理解一个方程对两个未知数的限制关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c04-t02",
@@ -492,7 +1046,17 @@
                   "chapterId": "g7-v2-c04",
                   "href": "math/g7/v2/c04/t02/index.html",
                   "summary": "用两个条件共同确定两个未知量。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c04-t03",
@@ -503,7 +1067,17 @@
                   "chapterId": "g7-v2-c04",
                   "href": "math/g7/v2/c04/t03/index.html",
                   "summary": "把一个未知数代入另一个方程，转化为一元问题。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c04-t04",
@@ -514,7 +1088,17 @@
                   "chapterId": "g7-v2-c04",
                   "href": "math/g7/v2/c04/t04/index.html",
                   "summary": "通过方程相加减消去一个未知数。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c04-t05",
@@ -525,9 +1109,51 @@
                   "chapterId": "g7-v2-c04",
                   "href": "math/g7/v2/c04/t05/index.html",
                   "summary": "在行程、工程和配比问题中建立双变量模型。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g7-v2-c05",
@@ -548,7 +1174,17 @@
                   "chapterId": "g7-v2-c05",
                   "href": "math/g7/v2/c05/t01/index.html",
                   "summary": "理解大小关系在变形中的基本规则。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c05-t02",
@@ -559,7 +1195,17 @@
                   "chapterId": "g7-v2-c05",
                   "href": "math/g7/v2/c05/t02/index.html",
                   "summary": "学会求解只含一个未知数的一次不等式。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c05-t03",
@@ -570,7 +1216,17 @@
                   "chapterId": "g7-v2-c05",
                   "href": "math/g7/v2/c05/t03/index.html",
                   "summary": "把不等式的解集用数轴直观表示出来。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c05-t04",
@@ -581,7 +1237,17 @@
                   "chapterId": "g7-v2-c05",
                   "href": "math/g7/v2/c05/t04/index.html",
                   "summary": "综合多个约束条件找出公共解集。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c05-t05",
@@ -592,9 +1258,51 @@
                   "chapterId": "g7-v2-c05",
                   "href": "math/g7/v2/c05/t05/index.html",
                   "summary": "用范围关系描述现实中的限制条件和最值问题。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g7-v2-c06",
@@ -615,7 +1323,17 @@
                   "chapterId": "g7-v2-c06",
                   "href": "math/g7/v2/c06/t01/index.html",
                   "summary": "围绕调查目标选择合适的数据获取方式。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c06-t02",
@@ -626,7 +1344,17 @@
                   "chapterId": "g7-v2-c06",
                   "href": "math/g7/v2/c06/t02/index.html",
                   "summary": "理解两类调查方式的适用条件和特点。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c06-t03",
@@ -637,7 +1365,17 @@
                   "chapterId": "g7-v2-c06",
                   "href": "math/g7/v2/c06/t03/index.html",
                   "summary": "使用频数、频率和表格对原始数据分类汇总。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c06-t04",
@@ -648,7 +1386,17 @@
                   "chapterId": "g7-v2-c06",
                   "href": "math/g7/v2/c06/t04/index.html",
                   "summary": "根据问题特点选择条形图、扇形图等表达方式。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g7-v2-c06-t05",
@@ -659,9 +1407,51 @@
                   "chapterId": "g7-v2-c06",
                   "href": "math/g7/v2/c06/t05/index.html",
                   "summary": "从统计结果中提取信息并作出初步判断。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             }
           ]
         }
@@ -699,7 +1489,17 @@
                   "chapterId": "g8-v1-c01",
                   "href": "math/g8/v1/c01/t01/index.html",
                   "summary": "从边和角两个角度认识三角形的基本类型。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c01-t02",
@@ -710,7 +1510,17 @@
                   "chapterId": "g8-v1-c01",
                   "href": "math/g8/v1/c01/t02/index.html",
                   "summary": "理解三角形构成时边长需要满足的条件。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c01-t03",
@@ -721,7 +1531,17 @@
                   "chapterId": "g8-v1-c01",
                   "href": "math/g8/v1/c01/t03/index.html",
                   "summary": "掌握三角形角之间最核心的数量关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c01-t04",
@@ -732,9 +1552,51 @@
                   "chapterId": "g8-v1-c01",
                   "href": "math/g8/v1/c01/t04/index.html",
                   "summary": "把三角形知识推广到更一般的多边形。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             },
             {
               "id": "g8-v1-c02",
@@ -755,7 +1617,17 @@
                   "chapterId": "g8-v1-c02",
                   "href": "math/g8/v1/c02/t01/index.html",
                   "summary": "理解两个三角形形状相同且大小相等的本质。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c02-t02",
@@ -766,7 +1638,17 @@
                   "chapterId": "g8-v1-c02",
                   "href": "math/g8/v1/c02/t02/index.html",
                   "summary": "掌握对应边、对应角分别相等的结论。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c02-t03",
@@ -777,7 +1659,17 @@
                   "chapterId": "g8-v1-c02",
                   "href": "math/g8/v1/c02/t03/index.html",
                   "summary": "熟悉 SSS、SAS、ASA、AAS 等常用判定方法。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c02-t04",
@@ -788,7 +1680,17 @@
                   "chapterId": "g8-v1-c02",
                   "href": "math/g8/v1/c02/t04/index.html",
                   "summary": "会用 HL 等特殊条件判断直角三角形全等。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c02-t05",
@@ -799,9 +1701,51 @@
                   "chapterId": "g8-v1-c02",
                   "href": "math/g8/v1/c02/t05/index.html",
                   "summary": "借助全等把边角关系推广到更复杂的图形中。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g8-v1-c03",
@@ -822,7 +1766,17 @@
                   "chapterId": "g8-v1-c03",
                   "href": "math/g8/v1/c03/t01/index.html",
                   "summary": "认识图形沿一条直线翻折重合的特征。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c03-t02",
@@ -833,7 +1787,17 @@
                   "chapterId": "g8-v1-c03",
                   "href": "math/g8/v1/c03/t02/index.html",
                   "summary": "理解对应点、对应线段与对称轴之间的关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c03-t03",
@@ -844,7 +1808,17 @@
                   "chapterId": "g8-v1-c03",
                   "href": "math/g8/v1/c03/t03/index.html",
                   "summary": "掌握根据对称轴作出对应图形的方法。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c03-t04",
@@ -855,7 +1829,17 @@
                   "chapterId": "g8-v1-c03",
                   "href": "math/g8/v1/c03/t04/index.html",
                   "summary": "理解垂直平分线的性质和判定。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c03-t05",
@@ -866,9 +1850,51 @@
                   "chapterId": "g8-v1-c03",
                   "href": "math/g8/v1/c03/t05/index.html",
                   "summary": "体会轴对称思想在线段和角关系中的应用。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g8-v1-c04",
@@ -889,7 +1915,17 @@
                   "chapterId": "g8-v1-c04",
                   "href": "math/g8/v1/c04/t01/index.html",
                   "summary": "统一处理同底数幂、幂的乘方和积的乘方。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c04-t02",
@@ -900,7 +1936,17 @@
                   "chapterId": "g8-v1-c04",
                   "href": "math/g8/v1/c04/t02/index.html",
                   "summary": "掌握单项式、多项式之间的乘法规则。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c04-t03",
@@ -911,7 +1957,17 @@
                   "chapterId": "g8-v1-c04",
                   "href": "math/g8/v1/c04/t03/index.html",
                   "summary": "用平方差和完全平方公式提高运算效率。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c04-t04",
@@ -922,7 +1978,17 @@
                   "chapterId": "g8-v1-c04",
                   "href": "math/g8/v1/c04/t04/index.html",
                   "summary": "把多项式转化为多个整式乘积。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c04-t05",
@@ -933,9 +1999,51 @@
                   "chapterId": "g8-v1-c04",
                   "href": "math/g8/v1/c04/t05/index.html",
                   "summary": "熟练使用提公因式法和公式法。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g8-v1-c05",
@@ -956,7 +2064,17 @@
                   "chapterId": "g8-v1-c05",
                   "href": "math/g8/v1/c05/t01/index.html",
                   "summary": "明确分母含字母时的表达特点与取值限制。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c05-t02",
@@ -967,7 +2085,17 @@
                   "chapterId": "g8-v1-c05",
                   "href": "math/g8/v1/c05/t02/index.html",
                   "summary": "为约分、通分和化简提供依据。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c05-t03",
@@ -978,7 +2106,17 @@
                   "chapterId": "g8-v1-c05",
                   "href": "math/g8/v1/c05/t03/index.html",
                   "summary": "掌握分式加减乘除与混合运算方法。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c05-t04",
@@ -989,7 +2127,17 @@
                   "chapterId": "g8-v1-c05",
                   "href": "math/g8/v1/c05/t04/index.html",
                   "summary": "通过去分母求解，并注意验根。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v1-c05-t05",
@@ -1000,9 +2148,51 @@
                   "chapterId": "g8-v1-c05",
                   "href": "math/g8/v1/c05/t05/index.html",
                   "summary": "用比率关系刻画实际问题中的数量变化。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             }
           ]
         },
@@ -1032,7 +2222,17 @@
                   "chapterId": "g8-v2-c01",
                   "href": "math/g8/v2/c01/t01/index.html",
                   "summary": "明确二次根式有意义时被开方数必须非负。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c01-t02",
@@ -1043,7 +2243,17 @@
                   "chapterId": "g8-v2-c01",
                   "href": "math/g8/v2/c01/t02/index.html",
                   "summary": "学会把根式整理成便于运算的标准形式。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c01-t03",
@@ -1054,7 +2264,17 @@
                   "chapterId": "g8-v2-c01",
                   "href": "math/g8/v2/c01/t03/index.html",
                   "summary": "利用完全平方因数对根式进行化简。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c01-t04",
@@ -1065,9 +2285,51 @@
                   "chapterId": "g8-v2-c01",
                   "href": "math/g8/v2/c01/t04/index.html",
                   "summary": "掌握根式的加减乘除与分母有理化。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             },
             {
               "id": "g8-v2-c02",
@@ -1088,7 +2350,17 @@
                   "chapterId": "g8-v2-c02",
                   "href": "math/g8/v2/c02/t01/index.html",
                   "summary": "掌握直角三角形三边的平方关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c02-t02",
@@ -1099,7 +2371,17 @@
                   "chapterId": "g8-v2-c02",
                   "href": "math/g8/v2/c02/t02/index.html",
                   "summary": "利用已知两边求第三边，解决长度问题。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c02-t03",
@@ -1110,7 +2392,17 @@
                   "chapterId": "g8-v2-c02",
                   "href": "math/g8/v2/c02/t03/index.html",
                   "summary": "由边长关系判断一个三角形是否直角。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c02-t04",
@@ -1121,9 +2413,51 @@
                   "chapterId": "g8-v2-c02",
                   "href": "math/g8/v2/c02/t04/index.html",
                   "summary": "把测量和路径问题转化为直角三角形模型。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             },
             {
               "id": "g8-v2-c03",
@@ -1144,7 +2478,17 @@
                   "chapterId": "g8-v2-c03",
                   "href": "math/g8/v2/c03/t01/index.html",
                   "summary": "理解对边、对角和对角线的基本规律。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c03-t02",
@@ -1155,7 +2499,17 @@
                   "chapterId": "g8-v2-c03",
                   "href": "math/g8/v2/c03/t02/index.html",
                   "summary": "由边角线关系反推图形是平行四边形。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c03-t03",
@@ -1166,7 +2520,17 @@
                   "chapterId": "g8-v2-c03",
                   "href": "math/g8/v2/c03/t03/index.html",
                   "summary": "梳理特殊平行四边形之间的联系与区别。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c03-t04",
@@ -1177,7 +2541,17 @@
                   "chapterId": "g8-v2-c03",
                   "href": "math/g8/v2/c03/t04/index.html",
                   "summary": "根据附加条件判断矩形、菱形和正方形。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c03-t05",
@@ -1188,9 +2562,51 @@
                   "chapterId": "g8-v2-c03",
                   "href": "math/g8/v2/c03/t05/index.html",
                   "summary": "把性质和判定结合起来处理证明与计算题。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g8-v2-c04",
@@ -1211,7 +2627,17 @@
                   "chapterId": "g8-v2-c04",
                   "href": "math/g8/v2/c04/t01/index.html",
                   "summary": "理解一个变量随另一个变量变化的对应关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c04-t02",
@@ -1222,7 +2648,17 @@
                   "chapterId": "g8-v2-c04",
                   "href": "math/g8/v2/c04/t02/index.html",
                   "summary": "掌握两类线性函数的解析式特点。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c04-t03",
@@ -1233,7 +2669,17 @@
                   "chapterId": "g8-v2-c04",
                   "href": "math/g8/v2/c04/t03/index.html",
                   "summary": "通过直线图像理解增减性和截距。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c04-t04",
@@ -1244,7 +2690,17 @@
                   "chapterId": "g8-v2-c04",
                   "href": "math/g8/v2/c04/t04/index.html",
                   "summary": "根据已知条件反求一次函数解析式。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c04-t05",
@@ -1255,9 +2711,51 @@
                   "chapterId": "g8-v2-c04",
                   "href": "math/g8/v2/c04/t05/index.html",
                   "summary": "用一次函数表示匀速变化和线性关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g8-v2-c05",
@@ -1278,7 +2776,17 @@
                   "chapterId": "g8-v2-c05",
                   "href": "math/g8/v2/c05/t01/index.html",
                   "summary": "用一个数描述一组数据的平均水平。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c05-t02",
@@ -1289,7 +2797,17 @@
                   "chapterId": "g8-v2-c05",
                   "href": "math/g8/v2/c05/t02/index.html",
                   "summary": "从中间位置和高频值角度刻画数据特征。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c05-t03",
@@ -1300,7 +2818,17 @@
                   "chapterId": "g8-v2-c05",
                   "href": "math/g8/v2/c05/t03/index.html",
                   "summary": "用来衡量一组数据的波动大小与稳定程度。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g8-v2-c05-t04",
@@ -1311,9 +2839,51 @@
                   "chapterId": "g8-v2-c05",
                   "href": "math/g8/v2/c05/t04/index.html",
                   "summary": "综合多个统计量进行更合理的数据判断。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             }
           ]
         }
@@ -1351,7 +2921,17 @@
                   "chapterId": "g9-v1-c01",
                   "href": "math/g9/v1/c01/t01/index.html",
                   "summary": "认识含二次项的代数模型。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c01-t02",
@@ -1362,7 +2942,17 @@
                   "chapterId": "g9-v1-c01",
                   "href": "math/g9/v1/c01/t02/index.html",
                   "summary": "从结构入手求解特殊与一般二次方程。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c01-t03",
@@ -1373,7 +2963,17 @@
                   "chapterId": "g9-v1-c01",
                   "href": "math/g9/v1/c01/t03/index.html",
                   "summary": "熟练使用求根公式处理标准形式方程。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c01-t04",
@@ -1384,7 +2984,17 @@
                   "chapterId": "g9-v1-c01",
                   "href": "math/g9/v1/c01/t04/index.html",
                   "summary": "把方程转化为积为零的形式。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c01-t05",
@@ -1395,9 +3005,51 @@
                   "chapterId": "g9-v1-c01",
                   "href": "math/g9/v1/c01/t05/index.html",
                   "summary": "在面积、增长率等情境中建立二次方程。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g9-v1-c02",
@@ -1418,7 +3070,17 @@
                   "chapterId": "g9-v1-c02",
                   "href": "math/g9/v1/c02/t01/index.html",
                   "summary": "理解一般式和顶点式各自适合的场景。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c02-t02",
@@ -1429,7 +3091,17 @@
                   "chapterId": "g9-v1-c02",
                   "href": "math/g9/v1/c02/t02/index.html",
                   "summary": "由系数判断抛物线的形状和方向。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c02-t03",
@@ -1440,7 +3112,17 @@
                   "chapterId": "g9-v1-c02",
                   "href": "math/g9/v1/c02/t03/index.html",
                   "summary": "抓住抛物线最关键的结构特征。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c02-t04",
@@ -1451,7 +3133,17 @@
                   "chapterId": "g9-v1-c02",
                   "href": "math/g9/v1/c02/t04/index.html",
                   "summary": "理解函数图像位置变化与式子的对应关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c02-t05",
@@ -1462,9 +3154,51 @@
                   "chapterId": "g9-v1-c02",
                   "href": "math/g9/v1/c02/t05/index.html",
                   "summary": "利用抛物线解决最优方案与最值问题。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g9-v1-c03",
@@ -1485,7 +3219,17 @@
                   "chapterId": "g9-v1-c03",
                   "href": "math/g9/v1/c03/t01/index.html",
                   "summary": "明确旋转中心、方向和角度三要素。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c03-t02",
@@ -1496,7 +3240,17 @@
                   "chapterId": "g9-v1-c03",
                   "href": "math/g9/v1/c03/t02/index.html",
                   "summary": "旋转前后长度和角度保持不变。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c03-t03",
@@ -1507,7 +3261,17 @@
                   "chapterId": "g9-v1-c03",
                   "href": "math/g9/v1/c03/t03/index.html",
                   "summary": "会作出点和图形旋转后的对应位置。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c03-t04",
@@ -1518,9 +3282,51 @@
                   "chapterId": "g9-v1-c03",
                   "href": "math/g9/v1/c03/t04/index.html",
                   "summary": "把 180° 旋转看作特殊的对称变换。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             },
             {
               "id": "g9-v1-c04",
@@ -1541,7 +3347,17 @@
                   "chapterId": "g9-v1-c04",
                   "href": "math/g9/v1/c04/t01/index.html",
                   "summary": "掌握圆心、半径、弦、弧等基础对象。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c04-t02",
@@ -1552,7 +3368,17 @@
                   "chapterId": "g9-v1-c04",
                   "href": "math/g9/v1/c04/t02/index.html",
                   "summary": "理解圆内多个量之间的对应规律。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c04-t03",
@@ -1563,7 +3389,17 @@
                   "chapterId": "g9-v1-c04",
                   "href": "math/g9/v1/c04/t03/index.html",
                   "summary": "掌握圆中最常用的性质定理。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c04-t04",
@@ -1574,7 +3410,17 @@
                   "chapterId": "g9-v1-c04",
                   "href": "math/g9/v1/c04/t04/index.html",
                   "summary": "区分相离、相切和相交三种情形。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c04-t05",
@@ -1585,9 +3431,51 @@
                   "chapterId": "g9-v1-c04",
                   "href": "math/g9/v1/c04/t05/index.html",
                   "summary": "把圆的性质拓展到更丰富的图形中。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g9-v1-c05",
@@ -1608,7 +3496,17 @@
                   "chapterId": "g9-v1-c05",
                   "href": "math/g9/v1/c05/t01/index.html",
                   "summary": "认识必然事件、不可能事件和随机事件。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c05-t02",
@@ -1619,7 +3517,17 @@
                   "chapterId": "g9-v1-c05",
                   "href": "math/g9/v1/c05/t02/index.html",
                   "summary": "用数值刻画事件发生可能性的大小。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c05-t03",
@@ -1630,7 +3538,17 @@
                   "chapterId": "g9-v1-c05",
                   "href": "math/g9/v1/c05/t03/index.html",
                   "summary": "在等可能前提下计算简单事件的概率。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c05-t04",
@@ -1641,7 +3559,17 @@
                   "chapterId": "g9-v1-c05",
                   "href": "math/g9/v1/c05/t04/index.html",
                   "summary": "从重复试验结果中近似认识概率。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v1-c05-t05",
@@ -1652,9 +3580,51 @@
                   "chapterId": "g9-v1-c05",
                   "href": "math/g9/v1/c05/t05/index.html",
                   "summary": "在决策和判断中引入可能性视角。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             }
           ]
         },
@@ -1684,7 +3654,17 @@
                   "chapterId": "g9-v2-c01",
                   "href": "math/g9/v2/c01/t01/index.html",
                   "summary": "理解变量乘积保持不变的关系模型。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c01-t02",
@@ -1695,7 +3675,17 @@
                   "chapterId": "g9-v2-c01",
                   "href": "math/g9/v2/c01/t02/index.html",
                   "summary": "认识双曲线的分布位置和分支特点。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c01-t03",
@@ -1706,7 +3696,17 @@
                   "chapterId": "g9-v2-c01",
                   "href": "math/g9/v2/c01/t03/index.html",
                   "summary": "根据系数判断函数的象限分布和单调性。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c01-t04",
@@ -1717,9 +3717,51 @@
                   "chapterId": "g9-v2-c01",
                   "href": "math/g9/v2/c01/t04/index.html",
                   "summary": "用反比例关系描述效率、面积和浓度问题。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             },
             {
               "id": "g9-v2-c02",
@@ -1740,7 +3782,17 @@
                   "chapterId": "g9-v2-c02",
                   "href": "math/g9/v2/c02/t01/index.html",
                   "summary": "理解形状相同而大小成比例的本质。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c02-t02",
@@ -1751,7 +3803,17 @@
                   "chapterId": "g9-v2-c02",
                   "href": "math/g9/v2/c02/t02/index.html",
                   "summary": "掌握判断三角形相似的常见条件。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c02-t03",
@@ -1762,7 +3824,17 @@
                   "chapterId": "g9-v2-c02",
                   "href": "math/g9/v2/c02/t03/index.html",
                   "summary": "会用对应边成比例和对应角相等解决问题。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c02-t04",
@@ -1773,7 +3845,17 @@
                   "chapterId": "g9-v2-c02",
                   "href": "math/g9/v2/c02/t04/index.html",
                   "summary": "把相似变换与中心缩放联系起来。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c02-t05",
@@ -1784,9 +3866,51 @@
                   "chapterId": "g9-v2-c02",
                   "href": "math/g9/v2/c02/t05/index.html",
                   "summary": "用比例思想解决测高、测距和图形计算。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      16,
+                      18
+                    ],
+                    "mobile": [
+                      16,
+                      18
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  19
+                ],
+                "mobile": [
+                  1,
+                  19
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    19,
+                    19
+                  ],
+                  "mobile": [
+                    19,
+                    19
+                  ]
+                }
+              }
             },
             {
               "id": "g9-v2-c03",
@@ -1807,7 +3931,17 @@
                   "chapterId": "g9-v2-c03",
                   "href": "math/g9/v2/c03/t01/index.html",
                   "summary": "用边比刻画锐角大小特征。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c03-t02",
@@ -1818,7 +3952,17 @@
                   "chapterId": "g9-v2-c03",
                   "href": "math/g9/v2/c03/t02/index.html",
                   "summary": "熟记 30°、45°、60° 的标准结果。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c03-t03",
@@ -1829,7 +3973,17 @@
                   "chapterId": "g9-v2-c03",
                   "href": "math/g9/v2/c03/t03/index.html",
                   "summary": "把边角关系转化为可计算的模型。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c03-t04",
@@ -1840,9 +3994,51 @@
                   "chapterId": "g9-v2-c03",
                   "href": "math/g9/v2/c03/t04/index.html",
                   "summary": "在实际问题中应用三角函数求距离与高度。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             },
             {
               "id": "g9-v2-c04",
@@ -1863,7 +4059,17 @@
                   "chapterId": "g9-v2-c04",
                   "href": "math/g9/v2/c04/t01/index.html",
                   "summary": "理解主视图、左视图和俯视图的对应关系。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      4,
+                      6
+                    ],
+                    "mobile": [
+                      4,
+                      6
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c04-t02",
@@ -1874,7 +4080,17 @@
                   "chapterId": "g9-v2-c04",
                   "href": "math/g9/v2/c04/t02/index.html",
                   "summary": "建立二维表示与三维对象之间的转换能力。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      7,
+                      9
+                    ],
+                    "mobile": [
+                      7,
+                      9
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c04-t03",
@@ -1885,7 +4101,17 @@
                   "chapterId": "g9-v2-c04",
                   "href": "math/g9/v2/c04/t03/index.html",
                   "summary": "认识不同投影方式的成像特点。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      10,
+                      12
+                    ],
+                    "mobile": [
+                      10,
+                      12
+                    ]
+                  }
                 },
                 {
                   "id": "g9-v2-c04-t04",
@@ -1896,9 +4122,51 @@
                   "chapterId": "g9-v2-c04",
                   "href": "math/g9/v2/c04/t04/index.html",
                   "summary": "把视图知识用于识图、设计和空间建模。",
-                  "children": []
+                  "children": [],
+                  "pageRange": {
+                    "desktop": [
+                      13,
+                      15
+                    ],
+                    "mobile": [
+                      13,
+                      15
+                    ]
+                  }
                 }
-              ]
+              ],
+              "pageRange": {
+                "desktop": [
+                  1,
+                  16
+                ],
+                "mobile": [
+                  1,
+                  16
+                ]
+              },
+              "sectionRanges": {
+                "intro": {
+                  "desktop": [
+                    1,
+                    3
+                  ],
+                  "mobile": [
+                    1,
+                    3
+                  ]
+                },
+                "outro": {
+                  "desktop": [
+                    16,
+                    16
+                  ],
+                  "mobile": [
+                    16,
+                    16
+                  ]
+                }
+              }
             }
           ]
         }

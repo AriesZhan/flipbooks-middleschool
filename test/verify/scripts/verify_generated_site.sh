@@ -68,6 +68,26 @@ def count_tree_topics(node: dict) -> int:
         total += count_tree_topics(child)
     return total
 
+
+def collect_tree_ids(node: dict) -> set[str]:
+    ids = {node.get('id', '')}
+    for child in node.get('children', []):
+        ids.update(collect_tree_ids(child))
+    return ids
+
+
+def valid_range(page_range: list[int] | None, total_pages: int) -> bool:
+    if not isinstance(page_range, list) or len(page_range) != 2:
+        return False
+    start, end = page_range
+    return isinstance(start, int) and isinstance(end, int) and 1 <= start <= end <= total_pages
+
+
+def valid_device_range(value: dict | None) -> bool:
+    if not isinstance(value, dict):
+        return False
+    return all(isinstance(value.get(key), list) and len(value[key]) == 2 for key in ['desktop', 'mobile'])
+
 required_paths = [
     html_root / 'index.html',
     html_root / 'math' / 'index.html',
@@ -87,6 +107,53 @@ tree = load_json(tree_path)
 tree_topic_count = count_tree_topics(tree) if isinstance(tree, dict) else None
 manifest_topic_count = len(manifest.get('topics', [])) if isinstance(manifest, dict) else None
 manifest_volume_count = len(manifest.get('volumes', [])) if isinstance(manifest, dict) else None
+manifest_ids = set()
+if isinstance(manifest, dict):
+    for key in ['grades', 'volumes', 'chapters', 'topics']:
+        manifest_ids.update(item['id'] for item in manifest.get(key, []))
+tree_ids = collect_tree_ids(tree) if isinstance(tree, dict) else set()
+page_data_errors: list[str] = []
+page_data_checked = 0
+
+if isinstance(manifest, dict):
+    for chapter in manifest.get('chapters', []):
+        if not valid_device_range(chapter.get('pageRange')):
+            page_data_errors.append(f'missing-chapter-page-range:{chapter["id"]}')
+        chapter_ids = [chapter['id'], *chapter.get('topicIds', [])]
+        for node_id in chapter_ids:
+            if node_id not in tree_ids:
+                page_data_errors.append(f'missing-tree-node:{node_id}')
+        for variant in ['desktop', 'mobile']:
+            page_path = html_root / '_data' / 'page-data' / f'{chapter["id"]}.{variant}.json'
+            pages = load_json(page_path)
+            if not isinstance(pages, list) or not pages:
+                page_data_errors.append(f'missing-page-data:{page_path.relative_to(root)}')
+                continue
+            total_pages = len(pages)
+            expected_chapter_range = chapter['pageRange'][variant]
+            if expected_chapter_range != [1, total_pages]:
+                page_data_errors.append(f'invalid-chapter-range:{chapter["id"]}:{variant}:{expected_chapter_range}')
+            owners = {page.get('ownerId') for page in pages}
+            for page in pages:
+                page_data_checked += 1
+                required_fields = ['id', 'pageNo', 'label', 'html', 'ownerId', 'ownerType', 'sectionType', 'pageRange']
+                missing_fields = [field for field in required_fields if field not in page]
+                if missing_fields:
+                    page_data_errors.append(f'missing-page-fields:{page_path.name}:{page.get("pageNo", "na")}:{"|".join(missing_fields)}')
+                    continue
+                if page['ownerId'] not in manifest_ids:
+                    page_data_errors.append(f'unknown-owner:{page_path.name}:{page["ownerId"]}')
+                if page['ownerId'] not in tree_ids:
+                    page_data_errors.append(f'owner-not-in-tree:{page_path.name}:{page["ownerId"]}')
+                if not valid_range(page.get('pageRange'), total_pages):
+                    page_data_errors.append(f'invalid-page-range:{page_path.name}:{page["pageNo"]}:{page.get("pageRange")}')
+            for topic in (item for item in manifest.get('topics', []) if item['chapterId'] == chapter['id']):
+                topic_range = topic.get('pageRange', {}).get(variant) if isinstance(topic.get('pageRange'), dict) else None
+                if not valid_range(topic_range, total_pages):
+                    page_data_errors.append(f'missing-topic-page-range:{topic["id"]}:{variant}')
+                    continue
+                if topic['id'] not in owners:
+                    page_data_errors.append(f'topic-owner-missing:{topic["id"]}:{variant}')
 
 broken_refs: list[dict[str, str]] = []
 checked_refs = 0
@@ -123,6 +190,8 @@ report = {
     'actualTreeTopicCount': tree_topic_count,
     'actualManifestTopicCount': manifest_topic_count,
     'actualManifestVolumeCount': manifest_volume_count,
+    'checkedPageDataEntries': page_data_checked,
+    'pageDataErrors': page_data_errors,
     'checkedReferenceCount': checked_refs,
     'missingRequiredFiles': missing_required,
     'brokenReferences': broken_refs,
@@ -137,6 +206,9 @@ print(f'EXPECTED_TREE_TOPIC_COUNT={len(topic_files)}')
 print(f'ACTUAL_TREE_TOPIC_COUNT={tree_topic_count if tree_topic_count is not None else "missing-tree"}')
 print(f'EXPECTED_MANIFEST_TOPIC_COUNT={len(topic_files)}')
 print(f'ACTUAL_MANIFEST_TOPIC_COUNT={manifest_topic_count if manifest_topic_count is not None else "missing-manifest"}')
+print('EXPECTED_PAGE_DATA_ERRORS=0')
+print(f'ACTUAL_PAGE_DATA_ERRORS={len(page_data_errors)}')
+print(f'ACTUAL_CHECKED_PAGE_DATA_ENTRIES={page_data_checked}')
 print(f'EXPECTED_BROKEN_REFERENCES=0')
 print(f'ACTUAL_BROKEN_REFERENCES={len(broken_refs)}')
 print(f'ACTUAL_CHECKED_REFERENCES={checked_refs}')
@@ -148,6 +220,7 @@ if (
     or broken_refs
     or tree_topic_count != len(topic_files)
     or manifest_topic_count != len(topic_files)
+    or page_data_errors
 ):
     raise SystemExit(1)
 PY

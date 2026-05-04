@@ -380,6 +380,63 @@ def chapter_summary(chapter: dict) -> str:
     return '\n'.join(chapter['doc']['sections'].get('概括总结', [])).strip()
 
 
+def build_lookup(items_by_group: dict) -> Dict[str, dict]:
+    lookup: Dict[str, dict] = {}
+    for items in items_by_group.values():
+        for item in items:
+            lookup[item['id']] = item
+    return lookup
+
+
+def build_tree_lookup(node: dict) -> Dict[str, dict]:
+    lookup: Dict[str, dict] = {}
+
+    def visit(current: dict) -> None:
+        lookup[current['id']] = current
+        for child in current.get('children', []):
+            visit(child)
+
+    visit(node)
+    return lookup
+
+
+def device_page_range(start: int, end: int) -> dict:
+    return {'desktop': [start, end], 'mobile': [start, end]}
+
+
+def make_page(chapter_id: str, page_no: int, label: str, body_html: str, owner_id: str, owner_type: str, section_type: str, page_range: List[int]) -> dict:
+    return {
+        'id': f'{chapter_id}-p{page_no:02d}',
+        'pageNo': page_no,
+        'label': label,
+        'html': body_html,
+        'ownerId': owner_id,
+        'ownerType': owner_type,
+        'sectionType': section_type,
+        'pageRange': page_range,
+    }
+
+
+def build_page_group(chapter_id: str, start_page_no: int, owner_id: str, owner_type: str, specs: List[dict]) -> Tuple[List[dict], int, List[int]]:
+    group_pages: List[dict] = []
+    page_no = start_page_no
+    end_page_no = start_page_no + len(specs) - 1
+    page_range = [start_page_no, end_page_no]
+    for spec in specs:
+        group_pages.append(make_page(
+            chapter_id,
+            page_no,
+            spec['label'],
+            spec['html'],
+            owner_id,
+            owner_type,
+            spec['sectionType'],
+            page_range,
+        ))
+        page_no += 1
+    return group_pages, page_no, page_range
+
+
 def build_manifest_and_tree(site_data: dict) -> Tuple[dict, dict]:
     manifest = {
         'grades': [],
@@ -505,6 +562,8 @@ def build_manifest_and_tree(site_data: dict) -> Tuple[dict, dict]:
 
 
 manifest, tree = build_manifest_and_tree(site)
+manifest_lookup = build_lookup({key: manifest[key] for key in ['grades', 'volumes', 'chapters', 'topics']})
+tree_lookup = build_tree_lookup(tree)
 search_entries = []
 
 for grade in site['grades']:
@@ -690,8 +749,6 @@ window.addEventListener('DOMContentLoaded', async () => {
 });
 ''', encoding='utf-8')
 
-(DATA_DIR / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
-(DATA_DIR / 'tree.json').write_text(json.dumps(tree, ensure_ascii=False, indent=2), encoding='utf-8')
 (DATA_DIR / 'search-core.json').write_text(json.dumps(search_entries, ensure_ascii=False, indent=2), encoding='utf-8')
 
 root_body = '''
@@ -798,14 +855,27 @@ for grade in site['grades']:
             write_page(chapter['output'], page_shell(chapter['output'], chapter['title'], chapter_body))
 
             pages = []
-            pages.append({'pageNo': 1, 'label': '章节封面', 'html': f'<div class="page-tag">章节封面</div><h2>{html.escape(chapter["title"])}' + f'</h2><p>{html.escape(chapter_summary(chapter))}</p>'})
-            page_no = 2
+            page_no = 1
+            chapter_specs = [{
+                'label': '章节封面',
+                'sectionType': 'cover',
+                'html': f'<div class="page-tag">章节封面</div><h2>{html.escape(chapter["title"])}' + f'</h2><p>{html.escape(chapter_summary(chapter))}</p>'
+            }]
             if '概括总结' in sections:
-                pages.append({'pageNo': page_no, 'label': '章节概括', 'html': f'<div class="page-tag">章节概括</div>{markdown_fragment_to_html(sections.get("概括总结", []), chapter["flipbook_output"], chapter["source"])}'})
-                page_no += 1
+                chapter_specs.append({
+                    'label': '章节概括',
+                    'sectionType': 'chapter-summary',
+                    'html': f'<div class="page-tag">章节概括</div>{markdown_fragment_to_html(sections.get("概括总结", []), chapter["flipbook_output"], chapter["source"])}'
+                })
             if '详细讲解' in sections:
-                pages.append({'pageNo': page_no, 'label': '章节详解', 'html': f'<div class="page-tag">章节详解</div>{markdown_fragment_to_html(sections.get("详细讲解", []), chapter["flipbook_output"], chapter["source"])}'})
-                page_no += 1
+                chapter_specs.append({
+                    'label': '章节详解',
+                    'sectionType': 'chapter-detail',
+                    'html': f'<div class="page-tag">章节详解</div>{markdown_fragment_to_html(sections.get("详细讲解", []), chapter["flipbook_output"], chapter["source"])}'
+                })
+            chapter_pages, page_no, chapter_intro_range = build_page_group(chapter['id'], page_no, chapter['id'], 'chapter', chapter_specs)
+            pages.extend(chapter_pages)
+            topic_page_ranges: Dict[str, List[int]] = {}
             for topic in chapter['topics']:
                 tsections = topic['doc']['sections']
                 combo = []
@@ -815,15 +885,44 @@ for grade in site['grades']:
                 summary_html = markdown_fragment_to_html(combo, chapter['flipbook_output'], topic['source'])
                 if '几何示意图' in tsections:
                     summary_html += markdown_fragment_to_html(tsections.get('几何示意图', []), chapter['flipbook_output'], topic['source'])
-                pages.append({'pageNo': page_no, 'label': topic['title'], 'html': f'<div class="page-tag">知识点</div><h2>{html.escape(topic["title"])}' + f'</h2>{summary_html}'})
-                page_no += 1
+                topic_specs = [{
+                    'label': topic['title'],
+                    'sectionType': 'topic-summary',
+                    'html': f'<div class="page-tag">知识点</div><h2>{html.escape(topic["title"])}' + f'</h2>{summary_html}'
+                }]
                 if '详细讲解' in tsections:
-                    pages.append({'pageNo': page_no, 'label': topic['title'] + ' · 讲解', 'html': f'<div class="page-tag">详细讲解</div><h2>{html.escape(topic["title"])}' + f'</h2>{markdown_fragment_to_html(tsections.get("详细讲解", []), chapter["flipbook_output"], topic["source"])}'})
-                    page_no += 1
+                    topic_specs.append({
+                        'label': topic['title'] + ' · 讲解',
+                        'sectionType': 'topic-detail',
+                        'html': f'<div class="page-tag">详细讲解</div><h2>{html.escape(topic["title"])}' + f'</h2>{markdown_fragment_to_html(tsections.get("详细讲解", []), chapter["flipbook_output"], topic["source"])}'
+                    })
                 if '关联例题与解答分析' in tsections:
-                    pages.append({'pageNo': page_no, 'label': topic['title'] + ' · 示例', 'html': f'<div class="page-tag">例题解析</div><h2>{html.escape(topic["title"])}' + f'</h2>{markdown_fragment_to_html(tsections.get("关联例题与解答分析", []), chapter["flipbook_output"], topic["source"])}'})
-                    page_no += 1
-            pages.append({'pageNo': page_no, 'label': '章节收束', 'html': '<div class="page-tag">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>'})
+                    topic_specs.append({
+                        'label': topic['title'] + ' · 示例',
+                        'sectionType': 'topic-example',
+                        'html': f'<div class="page-tag">例题解析</div><h2>{html.escape(topic["title"])}' + f'</h2>{markdown_fragment_to_html(tsections.get("关联例题与解答分析", []), chapter["flipbook_output"], topic["source"])}'
+                    })
+                topic_pages, page_no, topic_range = build_page_group(chapter['id'], page_no, topic['id'], 'topic', topic_specs)
+                topic_page_ranges[topic['id']] = topic_range
+                pages.extend(topic_pages)
+            closing_pages, page_no, chapter_outro_range = build_page_group(chapter['id'], page_no, chapter['id'], 'chapter', [{
+                'label': '章节收束',
+                'sectionType': 'chapter-outro',
+                'html': '<div class="page-tag">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>'
+            }])
+            pages.extend(closing_pages)
+            chapter_range = [1, pages[-1]['pageNo']]
+            manifest_lookup[chapter['id']]['pageRange'] = device_page_range(chapter_range[0], chapter_range[1])
+            tree_lookup[chapter['id']]['pageRange'] = device_page_range(chapter_range[0], chapter_range[1])
+            manifest_lookup[chapter['id']]['sectionRanges'] = {
+                'intro': device_page_range(chapter_intro_range[0], chapter_intro_range[1]),
+                'outro': device_page_range(chapter_outro_range[0], chapter_outro_range[1]),
+            }
+            tree_lookup[chapter['id']]['sectionRanges'] = manifest_lookup[chapter['id']]['sectionRanges']
+            for topic in chapter['topics']:
+                topic_range = topic_page_ranges[topic['id']]
+                manifest_lookup[topic['id']]['pageRange'] = device_page_range(topic_range[0], topic_range[1])
+                tree_lookup[topic['id']]['pageRange'] = device_page_range(topic_range[0], topic_range[1])
             desktop_json = PAGE_DATA_DIR / f'{chapter["id"]}.desktop.json'
             mobile_json = PAGE_DATA_DIR / f'{chapter["id"]}.mobile.json'
             desktop_json.write_text(json.dumps(pages, ensure_ascii=False, indent=2), encoding='utf-8')
@@ -868,6 +967,9 @@ for grade in site['grades']:
 </main>
 '''
                 write_page(topic['output'], page_shell(topic['output'], topic['title'], topic_body))
+
+(DATA_DIR / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
+(DATA_DIR / 'tree.json').write_text(json.dumps(tree, ensure_ascii=False, indent=2), encoding='utf-8')
 
 routes = [HTML_ROOT / 'index.html', HTML_ROOT / 'math' / 'index.html', HTML_ROOT / 'math' / 'search.html']
 for grade in site['grades']:

@@ -1,82 +1,210 @@
 [
   {
+    "id": "g8-v1-c01-p01",
     "pageNo": 1,
     "label": "章节封面",
-    "html": "<div class=\"page-tag\">章节封面</div><h2>第十一章 三角形</h2><p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p>"
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第十一章 三角形</h2><p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p>",
+    "ownerId": "g8-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "cover",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g8-v1-c01-p02",
     "pageNo": 2,
     "label": "章节概括",
-    "html": "<div class=\"page-tag\">章节概括</div><p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p>"
+    "html": "<div class=\"page-tag\">章节概括</div><p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p>",
+    "ownerId": "g8-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-summary",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g8-v1-c01-p03",
     "pageNo": 3,
     "label": "章节详解",
-    "html": "<div class=\"page-tag\">章节详解</div><ol><li>三角形按边可分为不等边三角形、等腰三角形、等边三角形；按角可分为锐角、直角、钝角三角形。</li><li>三角形任意两边之和大于第三边，任意两边之差小于第三边。</li><li>三角形内角和恒等于 <code>180°</code>，外角等于与它不相邻的两个内角之和。</li><li>多边形内角和公式为 <code>(n-2)×180°</code>，本质上是把多边形分割成若干个三角形。</li><li>三角形知识是后续全等、相似、勾股定理、三角函数的基础。</li></ol>"
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>三角形按边可分为不等边三角形、等腰三角形、等边三角形；按角可分为锐角、直角、钝角三角形。</li><li>三角形任意两边之和大于第三边，任意两边之差小于第三边。</li><li>三角形内角和恒等于 <code>180°</code>，外角等于与它不相邻的两个内角之和。</li><li>多边形内角和公式为 <code>(n-2)×180°</code>，本质上是把多边形分割成若干个三角形。</li><li>三角形知识是后续全等、相似、勾股定理、三角函数的基础。</li></ol>",
+    "ownerId": "g8-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-detail",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g8-v1-c01-p04",
     "pageNo": 4,
     "label": "三角形的概念与分类",
-    "html": "<div class=\"page-tag\">知识点</div><h2>三角形的概念与分类</h2><p>从边和角两个角度认识三角形的基本类型。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>三角形的概念与分类</h2><p>从边和角两个角度认识三角形的基本类型。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g8-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g8-v1-c01-p05",
     "pageNo": 5,
     "label": "三角形的概念与分类 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>三角形的概念与分类</h2><ul><li>三角形按边可分为不等边三角形、等腰三角形、等边三角形；按角可分为锐角、直角、钝角三角形。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>三角形的概念与分类</h2><ul><li>三角形按边可分为不等边三角形、等腰三角形、等边三角形；按角可分为锐角、直角、钝角三角形。</li></ul>",
+    "ownerId": "g8-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g8-v1-c01-p06",
     "pageNo": 6,
     "label": "三角形的概念与分类 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>三角形的概念与分类</h2><p><strong>示例 1</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>三角形的概念与分类</h2><p><strong>示例 1</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>",
+    "ownerId": "g8-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g8-v1-c01-p07",
     "pageNo": 7,
     "label": "三边关系",
-    "html": "<div class=\"page-tag\">知识点</div><h2>三边关系</h2><p>理解三角形构成时边长需要满足的条件。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>三边关系</h2><p>理解三角形构成时边长需要满足的条件。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g8-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g8-v1-c01-p08",
     "pageNo": 8,
     "label": "三边关系 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>三边关系</h2><ul><li>三角形任意两边之和大于第三边，任意两边之差小于第三边。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>三边关系</h2><ul><li>三角形任意两边之和大于第三边，任意两边之差小于第三边。</li></ul>",
+    "ownerId": "g8-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g8-v1-c01-p09",
     "pageNo": 9,
     "label": "三边关系 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>三边关系</h2><p><strong>示例 1</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>三边关系</h2><p><strong>示例 1</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>",
+    "ownerId": "g8-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g8-v1-c01-p10",
     "pageNo": 10,
     "label": "内角和与外角性质",
-    "html": "<div class=\"page-tag\">知识点</div><h2>内角和与外角性质</h2><p>掌握三角形角之间最核心的数量关系。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>内角和与外角性质</h2><p>掌握三角形角之间最核心的数量关系。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g8-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g8-v1-c01-p11",
     "pageNo": 11,
     "label": "内角和与外角性质 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>内角和与外角性质</h2><ul><li>三角形内角和恒等于 <code>180°</code>，外角等于与它不相邻的两个内角之和。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>内角和与外角性质</h2><ul><li>三角形内角和恒等于 <code>180°</code>，外角等于与它不相邻的两个内角之和。</li></ul>",
+    "ownerId": "g8-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g8-v1-c01-p12",
     "pageNo": 12,
     "label": "内角和与外角性质 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>内角和与外角性质</h2><p><strong>示例 1</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>内角和与外角性质</h2><p><strong>示例 1</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>",
+    "ownerId": "g8-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g8-v1-c01-p13",
     "pageNo": 13,
     "label": "多边形内角和",
-    "html": "<div class=\"page-tag\">知识点</div><h2>多边形内角和</h2><p>把三角形知识推广到更一般的多边形。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>多边形内角和</h2><p>把三角形知识推广到更一般的多边形。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b9461de093963cd0.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g8-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g8-v1-c01-p14",
     "pageNo": 14,
     "label": "多边形内角和 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>多边形内角和</h2><ul><li>多边形内角和公式为 <code>(n-2)×180°</code>，本质上是把多边形分割成若干个三角形。</li><li>三角形知识是后续全等、相似、勾股定理、三角函数的基础。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>多边形内角和</h2><ul><li>多边形内角和公式为 <code>(n-2)×180°</code>，本质上是把多边形分割成若干个三角形。</li><li>三角形知识是后续全等、相似、勾股定理、三角函数的基础。</li></ul>",
+    "ownerId": "g8-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g8-v1-c01-p15",
     "pageNo": 15,
     "label": "多边形内角和 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>多边形内角和</h2><p><strong>示例 1</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>多边形内角和</h2><p><strong>示例 1</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>",
+    "ownerId": "g8-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g8-v1-c01-p16",
     "pageNo": 16,
     "label": "章节收束",
-    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
+    "ownerId": "g8-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-outro",
+    "pageRange": [
+      16,
+      16
+    ]
   }
 ]

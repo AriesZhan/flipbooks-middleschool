@@ -1,97 +1,249 @@
 [
   {
+    "id": "g9-v1-c04-p01",
     "pageNo": 1,
     "label": "章节封面",
-    "html": "<div class=\"page-tag\">章节封面</div><h2>第二十四章 圆</h2><p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p>"
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第二十四章 圆</h2><p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p>",
+    "ownerId": "g9-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "cover",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g9-v1-c04-p02",
     "pageNo": 2,
     "label": "章节概括",
-    "html": "<div class=\"page-tag\">章节概括</div><p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p>"
+    "html": "<div class=\"page-tag\">章节概括</div><p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p>",
+    "ownerId": "g9-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-summary",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g9-v1-c04-p03",
     "pageNo": 3,
     "label": "章节详解",
-    "html": "<div class=\"page-tag\">章节详解</div><ol><li>圆由到定点距离等于定长的所有点组成，定点是圆心，定长是半径。</li><li>同圆或等圆中，相等的弧对应相等的弦与相等的圆心角。</li><li>圆周角定理是圆中角度计算的核心：同弧所对圆周角相等，圆周角等于所对圆心角的一半。</li><li>直线与圆有相离、相切、相交三种位置关系；切线与半径垂直是常用性质。</li><li>圆综合题常把角、弦、切线、相似、勾股等知识联系起来。</li></ol>"
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>圆由到定点距离等于定长的所有点组成，定点是圆心，定长是半径。</li><li>同圆或等圆中，相等的弧对应相等的弦与相等的圆心角。</li><li>圆周角定理是圆中角度计算的核心：同弧所对圆周角相等，圆周角等于所对圆心角的一半。</li><li>直线与圆有相离、相切、相交三种位置关系；切线与半径垂直是常用性质。</li><li>圆综合题常把角、弦、切线、相似、勾股等知识联系起来。</li></ol>",
+    "ownerId": "g9-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-detail",
+    "pageRange": [
+      1,
+      3
+    ]
   },
   {
+    "id": "g9-v1-c04-p04",
     "pageNo": 4,
     "label": "圆的基本元素",
-    "html": "<div class=\"page-tag\">知识点</div><h2>圆的基本元素</h2><p>掌握圆心、半径、弦、弧等基础对象。</p>\n<p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b671a0dda22708ce.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>圆的基本元素</h2><p>掌握圆心、半径、弦、弧等基础对象。</p>\n<p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b671a0dda22708ce.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g9-v1-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g9-v1-c04-p05",
     "pageNo": 5,
     "label": "圆的基本元素 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>圆的基本元素</h2><ul><li>圆由到定点距离等于定长的所有点组成，定点是圆心，定长是半径。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>圆的基本元素</h2><ul><li>圆由到定点距离等于定长的所有点组成，定点是圆心，定长是半径。</li></ul>",
+    "ownerId": "g9-v1-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g9-v1-c04-p06",
     "pageNo": 6,
     "label": "圆的基本元素 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>圆的基本元素</h2><p><strong>示例 1</strong>：若同弧所对的圆心角为 <code>80°</code>，则该弧所对的圆周角是多少？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>圆周角等于同弧所对圆心角的一半。</li><li>所以圆周角 <code>=80°÷2=40°</code></li><li>结果：<code>40°</code></li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>圆的基本元素</h2><p><strong>示例 1</strong>：若同弧所对的圆心角为 <code>80°</code>，则该弧所对的圆周角是多少？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>圆周角等于同弧所对圆心角的一半。</li><li>所以圆周角 <code>=80°÷2=40°</code></li><li>结果：<code>40°</code></li></ul>",
+    "ownerId": "g9-v1-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      4,
+      6
+    ]
   },
   {
+    "id": "g9-v1-c04-p07",
     "pageNo": 7,
     "label": "弦、弧、圆心角关系",
-    "html": "<div class=\"page-tag\">知识点</div><h2>弦、弧、圆心角关系</h2><p>理解圆内多个量之间的对应规律。</p>\n<p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b671a0dda22708ce.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>弦、弧、圆心角关系</h2><p>理解圆内多个量之间的对应规律。</p>\n<p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b671a0dda22708ce.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g9-v1-c04-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g9-v1-c04-p08",
     "pageNo": 8,
     "label": "弦、弧、圆心角关系 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>弦、弧、圆心角关系</h2><ul><li>同圆或等圆中，相等的弧对应相等的弦与相等的圆心角。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>弦、弧、圆心角关系</h2><ul><li>同圆或等圆中，相等的弧对应相等的弦与相等的圆心角。</li></ul>",
+    "ownerId": "g9-v1-c04-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g9-v1-c04-p09",
     "pageNo": 9,
     "label": "弦、弧、圆心角关系 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>弦、弧、圆心角关系</h2><p><strong>示例 1</strong>：若同弧所对的圆心角为 <code>80°</code>，则该弧所对的圆周角是多少？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>圆周角等于同弧所对圆心角的一半。</li><li>所以圆周角 <code>=80°÷2=40°</code></li><li>结果：<code>40°</code></li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>弦、弧、圆心角关系</h2><p><strong>示例 1</strong>：若同弧所对的圆心角为 <code>80°</code>，则该弧所对的圆周角是多少？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>圆周角等于同弧所对圆心角的一半。</li><li>所以圆周角 <code>=80°÷2=40°</code></li><li>结果：<code>40°</code></li></ul>",
+    "ownerId": "g9-v1-c04-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      7,
+      9
+    ]
   },
   {
+    "id": "g9-v1-c04-p10",
     "pageNo": 10,
     "label": "垂径定理与圆周角定理",
-    "html": "<div class=\"page-tag\">知识点</div><h2>垂径定理与圆周角定理</h2><p>掌握圆中最常用的性质定理。</p>\n<p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b671a0dda22708ce.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>垂径定理与圆周角定理</h2><p>掌握圆中最常用的性质定理。</p>\n<p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b671a0dda22708ce.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g9-v1-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g9-v1-c04-p11",
     "pageNo": 11,
     "label": "垂径定理与圆周角定理 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>垂径定理与圆周角定理</h2><ul><li>圆周角定理是圆中角度计算的核心：同弧所对圆周角相等，圆周角等于所对圆心角的一半。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>垂径定理与圆周角定理</h2><ul><li>圆周角定理是圆中角度计算的核心：同弧所对圆周角相等，圆周角等于所对圆心角的一半。</li></ul>",
+    "ownerId": "g9-v1-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g9-v1-c04-p12",
     "pageNo": 12,
     "label": "垂径定理与圆周角定理 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>垂径定理与圆周角定理</h2><p><strong>示例 1</strong>：若同弧所对的圆心角为 <code>80°</code>，则该弧所对的圆周角是多少？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>圆周角等于同弧所对圆心角的一半。</li><li>所以圆周角 <code>=80°÷2=40°</code></li><li>结果：<code>40°</code></li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>垂径定理与圆周角定理</h2><p><strong>示例 1</strong>：若同弧所对的圆心角为 <code>80°</code>，则该弧所对的圆周角是多少？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>圆周角等于同弧所对圆心角的一半。</li><li>所以圆周角 <code>=80°÷2=40°</code></li><li>结果：<code>40°</code></li></ul>",
+    "ownerId": "g9-v1-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      10,
+      12
+    ]
   },
   {
+    "id": "g9-v1-c04-p13",
     "pageNo": 13,
     "label": "直线与圆的位置关系",
-    "html": "<div class=\"page-tag\">知识点</div><h2>直线与圆的位置关系</h2><p>区分相离、相切和相交三种情形。</p>\n<p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b671a0dda22708ce.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>直线与圆的位置关系</h2><p>区分相离、相切和相交三种情形。</p>\n<p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b671a0dda22708ce.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g9-v1-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g9-v1-c04-p14",
     "pageNo": 14,
     "label": "直线与圆的位置关系 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>直线与圆的位置关系</h2><ul><li>直线与圆有相离、相切、相交三种位置关系；切线与半径垂直是常用性质。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>直线与圆的位置关系</h2><ul><li>直线与圆有相离、相切、相交三种位置关系；切线与半径垂直是常用性质。</li></ul>",
+    "ownerId": "g9-v1-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g9-v1-c04-p15",
     "pageNo": 15,
     "label": "直线与圆的位置关系 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>直线与圆的位置关系</h2><p><strong>示例 1</strong>：若同弧所对的圆心角为 <code>80°</code>，则该弧所对的圆周角是多少？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>圆周角等于同弧所对圆心角的一半。</li><li>所以圆周角 <code>=80°÷2=40°</code></li><li>结果：<code>40°</code></li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>直线与圆的位置关系</h2><p><strong>示例 1</strong>：若同弧所对的圆心角为 <code>80°</code>，则该弧所对的圆周角是多少？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>圆周角等于同弧所对圆心角的一半。</li><li>所以圆周角 <code>=80°÷2=40°</code></li><li>结果：<code>40°</code></li></ul>",
+    "ownerId": "g9-v1-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      15
+    ]
   },
   {
+    "id": "g9-v1-c04-p16",
     "pageNo": 16,
     "label": "切线与正多边形",
-    "html": "<div class=\"page-tag\">知识点</div><h2>切线与正多边形</h2><p>把圆的性质拓展到更丰富的图形中。</p>\n<p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b671a0dda22708ce.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>"
+    "html": "<div class=\"page-tag\">知识点</div><h2>切线与正多边形</h2><p>把圆的性质拓展到更丰富的图形中。</p>\n<p>圆是初中几何综合性最强的章节之一，内容涵盖圆的基本元素、弦与弧、圆心角、圆周角、切线以及直线与圆的位置关系。</p><figure class=\"diagram-block\"><img src=\"../../../../../_assets/svg/b671a0dda22708ce.svg\" alt=\"几何示意图\" loading=\"lazy\" /></figure>",
+    "ownerId": "g9-v1-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      16,
+      18
+    ]
   },
   {
+    "id": "g9-v1-c04-p17",
     "pageNo": 17,
     "label": "切线与正多边形 · 讲解",
-    "html": "<div class=\"page-tag\">详细讲解</div><h2>切线与正多边形</h2><ul><li>圆综合题常把角、弦、切线、相似、勾股等知识联系起来。</li></ul>"
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>切线与正多边形</h2><ul><li>圆综合题常把角、弦、切线、相似、勾股等知识联系起来。</li></ul>",
+    "ownerId": "g9-v1-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      16,
+      18
+    ]
   },
   {
+    "id": "g9-v1-c04-p18",
     "pageNo": 18,
     "label": "切线与正多边形 · 示例",
-    "html": "<div class=\"page-tag\">例题解析</div><h2>切线与正多边形</h2><p><strong>示例 1</strong>：若同弧所对的圆心角为 <code>80°</code>，则该弧所对的圆周角是多少？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>圆周角等于同弧所对圆心角的一半。</li><li>所以圆周角 <code>=80°÷2=40°</code></li><li>结果：<code>40°</code></li></ul>"
+    "html": "<div class=\"page-tag\">例题解析</div><h2>切线与正多边形</h2><p><strong>示例 1</strong>：若同弧所对的圆心角为 <code>80°</code>，则该弧所对的圆周角是多少？</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>圆周角等于同弧所对圆心角的一半。</li><li>所以圆周角 <code>=80°÷2=40°</code></li><li>结果：<code>40°</code></li></ul>",
+    "ownerId": "g9-v1-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      16,
+      18
+    ]
   },
   {
+    "id": "g9-v1-c04-p19",
     "pageNo": 19,
     "label": "章节收束",
-    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>"
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
+    "ownerId": "g9-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-outro",
+    "pageRange": [
+      19,
+      19
+    ]
   }
 ]
