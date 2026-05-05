@@ -961,7 +961,7 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{html.escape(make_title(title))}</title>
   <meta name="description" content="基于 {html.escape(CONTENT_ROOT_LABEL)} 自动生成的 {html.escape(SITE_TITLE)} 页面" />
 {pwa_head_tags(page_output)}
@@ -1035,7 +1035,7 @@ def write_portal_index() -> None:
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>中学 Flipbooks</title>
   <meta name="description" content="数学与英语统一入口" />
   <meta name="theme-color" content="{PWA_THEME_COLOR}" />
@@ -1519,19 +1519,25 @@ write_pwa_icons()
   --app-max: 1540px;
   --page-max: 1180px;
   --reading-max: 860px;
+  --safe-area-top: env(safe-area-inset-top, 0px);
+  --safe-area-right: env(safe-area-inset-right, 0px);
+  --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-area-left: env(safe-area-inset-left, 0px);
+  --site-header-min-height: 52px;
+  --site-header-offset: calc(var(--safe-area-top) + var(--site-header-min-height));
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; font-family: var(--font-body); color: var(--color-text); background: linear-gradient(180deg, #fff 0%, #f6f6f8 100%); }
+body { margin: 0; font-family: var(--font-body); color: var(--color-text); background: linear-gradient(180deg, #fff 0%, #f6f6f8 100%); padding-bottom: var(--safe-area-bottom); }
 a { color: var(--color-link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 img { max-width: 100%; display: block; }
 code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: rgba(0,0,0,0.04); border-radius: 6px; padding: 0.1em 0.35em; }
-.site-header { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,0.8); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--color-border-subtle); }
-.site-header__inner { max-width: var(--app-max); margin: 0 auto; padding: 0 24px; min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.site-header { position: sticky; top: 0; z-index: 30; padding-top: var(--safe-area-top); background: rgba(255,255,255,0.8); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--color-border-subtle); }
+.site-header__inner { max-width: var(--app-max); margin: 0 auto; padding: 0 calc(24px + var(--safe-area-right)) 0 calc(24px + var(--safe-area-left)); min-height: var(--site-header-min-height); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .site-header__brand { font-family: var(--font-display); font-size: 17px; font-weight: 600; color: var(--color-text); }
 .site-header__nav { display: flex; gap: 18px; font-size: 14px; }
-.app-layout { max-width: var(--app-max); margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: minmax(280px, 340px) minmax(0, 1fr); gap: 24px; align-items: start; }
+.app-layout { max-width: var(--app-max); margin: 0 auto; padding: 0 calc(24px + var(--safe-area-right)) 0 calc(24px + var(--safe-area-left)); display: grid; grid-template-columns: minmax(280px, 340px) minmax(0, 1fr); gap: 24px; align-items: start; }
 .app-main { min-width: 0; }
 .page-shell { max-width: var(--page-max); margin: 0 auto; padding: 40px 24px 80px; }
 .hero { padding: 72px 24px; border-radius: 28px; background: var(--color-bg-dark); color: var(--color-text-on-dark); margin-bottom: 28px; box-shadow: var(--shadow-medium); }
@@ -1571,7 +1577,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 .flipbook-shell { max-width: var(--page-max); margin: 0 auto; }
 .flipbook-layout { display: grid; grid-template-columns: minmax(260px, 320px) minmax(0, 1fr); gap: 24px; align-items: start; }
 .reader-main { min-width: 0; }
-.reader-sidebar { position: sticky; top: 84px; }
+.reader-sidebar { position: sticky; top: calc(var(--site-header-offset) + 32px); }
 .reader-sidebar__panel { background: rgba(255,255,255,0.92); border: 1px solid var(--color-border-subtle); border-radius: 24px; padding: 20px; box-shadow: var(--shadow-soft); backdrop-filter: saturate(180%) blur(20px); }
 .reader-sidebar__header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
 .reader-sidebar__header h2 { margin: 8px 0 6px; font-family: var(--font-display); font-size: 1.25rem; }
@@ -1591,7 +1597,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 .reader-tree__topic-list { display: grid; gap: 10px; padding: 0; margin: 0; list-style: none; }
 .reader-tree__drawer-toggle { display: none; }
 .reader-sidebar__backdrop { display: none; }
-.global-reader-sidebar { padding-top: 40px; }
+.global-reader-sidebar { padding-top: calc(40px + var(--safe-area-top)); }
 .interactive-widget { margin-top: 16px; padding: 18px; border-radius: 18px; border: 1px solid rgba(0,113,227,0.18); background: rgba(255,255,255,0.82); min-height: 120px; }
 .interactive-widget h3 { margin: 0 0 10px; font-size: 1rem; }
 .interactive-widget p { margin: 0 0 12px; line-height: 1.65; color: var(--color-text-secondary); }
@@ -1618,7 +1624,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
   .flipbook-layout { display: block; }
   .reader-tree__drawer-toggle { display: inline-flex; }
   .app-layout { display: block; padding: 0; }
-  .reader-sidebar { display: none; position: fixed; inset: 0 auto 0 0; width: min(86vw, 340px); max-width: 340px; padding: 16px 12px; z-index: 60; overflow-y: auto; }
+  .reader-sidebar { display: none; position: fixed; inset: 0 auto 0 0; width: min(86vw, 340px); max-width: 340px; padding: calc(16px + var(--safe-area-top)) 12px calc(16px + var(--safe-area-bottom)); z-index: 60; overflow-y: auto; }
   .reader-sidebar.is-open { display: block; }
   .reader-sidebar__panel { min-height: calc(100vh - 32px); }
   .reader-sidebar__close { display: inline-flex; }
@@ -1626,7 +1632,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
   .reader-sidebar__backdrop.is-open { display: block; }
   .flipbook-desktop { display: none; }
   .flipbook-mobile { display: block; }
-  .site-header__inner { padding: 0 16px; }
+  .site-header__inner { padding: 0 calc(16px + var(--safe-area-right)) 0 calc(16px + var(--safe-area-left)); }
   .hero { padding: 56px 20px; }
   .page-shell { padding: 28px 16px 56px; }
 }

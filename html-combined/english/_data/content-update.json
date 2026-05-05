@@ -11,7 +11,7 @@
   "package": {
     "entryHtml": "english/index.html",
     "integrityAlgorithm": "sha256",
-    "bundleDigest": "ac2e5759342726382a2722d0458ad261dcbd4292201a4696552b41d603dd3181",
+    "bundleDigest": "62ebdb3d84f8a8c86aee2999a9b300efc6ab0372e96d6a930853ee408e9df8e4",
     "fileCount": 476,
     "precacheCount": 478
   },
