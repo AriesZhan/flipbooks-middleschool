@@ -29,6 +29,8 @@ DATA_DIR = HTML_ROOT / '_data'
 PAGE_DATA_DIR = DATA_DIR / 'page-data'
 MERMAID_ERROR_FILE = DATA_DIR / 'mermaid-errors.json'
 APP_BUNDLE_META_FILE = DATA_DIR / 'app-bundle.json'
+CONTENT_VERSION_FILE = DATA_DIR / 'content-version.json'
+CONTENT_UPDATE_FILE = DATA_DIR / 'content-update.json'
 PWA_MANIFEST_FILE = HTML_ROOT / 'manifest.webmanifest'
 SERVICE_WORKER_FILE = HTML_ROOT / 'sw.js'
 PWA_THEME_COLOR = '#0a84ff'
@@ -325,6 +327,8 @@ def build_app_bundle_meta(routes: List[Path], precache_paths: List[str]) -> dict
         rel_from_html_root(DATA_DIR / 'tree.json'),
         rel_from_html_root(DATA_DIR / 'search-core.json'),
         rel_from_html_root(APP_BUNDLE_META_FILE),
+        rel_from_html_root(CONTENT_VERSION_FILE),
+        rel_from_html_root(CONTENT_UPDATE_FILE),
     ]
     required_files.extend(rel_from_html_root(path) for path in [
         FAVICON_FILE,
@@ -342,6 +346,8 @@ def build_app_bundle_meta(routes: List[Path], precache_paths: List[str]) -> dict
         'searchPage': 'math/search.html',
         'webManifest': rel_from_html_root(PWA_MANIFEST_FILE),
         'serviceWorker': rel_from_html_root(SERVICE_WORKER_FILE),
+        'contentVersionFile': rel_from_html_root(CONTENT_VERSION_FILE),
+        'contentUpdateFile': rel_from_html_root(CONTENT_UPDATE_FILE),
         'assetRoots': ['_assets', '_data', 'math'],
         'resourceWhitelist': {
             'files': sorted(set(required_files)),
@@ -350,6 +356,67 @@ def build_app_bundle_meta(routes: List[Path], precache_paths: List[str]) -> dict
         'routes': [rel_from_html_root(route) for route in routes],
         'precachePaths': precache_paths,
     }
+
+
+def digest_file_set(paths: List[Path]) -> str:
+    digest = hashlib.sha256()
+    for path in paths:
+        digest.update(rel_from_html_root(path).encode('utf-8'))
+        digest.update(b'\0')
+        digest.update(path.read_bytes())
+        digest.update(b'\0')
+    return digest.hexdigest()
+
+
+def build_content_release_meta(precache_paths: List[str]) -> Tuple[dict, dict]:
+    content_sources = sorted(CONTENT_ROOT.glob('**/*.md'))
+    bundle_files = sorted(path for path in HTML_ROOT.glob('**/*') if path.is_file())
+    content_digest = hashlib.sha256()
+    for source_path in content_sources:
+        content_digest.update(source_path.relative_to(CONTENT_ROOT).as_posix().encode('utf-8'))
+        content_digest.update(b'\0')
+        content_digest.update(source_path.read_bytes())
+        content_digest.update(b'\0')
+    content_version = content_digest.hexdigest()[:12]
+    bundle_digest = digest_file_set(bundle_files)
+    version_meta = {
+        'version': content_version,
+        'contentDigest': content_digest.hexdigest(),
+        'bundleDigest': bundle_digest,
+        'contentFileCount': len(content_sources),
+        'bundleFileCount': len(bundle_files),
+        'entryHtml': 'index.html',
+        'appBundleMeta': rel_from_html_root(APP_BUNDLE_META_FILE),
+    }
+    update_meta = {
+        'currentVersion': content_version,
+        'embeddedVersionFile': rel_from_html_root(CONTENT_VERSION_FILE),
+        'appBundleMeta': rel_from_html_root(APP_BUNDLE_META_FILE),
+        'remote': {
+            'enabled': False,
+            'manifestUrl': '',
+            'packageBaseUrl': '',
+            'timeoutMs': 5000,
+        },
+        'package': {
+            'entryHtml': 'index.html',
+            'integrityAlgorithm': 'sha256',
+            'bundleDigest': bundle_digest,
+            'fileCount': len(bundle_files),
+            'precacheCount': len(precache_paths),
+        },
+        'storage': {
+            'activePointer': 'content-bundles/active.json',
+            'stagingDir': 'content-bundles/staging',
+            'versionsDir': 'content-bundles/versions',
+            'retainVersions': 1,
+        },
+        'rollback': {
+            'enabled': True,
+            'fallbackVersion': content_version,
+        },
+    }
+    return version_meta, update_meta
 
 
 def parse_markdown_doc(path: Path) -> dict:
@@ -828,6 +895,8 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
     css_href = rel_href(page_output, CSS_DIR / 'main.css')
     site_js = rel_href(page_output, JS_DIR / 'site.js')
     service_worker_href = rel_href(page_output, SERVICE_WORKER_FILE)
+    content_version_href = rel_href(page_output, CONTENT_VERSION_FILE)
+    content_update_href = rel_href(page_output, CONTENT_UPDATE_FILE)
     script_tags = f'<script defer src="{site_js}"></script>'
     if extra_scripts:
         for script_path in extra_scripts:
@@ -846,7 +915,7 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
   <link rel="stylesheet" href="{css_href}" />
   {head_extra}
 </head>
-<body class="{page_class}" data-sw-href="{service_worker_href}">
+<body class="{page_class}" data-sw-href="{service_worker_href}" data-content-version-href="{content_version_href}" data-content-update-href="{content_update_href}">
   <header class="site-header">
     <div class="site-header__inner">
       <a class="site-header__brand" href="{home_href}">Math Flipbooks</a>
@@ -1462,6 +1531,40 @@ window.addEventListener('DOMContentLoaded', () => {
     }, { once: true });
   }
 
+  const contentVersionHref = document.body.dataset.contentVersionHref || '';
+  const contentUpdateHref = document.body.dataset.contentUpdateHref || '';
+  const loadContentVersionState = async () => {
+    if (!contentVersionHref || !contentUpdateHref) return;
+    try {
+      const [versionResponse, updateResponse] = await Promise.all([
+        fetch(contentVersionHref),
+        fetch(contentUpdateHref),
+      ]);
+      const versionData = await versionResponse.json();
+      const updateData = await updateResponse.json();
+      if (versionData && versionData.version) {
+        localStorage.setItem('content::embeddedVersion', String(versionData.version));
+      }
+      const remoteConfig = updateData && updateData.remote ? updateData.remote : null;
+      if (remoteConfig && remoteConfig.enabled && remoteConfig.manifestUrl) {
+        fetch(remoteConfig.manifestUrl).then((response) => response.json()).then((remoteMeta) => {
+          const remoteVersion = remoteMeta && remoteMeta.version ? String(remoteMeta.version) : '';
+          if (remoteVersion) {
+            localStorage.setItem('content::remoteVersion', remoteVersion);
+            if (versionData && versionData.version && remoteVersion !== String(versionData.version)) {
+              console.info('[content-update] remote version available', remoteVersion);
+            }
+          }
+        }).catch((error) => {
+          console.warn('[content-update] remote version check skipped', error);
+        });
+      }
+    } catch (error) {
+      console.warn('[content-update] embedded version load skipped', error);
+    }
+  };
+  loadContentVersionState();
+
   document.querySelectorAll('[data-global-tree-layout]').forEach((layout) => {
     const treeToggle = document.querySelector('[data-global-tree-toggle]');
     const treePanel = layout.querySelector('[data-global-tree-panel]');
@@ -2005,10 +2108,16 @@ for asset_root in [ASSETS_DIR, DATA_DIR]:
         if file_path.is_file():
             precache_paths.append(rel_from_html_root(file_path))
 precache_paths.append(rel_from_html_root(APP_BUNDLE_META_FILE))
+precache_paths.append(rel_from_html_root(CONTENT_VERSION_FILE))
+precache_paths.append(rel_from_html_root(CONTENT_UPDATE_FILE))
 precache_paths = sorted(set(precache_paths))
 
 app_bundle_meta = build_app_bundle_meta(routes, precache_paths)
 APP_BUNDLE_META_FILE.write_text(json.dumps(app_bundle_meta, ensure_ascii=False, indent=2), encoding='utf-8')
+
+content_version_meta, content_update_meta = build_content_release_meta(precache_paths)
+CONTENT_VERSION_FILE.write_text(json.dumps(content_version_meta, ensure_ascii=False, indent=2), encoding='utf-8')
+CONTENT_UPDATE_FILE.write_text(json.dumps(content_update_meta, ensure_ascii=False, indent=2), encoding='utf-8')
 
 SERVICE_WORKER_FILE.write_text(build_service_worker_script(precache_paths), encoding='utf-8')
 

@@ -1,4 +1,4 @@
-const CACHE_NAME = "math-flipbooks-80145d16400c";
+const CACHE_NAME = "math-flipbooks-6082ed88b2d5";
 const PRECACHE_URLS = [
   "./_assets/css/main.css",
   "./_assets/icons/apple-touch-icon.png",
@@ -11,6 +11,8 @@ const PRECACHE_URLS = [
   "./_assets/js/search.js",
   "./_assets/js/site.js",
   "./_data/app-bundle.json",
+  "./_data/content-update.json",
+  "./_data/content-version.json",
   "./_data/manifest.json",
   "./_data/page-data/g7-v1-c01.desktop.json",
   "./_data/page-data/g7-v1-c01.mobile.json",

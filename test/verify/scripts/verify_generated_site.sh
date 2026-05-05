@@ -97,6 +97,8 @@ required_paths = [
     manifest_path,
     tree_path,
     html_root / '_data' / 'app-bundle.json',
+    html_root / '_data' / 'content-version.json',
+    html_root / '_data' / 'content-update.json',
     html_root / '_data' / 'search-core.json',
     html_root / 'sitemap.xml',
     html_root / '_assets' / 'css' / 'main.css',
