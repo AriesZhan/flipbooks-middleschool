@@ -18,24 +18,27 @@ from render_geometry import render_geometry_svg
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO = SCRIPT_DIR.parent
-CONTENT_ROOT = REPO / 'content' / 'math'
-HTML_ROOT = REPO / 'html'
+DEFAULT_CONTENT_ROOT = REPO / 'content' / 'math'
+DEFAULT_HTML_ROOT = REPO / 'html'
+CONTENT_ROOT = Path(os.environ.get('FLIPBOOK_CONTENT_ROOT', str(DEFAULT_CONTENT_ROOT))).resolve()
+HTML_ROOT = Path(os.environ.get('FLIPBOOK_HTML_ROOT', str(DEFAULT_HTML_ROOT))).resolve()
+SUBJECT_SLUG = os.environ.get('FLIPBOOK_SUBJECT_SLUG', CONTENT_ROOT.name)
+SUBJECT_ROOT = HTML_ROOT / SUBJECT_SLUG
 ASSETS_DIR = HTML_ROOT / '_assets'
 CSS_DIR = ASSETS_DIR / 'css'
 JS_DIR = ASSETS_DIR / 'js'
 SVG_DIR = ASSETS_DIR / 'svg'
 ICON_DIR = ASSETS_DIR / 'icons'
-DATA_DIR = HTML_ROOT / '_data'
-PAGE_DATA_DIR = DATA_DIR / 'page-data'
-MERMAID_ERROR_FILE = DATA_DIR / 'mermaid-errors.json'
-APP_BUNDLE_META_FILE = DATA_DIR / 'app-bundle.json'
-CONTENT_VERSION_FILE = DATA_DIR / 'content-version.json'
-CONTENT_UPDATE_FILE = DATA_DIR / 'content-update.json'
-PWA_MANIFEST_FILE = HTML_ROOT / 'manifest.webmanifest'
-SERVICE_WORKER_FILE = HTML_ROOT / 'sw.js'
+SUBJECT_DATA_DIR = SUBJECT_ROOT / '_data'
+SUBJECT_PAGE_DATA_DIR = SUBJECT_DATA_DIR / 'page-data'
+MERMAID_ERROR_FILE = SUBJECT_DATA_DIR / 'mermaid-errors.json'
+APP_BUNDLE_META_FILE = SUBJECT_DATA_DIR / 'app-bundle.json'
+CONTENT_VERSION_FILE = SUBJECT_DATA_DIR / 'content-version.json'
+CONTENT_UPDATE_FILE = SUBJECT_DATA_DIR / 'content-update.json'
+PWA_MANIFEST_FILE = SUBJECT_ROOT / 'manifest.webmanifest'
+SERVICE_WORKER_FILE = SUBJECT_ROOT / 'sw.js'
 PWA_THEME_COLOR = '#0a84ff'
 PWA_BACKGROUND_COLOR = '#ffffff'
-APP_DISPLAY_NAME = 'Math Flipbooks'
 APP_SHORT_NAME = 'Flipbooks'
 APPLE_TOUCH_ICON_FILE = ICON_DIR / 'apple-touch-icon.png'
 ICON_192_FILE = ICON_DIR / 'icon-192.png'
@@ -43,14 +46,62 @@ ICON_512_FILE = ICON_DIR / 'icon-512.png'
 ICON_MASKABLE_FILE = ICON_DIR / 'icon-512-maskable.png'
 FAVICON_FILE = ICON_DIR / 'favicon.svg'
 
-if HTML_ROOT.exists():
-    for child in HTML_ROOT.iterdir():
-        if child.is_dir():
-            shutil.rmtree(child)
-        else:
-            child.unlink()
 
-for path in [CSS_DIR, JS_DIR, SVG_DIR, ICON_DIR, DATA_DIR, PAGE_DATA_DIR, HTML_ROOT / 'math']:
+SUBJECT_PRESETS = {
+    'math': {
+        'brand_en': 'Math Flipbooks',
+        'site_title': '初中数学 Flipbooks',
+        'site_description': '初中数学静态学习站点，支持知识树、搜索、Flipbook 阅读与离线访问。',
+        'root_intro': '基于 <code>content/math</code> 自动生成的静态学习站点，支持章节总览、知识点页、章节级 flipbook 与移动端 slipbook。',
+        'subject_hero_title': 'Apple-inspired 数学阅读体验',
+        'subject_hero_desc': '以 Apple 风格的留白、层级和弱强调色为参考，为初中数学知识点生成可索引、可翻页、可连续学习的 HTML flipbooks。',
+        'search_placeholder': '例如：勾股定理、相似三角形、二次函数',
+    },
+    'english': {
+        'brand_en': 'English Flipbooks',
+        'site_title': '初中英语 Flipbooks',
+        'site_description': '初中英语静态学习站点，支持知识树、搜索、Flipbook 阅读与离线访问。',
+        'root_intro': '基于 <code>content/english</code> 自动生成的静态学习站点，支持单元总览、知识点页、章节级 flipbook 与移动端 slipbook。',
+        'subject_hero_title': 'Apple-inspired 英语阅读体验',
+        'subject_hero_desc': '以 Apple 风格的留白、层级和弱强调色为参考，为初中英语知识点生成可索引、可翻页、可连续学习的 HTML flipbooks。',
+        'search_placeholder': '例如：一般过去时、被动语态、问路表达、情态动词',
+    },
+}
+
+
+def rel_to_repo(path: Path) -> str:
+    try:
+        return path.resolve().relative_to(REPO.resolve()).as_posix()
+    except ValueError:
+        return str(path)
+
+
+subject_preset = SUBJECT_PRESETS.get(
+    SUBJECT_SLUG,
+    {
+        'brand_en': f'{SUBJECT_SLUG.title()} Flipbooks',
+        'site_title': f'{SUBJECT_SLUG.title()} Flipbooks',
+        'site_description': f'{SUBJECT_SLUG.title()} 静态学习站点，支持知识树、搜索、Flipbook 阅读与离线访问。',
+        'root_intro': f'基于 <code>{rel_to_repo(CONTENT_ROOT)}</code> 自动生成的静态学习站点。',
+        'subject_hero_title': f'{SUBJECT_SLUG.title()} 阅读体验',
+        'subject_hero_desc': f'为 {SUBJECT_SLUG} 内容生成可索引、可翻页、可连续学习的 HTML flipbooks。',
+        'search_placeholder': '请输入关键词',
+    },
+)
+APP_DISPLAY_NAME = subject_preset['brand_en']
+SITE_TITLE = subject_preset['site_title']
+SITE_DESCRIPTION = subject_preset['site_description']
+ROOT_INTRO = subject_preset['root_intro']
+SUBJECT_HERO_TITLE = subject_preset['subject_hero_title']
+SUBJECT_HERO_DESC = subject_preset['subject_hero_desc']
+SEARCH_PLACEHOLDER = subject_preset['search_placeholder']
+CONTENT_ROOT_LABEL = rel_to_repo(CONTENT_ROOT)
+
+if HTML_ROOT.exists():
+    if SUBJECT_ROOT.exists():
+        shutil.rmtree(SUBJECT_ROOT)
+
+for path in [HTML_ROOT, CSS_DIR, JS_DIR, SVG_DIR, ICON_DIR, SUBJECT_ROOT, SUBJECT_DATA_DIR, SUBJECT_PAGE_DATA_DIR]:
     path.mkdir(parents=True, exist_ok=True)
 
 
@@ -130,7 +181,7 @@ def write_brand_png(path: Path, size: int, *, padded: bool = False) -> None:
 
 
 def write_brand_svg(path: Path) -> None:
-    path.write_text('''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Math Flipbooks icon">
+    path.write_text(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="{html.escape(APP_DISPLAY_NAME)} icon">
   <rect width="512" height="512" rx="108" fill="#0a84ff" />
   <rect x="92" y="92" width="328" height="328" rx="36" fill="#ffffff" />
   <rect x="248" y="92" width="16" height="328" fill="#bbdeff" />
@@ -172,7 +223,7 @@ def build_pwa_manifest() -> dict:
         'id': './index.html',
         'name': APP_DISPLAY_NAME,
         'short_name': APP_SHORT_NAME,
-        'description': '初中数学静态学习站点，支持知识树、搜索、Flipbook 阅读与离线访问。',
+        'description': SITE_DESCRIPTION,
         'lang': 'zh-CN',
         'dir': 'ltr',
         'start_url': './index.html',
@@ -185,19 +236,19 @@ def build_pwa_manifest() -> dict:
         'prefer_related_applications': False,
         'icons': [
             {
-                'src': prefixed_root_rel(ICON_192_FILE),
+                'src': rel_href(PWA_MANIFEST_FILE, ICON_192_FILE),
                 'sizes': '192x192',
                 'type': 'image/png',
                 'purpose': 'any',
             },
             {
-                'src': prefixed_root_rel(ICON_512_FILE),
+                'src': rel_href(PWA_MANIFEST_FILE, ICON_512_FILE),
                 'sizes': '512x512',
                 'type': 'image/png',
                 'purpose': 'any',
             },
             {
-                'src': prefixed_root_rel(ICON_MASKABLE_FILE),
+                'src': rel_href(PWA_MANIFEST_FILE, ICON_MASKABLE_FILE),
                 'sizes': '512x512',
                 'type': 'image/png',
                 'purpose': 'maskable',
@@ -208,21 +259,21 @@ def build_pwa_manifest() -> dict:
 
 def pwa_cache_version(precache_paths: List[str]) -> str:
     digest = hashlib.sha1('\n'.join(sorted(precache_paths)).encode('utf-8')).hexdigest()[:12]
-    return f'math-flipbooks-{digest}'
+    return f'{SUBJECT_SLUG}-flipbooks-{digest}'
 
 
 def build_json_fallback_map() -> dict:
-    search_path = rel_from_html_root(DATA_DIR / 'search-core.json')
-    tree_path = rel_from_html_root(DATA_DIR / 'tree.json')
-    manifest_path = rel_from_html_root(DATA_DIR / 'manifest.json')
-    page_data_prefix = rel_from_html_root(PAGE_DATA_DIR) + '/'
+    search_path = rel_from_html_root(SUBJECT_DATA_DIR / 'search-core.json')
+    tree_path = rel_from_html_root(SUBJECT_DATA_DIR / 'tree.json')
+    manifest_path = rel_from_html_root(SUBJECT_DATA_DIR / 'manifest.json')
+    page_data_prefix = rel_from_html_root(SUBJECT_PAGE_DATA_DIR) + '/'
     return {
         search_path: [],
         tree_path: {
-            'id': 'math',
+            'id': SUBJECT_SLUG,
             'type': 'root',
             'title': site['title'],
-            'href': 'math/index.html',
+            'href': f'{SUBJECT_SLUG}/index.html',
             'children': [],
             'counts': {'gradeCount': 0, 'volumeCount': 0, 'chapterCount': 0, 'topicCount': 0},
         },
@@ -318,14 +369,14 @@ self.addEventListener('fetch', (event) => {{
 def build_app_bundle_meta(routes: List[Path], precache_paths: List[str]) -> dict:
     required_files = [
         'index.html',
-        'math/index.html',
-        'math/search.html',
+        f'{SUBJECT_SLUG}/index.html',
+        f'{SUBJECT_SLUG}/search.html',
         rel_from_html_root(PWA_MANIFEST_FILE),
         rel_from_html_root(SERVICE_WORKER_FILE),
         rel_from_html_root(HTML_ROOT / 'sitemap.xml'),
-        rel_from_html_root(DATA_DIR / 'manifest.json'),
-        rel_from_html_root(DATA_DIR / 'tree.json'),
-        rel_from_html_root(DATA_DIR / 'search-core.json'),
+        rel_from_html_root(SUBJECT_DATA_DIR / 'manifest.json'),
+        rel_from_html_root(SUBJECT_DATA_DIR / 'tree.json'),
+        rel_from_html_root(SUBJECT_DATA_DIR / 'search-core.json'),
         rel_from_html_root(APP_BUNDLE_META_FILE),
         rel_from_html_root(CONTENT_VERSION_FILE),
         rel_from_html_root(CONTENT_UPDATE_FILE),
@@ -340,18 +391,18 @@ def build_app_bundle_meta(routes: List[Path], precache_paths: List[str]) -> dict
     return {
         'schemaVersion': 1,
         'appShellDir': 'app-shell',
-        'entryHtml': 'index.html',
-        'entryRoute': '/index.html',
-        'contentHome': 'math/index.html',
-        'searchPage': 'math/search.html',
+        'entryHtml': f'{SUBJECT_SLUG}/index.html',
+        'entryRoute': f'/{SUBJECT_SLUG}/index.html',
+        'contentHome': f'{SUBJECT_SLUG}/index.html',
+        'searchPage': f'{SUBJECT_SLUG}/search.html',
         'webManifest': rel_from_html_root(PWA_MANIFEST_FILE),
         'serviceWorker': rel_from_html_root(SERVICE_WORKER_FILE),
         'contentVersionFile': rel_from_html_root(CONTENT_VERSION_FILE),
         'contentUpdateFile': rel_from_html_root(CONTENT_UPDATE_FILE),
-        'assetRoots': ['_assets', '_data', 'math'],
+        'assetRoots': ['_assets', f'{SUBJECT_SLUG}/_data', SUBJECT_SLUG],
         'resourceWhitelist': {
             'files': sorted(set(required_files)),
-            'prefixes': ['_assets/', '_data/', 'math/'],
+            'prefixes': ['_assets/', f'{SUBJECT_SLUG}/_data/', f'{SUBJECT_SLUG}/'],
         },
         'routes': [rel_from_html_root(route) for route in routes],
         'precachePaths': precache_paths,
@@ -370,7 +421,7 @@ def digest_file_set(paths: List[Path]) -> str:
 
 def build_content_release_meta(precache_paths: List[str]) -> Tuple[dict, dict]:
     content_sources = sorted(CONTENT_ROOT.glob('**/*.md'))
-    bundle_files = sorted(path for path in HTML_ROOT.glob('**/*') if path.is_file())
+    bundle_files = sorted(path for path in HTML_ROOT.glob('**/*') if path.is_file() and (path == HTML_ROOT / 'index.html' or path.is_relative_to(SUBJECT_ROOT) or path.is_relative_to(ASSETS_DIR) or path == HTML_ROOT / 'sitemap.xml'))
     content_digest = hashlib.sha256()
     for source_path in content_sources:
         content_digest.update(source_path.relative_to(CONTENT_ROOT).as_posix().encode('utf-8'))
@@ -385,7 +436,7 @@ def build_content_release_meta(precache_paths: List[str]) -> Tuple[dict, dict]:
         'bundleDigest': bundle_digest,
         'contentFileCount': len(content_sources),
         'bundleFileCount': len(bundle_files),
-        'entryHtml': 'index.html',
+        'entryHtml': f'{SUBJECT_SLUG}/index.html',
         'appBundleMeta': rel_from_html_root(APP_BUNDLE_META_FILE),
     }
     update_meta = {
@@ -399,7 +450,7 @@ def build_content_release_meta(precache_paths: List[str]) -> Tuple[dict, dict]:
             'timeoutMs': 5000,
         },
         'package': {
-            'entryHtml': 'index.html',
+            'entryHtml': f'{SUBJECT_SLUG}/index.html',
             'integrityAlgorithm': 'sha256',
             'bundleDigest': bundle_digest,
             'fileCount': len(bundle_files),
@@ -510,12 +561,12 @@ class MermaidRenderer:
 
 
 renderer = MermaidRenderer(SVG_DIR)
-site = {'title': '初中数学 Flipbooks', 'grades': []}
+site = {'title': SITE_TITLE, 'subject': SUBJECT_SLUG, 'grades': []}
 all_docs: List[dict] = []
 source_to_output: Dict[Path, Path] = {}
 
 root_index = CONTENT_ROOT / 'index.md'
-source_to_output[root_index.resolve()] = HTML_ROOT / 'math' / 'index.html'
+source_to_output[root_index.resolve()] = SUBJECT_ROOT / 'index.html'
 all_docs.append({'kind': 'root-index', 'source': root_index})
 
 for grade_dir in sorted(CONTENT_ROOT.glob('grade-*')):
@@ -527,7 +578,7 @@ for grade_dir in sorted(CONTENT_ROOT.glob('grade-*')):
         'id': gcode,
         'title': grade_doc['title'] or grade_dir.name,
         'source': grade_dir / 'index.md',
-        'output': HTML_ROOT / 'math' / gcode / 'index.html',
+        'output': SUBJECT_ROOT / gcode / 'index.html',
         'volumes': []
     }
     source_to_output[grade['source'].resolve()] = grade['output']
@@ -543,7 +594,7 @@ for grade_dir in sorted(CONTENT_ROOT.glob('grade-*')):
             'code': vcode,
             'title': volume_doc['title'] or volume_dir.name,
             'source': volume_dir / 'index.md',
-            'output': HTML_ROOT / 'math' / gcode / vcode / 'index.html',
+            'output': SUBJECT_ROOT / gcode / vcode / 'index.html',
             'chapters': []
         }
         source_to_output[volume['source'].resolve()] = volume['output']
@@ -558,8 +609,8 @@ for grade_dir in sorted(CONTENT_ROOT.glob('grade-*')):
                 'order': extract_number(chapter_dir.name),
                 'title': chapter_doc['title'] or chapter_dir.name,
                 'source': chapter_dir / 'index.md',
-                'output': HTML_ROOT / 'math' / gcode / vcode / ccode / 'index.html',
-                'flipbook_output': HTML_ROOT / 'math' / gcode / vcode / ccode / 'flipbook' / 'index.html',
+                'output': SUBJECT_ROOT / gcode / vcode / ccode / 'index.html',
+                'flipbook_output': SUBJECT_ROOT / gcode / vcode / ccode / 'flipbook' / 'index.html',
                 'doc': chapter_doc,
                 'topics': []
             }
@@ -578,7 +629,7 @@ for grade_dir in sorted(CONTENT_ROOT.glob('grade-*')):
                     'order': extract_number(topic_path.name),
                     'title': topic_doc['title'] or topic_path.stem,
                     'source': topic_path,
-                    'output': HTML_ROOT / 'math' / gcode / vcode / ccode / tcode / 'index.html',
+                    'output': SUBJECT_ROOT / gcode / vcode / ccode / tcode / 'index.html',
                     'doc': topic_doc,
                 }
                 source_to_output[topic['source'].resolve()] = topic['output']
@@ -864,15 +915,15 @@ def render_interactive_section(lines: List[str], current_output: Path, source_pa
 
 
 def make_title(title: str) -> str:
-    return f'{title} · 初中数学 Flipbooks'
+    return f'{title} · {SITE_TITLE}'
 
 
-def rel_to_math_root(page_output: Path) -> str:
-    return rel_href(page_output, HTML_ROOT / 'math' / 'index.html')
+def rel_to_subject_root(page_output: Path) -> str:
+    return rel_href(page_output, SUBJECT_ROOT / 'index.html')
 
 
 def rel_to_search(page_output: Path) -> str:
-    return rel_href(page_output, HTML_ROOT / 'math' / 'search.html')
+    return rel_href(page_output, SUBJECT_ROOT / 'search.html')
 
 
 def pwa_head_tags(page_output: Path) -> str:
@@ -897,11 +948,12 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
     service_worker_href = rel_href(page_output, SERVICE_WORKER_FILE)
     content_version_href = rel_href(page_output, CONTENT_VERSION_FILE)
     content_update_href = rel_href(page_output, CONTENT_UPDATE_FILE)
+    search_index_href = rel_href(page_output, SUBJECT_DATA_DIR / 'search-core.json')
     script_tags = f'<script defer src="{site_js}"></script>'
     if extra_scripts:
         for script_path in extra_scripts:
             script_tags += f'\n<script defer src="{rel_href(page_output, script_path)}"></script>'
-    home_href = rel_to_math_root(page_output)
+    home_href = rel_to_subject_root(page_output)
     search_href = rel_to_search(page_output)
     tree_toggle = '<button class="btn btn--secondary reader-tree__drawer-toggle" type="button" data-global-tree-toggle aria-expanded="false">知识树</button>'
     return f'''<!doctype html>
@@ -910,15 +962,15 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{html.escape(make_title(title))}</title>
-  <meta name="description" content="基于 content/math 自动生成的初中数学 flipbooks 页面" />
+  <meta name="description" content="基于 {html.escape(CONTENT_ROOT_LABEL)} 自动生成的 {html.escape(SITE_TITLE)} 页面" />
 {pwa_head_tags(page_output)}
   <link rel="stylesheet" href="{css_href}" />
   {head_extra}
 </head>
-<body class="{page_class}" data-sw-href="{service_worker_href}" data-content-version-href="{content_version_href}" data-content-update-href="{content_update_href}">
+<body class="{page_class}" data-sw-href="{service_worker_href}" data-content-version-href="{content_version_href}" data-content-update-href="{content_update_href}" data-content-root-label="{html.escape(CONTENT_ROOT_LABEL)}" data-content-storage-prefix="{html.escape(SUBJECT_SLUG)}" data-search-index-href="{search_index_href}">
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="site-header__brand" href="{home_href}">Math Flipbooks</a>
+      <a class="site-header__brand" href="{home_href}">{html.escape(APP_DISPLAY_NAME)}</a>
       <nav class="site-header__nav" aria-label="主导航">
         <a href="{home_href}">首页</a>
         <a href="{search_href}">搜索</a>
@@ -934,6 +986,75 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
   {script_tags}
 </body>
 </html>'''
+
+
+def available_subject_portals() -> List[dict]:
+    portals: List[dict] = []
+    for subject_dir in sorted(path for path in HTML_ROOT.iterdir() if path.is_dir() and (path / 'index.html').exists()):
+        slug = subject_dir.name
+        preset = SUBJECT_PRESETS.get(slug, {})
+        manifest_path = subject_dir / '_data' / 'manifest.json'
+        counts = {'gradeCount': 0, 'volumeCount': 0, 'chapterCount': 0, 'topicCount': 0}
+        if manifest_path.exists():
+            try:
+                manifest_data = json.loads(manifest_path.read_text(encoding='utf-8'))
+                if isinstance(manifest_data, dict):
+                    counts.update(manifest_data.get('counts', {}))
+            except json.JSONDecodeError:
+                pass
+        portals.append({
+            'slug': slug,
+            'title': preset.get('site_title', f'{slug.title()} Flipbooks'),
+            'description': preset.get('site_description', f'{slug.title()} 静态学习站点。'),
+            'hero': preset.get('subject_hero_title', f'{slug.title()} 阅读体验'),
+            'href': f'{slug}/index.html',
+            'search_href': f'{slug}/search.html',
+            'counts': counts,
+        })
+    return portals
+
+
+def write_portal_index() -> None:
+    portals = available_subject_portals()
+    cards = []
+    for portal in portals:
+        counts = portal['counts']
+        cards.append(f'''<article class="card"><div class="page-tag">{html.escape(portal['slug'].upper())}</div><h2>{html.escape(portal['title'])}</h2><p>{html.escape(portal['description'])}</p><div class="kpi-row"><div class="kpi">{counts.get('gradeCount', 0)} 个年级</div><div class="kpi">{counts.get('volumeCount', 0)} 个册次</div><div class="kpi">{counts.get('chapterCount', 0)} 个章节</div><div class="kpi">{counts.get('topicCount', 0)} 个知识点</div></div><div class="hero__actions"><a class="btn btn--primary" href="{portal['href']}">进入{html.escape(portal['title'])}</a><a class="btn btn--ghost" href="{portal['search_href']}">搜索</a></div></article>''')
+    portal_body = f'''
+<main class="page-shell">
+  <section class="hero">
+    <h1>中学 Flipbooks</h1>
+    <p>统一入口汇总数学与英语内容，可分别进入各学科首页继续使用知识树、搜索与 Flipbook 阅读。</p>
+  </section>
+  <section class="cards-grid">{''.join(cards) if cards else '<article class="card"><h2>暂无可用学科</h2><p>请先生成至少一个学科站点。</p></article>'}</section>
+</main>
+'''
+    portal_html = f'''<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>中学 Flipbooks</title>
+  <meta name="description" content="数学与英语统一入口" />
+  <meta name="theme-color" content="{PWA_THEME_COLOR}" />
+  <link rel="icon" href="_assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="_assets/icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="_assets/css/main.css" />
+</head>
+<body data-content-root-label="content">
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html">Flipbooks</a>
+      <nav class="site-header__nav" aria-label="主导航">
+        {''.join(f'<a href="{portal["href"]}">{html.escape(portal["slug"].title())}</a>' for portal in portals)}
+      </nav>
+    </div>
+  </header>
+  <div class="app-main">{portal_body}</div>
+  <script defer src="_assets/js/site.js"></script>
+</body>
+</html>'''
+    write_page(HTML_ROOT / 'index.html', portal_html)
 
 
 def breadcrumb_html(items: List[Tuple[str, str]]) -> str:
@@ -1200,8 +1321,8 @@ def render_global_tree(page_output: Path, *, current_grade_id: str | None = None
     <div class="reader-tree">{''.join(volume_blocks)}</div>
   </div>
 </details>''')
-    home_href = rel_href(page_output, HTML_ROOT / 'math' / 'index.html')
-    search_href = rel_href(page_output, HTML_ROOT / 'math' / 'search.html')
+    home_href = rel_href(page_output, SUBJECT_ROOT / 'index.html')
+    search_href = rel_href(page_output, SUBJECT_ROOT / 'search.html')
     return f'''
 <div class="reader-sidebar__panel" data-reader-tree>
   <div class="reader-sidebar__header">
@@ -1235,14 +1356,14 @@ def build_manifest_and_tree(site_data: dict) -> Tuple[dict, dict]:
         }
     }
     tree = {
-        'id': 'math',
+        'id': SUBJECT_SLUG,
         'type': 'root',
         'title': site_data['title'],
-        'href': 'math/index.html',
+        'href': f'{SUBJECT_SLUG}/index.html',
         'children': [],
     }
     for grade in site_data['grades']:
-        grade_href = f'math/{grade["id"]}/index.html'
+        grade_href = f'{SUBJECT_SLUG}/{grade["id"]}/index.html'
         grade_entry = {
             'id': grade['id'],
             'title': grade['title'],
@@ -1260,7 +1381,7 @@ def build_manifest_and_tree(site_data: dict) -> Tuple[dict, dict]:
         }
         for volume in grade['volumes']:
             manifest['counts']['volumeCount'] += 1
-            volume_href = f'math/{grade["id"]}/{volume["code"]}/index.html'
+            volume_href = f'{SUBJECT_SLUG}/{grade["id"]}/{volume["code"]}/index.html'
             volume_entry = {
                 'id': volume['id'],
                 'title': volume['title'],
@@ -1283,8 +1404,8 @@ def build_manifest_and_tree(site_data: dict) -> Tuple[dict, dict]:
             grade_entry['topicCount'] += volume_entry['topicCount']
             for chapter in volume['chapters']:
                 manifest['counts']['chapterCount'] += 1
-                chapter_href = f'math/{grade["id"]}/{volume["code"]}/{chapter["code"]}/index.html'
-                flipbook_href = f'math/{grade["id"]}/{volume["code"]}/{chapter["code"]}/flipbook/index.html'
+                chapter_href = f'{SUBJECT_SLUG}/{grade["id"]}/{volume["code"]}/{chapter["code"]}/index.html'
+                flipbook_href = f'{SUBJECT_SLUG}/{grade["id"]}/{volume["code"]}/{chapter["code"]}/flipbook/index.html'
                 chapter_entry = {
                     'id': chapter['id'],
                     'title': chapter['title'],
@@ -1310,7 +1431,7 @@ def build_manifest_and_tree(site_data: dict) -> Tuple[dict, dict]:
                 volume_entry['chapterIds'].append(chapter['id'])
                 for topic in chapter['topics']:
                     manifest['counts']['topicCount'] += 1
-                    topic_href = f'math/{grade["id"]}/{volume["code"]}/{chapter["code"]}/{topic["code"]}/index.html'
+                    topic_href = f'{SUBJECT_SLUG}/{grade["id"]}/{volume["code"]}/{chapter["code"]}/{topic["code"]}/index.html'
                     topic_entry = {
                         'id': topic['id'],
                         'title': topic['title'],
@@ -1517,7 +1638,8 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monos
 window.addEventListener('DOMContentLoaded', () => {
   const footer = document.createElement('footer');
   footer.className = 'site-footer';
-  footer.innerHTML = '<div>Generated from <code>content/math</code> · Apple-inspired educational reading UI</div>';
+  const contentRootLabel = document.body.dataset.contentRootLabel || 'content';
+  footer.innerHTML = `<div>Generated from <code>${contentRootLabel}</code> · Apple-inspired educational reading UI</div>`;
   document.body.appendChild(footer);
 
   const serviceWorkerHref = document.body.dataset.swHref || '';
@@ -1542,15 +1664,16 @@ window.addEventListener('DOMContentLoaded', () => {
       ]);
       const versionData = await versionResponse.json();
       const updateData = await updateResponse.json();
+      const storagePrefix = document.body.dataset.contentStoragePrefix || 'content';
       if (versionData && versionData.version) {
-        localStorage.setItem('content::embeddedVersion', String(versionData.version));
+        localStorage.setItem(`content::${storagePrefix}::embeddedVersion`, String(versionData.version));
       }
       const remoteConfig = updateData && updateData.remote ? updateData.remote : null;
       if (remoteConfig && remoteConfig.enabled && remoteConfig.manifestUrl) {
         fetch(remoteConfig.manifestUrl).then((response) => response.json()).then((remoteMeta) => {
           const remoteVersion = remoteMeta && remoteMeta.version ? String(remoteMeta.version) : '';
           if (remoteVersion) {
-            localStorage.setItem('content::remoteVersion', remoteVersion);
+            localStorage.setItem(`content::${storagePrefix}::remoteVersion`, remoteVersion);
             if (versionData && versionData.version && remoteVersion !== String(versionData.version)) {
               console.info('[content-update] remote version available', remoteVersion);
             }
@@ -1771,7 +1894,8 @@ window.addEventListener('DOMContentLoaded', async () => {
   if (!form || !input || !results) return;
   let entries = [];
   try {
-    const response = await fetch('../_data/search-core.json');
+    const searchIndexHref = document.body.dataset.searchIndexHref || '_data/search-core.json';
+    const response = await fetch(searchIndexHref);
     entries = await response.json();
   } catch (error) {
     results.innerHTML = '<p class="search-empty">搜索索引暂时不可用。若当前处于离线状态，请先联网打开一次以完成缓存。</p>';
@@ -1803,55 +1927,45 @@ window.addEventListener('DOMContentLoaded', async () => {
 });
 ''', encoding='utf-8')
 
-(DATA_DIR / 'search-core.json').write_text(json.dumps(search_entries, ensure_ascii=False, indent=2), encoding='utf-8')
+(SUBJECT_DATA_DIR / 'search-core.json').write_text(json.dumps(search_entries, ensure_ascii=False, indent=2), encoding='utf-8')
 
-root_body = '''
-<main class="page-shell">
-  <section class="hero">
-    <h1>初中数学 Flipbooks</h1>
-    <p>基于 <code>content/math</code> 自动生成的静态学习站点，支持章节总览、知识点页、章节级 flipbook 与移动端 slipbook。</p>
-    <div class="hero__actions">
-      <a class="btn btn--primary" href="math/index.html">进入内容首页</a>
-      <a class="btn btn--ghost" href="math/search.html">搜索知识点</a>
-    </div>
-  </section>
-</main>
-'''
-write_page(HTML_ROOT / 'index.html', page_shell(HTML_ROOT / 'index.html', '初中数学 Flipbooks', root_body, global_tree_html=render_global_tree(HTML_ROOT / 'index.html')))
-
-math_cards = []
+subject_cards = []
+total_grade_count = len(site['grades'])
+total_volume_count = sum(len(grade['volumes']) for grade in site['grades'])
+total_chapter_count = sum(len(volume['chapters']) for grade in site['grades'] for volume in grade['volumes'])
+total_topic_count = sum(len(chapter['topics']) for grade in site['grades'] for volume in grade['volumes'] for chapter in volume['chapters'])
 for grade in site['grades']:
     total_chapters = sum(len(v['chapters']) for v in grade['volumes'])
     total_topics = sum(len(c['topics']) for v in grade['volumes'] for c in v['chapters'])
-    href = rel_href(HTML_ROOT / 'math' / 'index.html', grade['output'])
-    math_cards.append(f'''<article class="card"><div class="page-tag">{grade['id'].upper()}</div><h2>{html.escape(grade['title'])}</h2><p>覆盖 {total_chapters} 个章节、{total_topics} 个知识点，支持目录浏览与章节翻页阅读。</p><a class="btn btn--primary" href="{href}">进入{html.escape(grade['title'])}</a></article>''')
-math_body = f'''
+    href = rel_href(SUBJECT_ROOT / 'index.html', grade['output'])
+    subject_cards.append(f'''<article class="card"><div class="page-tag">{grade['id'].upper()}</div><h2>{html.escape(grade['title'])}</h2><p>覆盖 {total_chapters} 个章节、{total_topics} 个知识点，支持目录浏览与章节翻页阅读。</p><a class="btn btn--primary" href="{href}">进入{html.escape(grade['title'])}</a></article>''')
+subject_body = f'''
 <main class="page-shell">
   <section class="hero">
-    <h1>Apple-inspired 数学阅读体验</h1>
-    <p>以 Apple 风格的留白、层级和弱强调色为参考，为初中数学知识点生成可索引、可翻页、可连续学习的 HTML flipbooks。</p>
+    <h1>{html.escape(SUBJECT_HERO_TITLE)}</h1>
+    <p>{html.escape(SUBJECT_HERO_DESC)}</p>
     <div class="hero__actions">
       <a class="btn btn--primary" href="search.html">搜索知识点</a>
-      <a class="btn btn--ghost" href="../_data/manifest.json">查看 Manifest</a>
+      <a class="btn btn--ghost" href="_data/manifest.json">查看 Manifest</a>
     </div>
-    <div class="kpi-row"><div class="kpi">3 个年级</div><div class="kpi">6 个册次</div><div class="kpi">29 个章节</div><div class="kpi">134 个知识点</div></div>
+    <div class="kpi-row"><div class="kpi">{total_grade_count} 个年级</div><div class="kpi">{total_volume_count} 个册次</div><div class="kpi">{total_chapter_count} 个章节</div><div class="kpi">{total_topic_count} 个知识点</div></div>
   </section>
-  <section class="cards-grid">{''.join(math_cards)}</section>
+  <section class="cards-grid">{''.join(subject_cards)}</section>
 </main>
 '''
-write_page(HTML_ROOT / 'math' / 'index.html', page_shell(HTML_ROOT / 'math' / 'index.html', '内容首页', math_body, global_tree_html=render_global_tree(HTML_ROOT / 'math' / 'index.html')))
+write_page(SUBJECT_ROOT / 'index.html', page_shell(SUBJECT_ROOT / 'index.html', '内容首页', subject_body, global_tree_html=render_global_tree(SUBJECT_ROOT / 'index.html')))
 
-search_body = '''
+search_body = f'''
 <main class="page-shell">
   <section class="hero hero--light">
     <h1>搜索知识点</h1>
     <p>按标题、摘要、章节和册次快速定位知识点与章节入口。</p>
   </section>
-  <section class="section-card search-panel"><form data-search-form><input class="search-input" data-search-input placeholder="例如：勾股定理、相似三角形、二次函数" /></form></section>
+  <section class="section-card search-panel"><form data-search-form><input class="search-input" data-search-input placeholder="{html.escape(SEARCH_PLACEHOLDER)}" /></form></section>
   <section class="search-results" data-search-results></section>
 </main>
 '''
-write_page(HTML_ROOT / 'math' / 'search.html', page_shell(HTML_ROOT / 'math' / 'search.html', '搜索', search_body, extra_scripts=[JS_DIR / 'search.js'], global_tree_html=render_global_tree(HTML_ROOT / 'math' / 'search.html')))
+write_page(SUBJECT_ROOT / 'search.html', page_shell(SUBJECT_ROOT / 'search.html', '搜索', search_body, extra_scripts=[JS_DIR / 'search.js'], global_tree_html=render_global_tree(SUBJECT_ROOT / 'search.html')))
 
 for grade in site['grades']:
     grade_cards = []
@@ -1860,7 +1974,7 @@ for grade in site['grades']:
         grade_cards.append(f'''<article class="card"><div class="page-tag">{volume['code'].upper()}</div><h2>{html.escape(volume['title'])}</h2><p>共 {len(volume['chapters'])} 个章节，可进入章节总览或 flipbook 阅读模式。</p><a class="btn btn--primary" href="{href}">查看册次</a></article>''')
     grade_body = f'''
 <main class="page-shell">
-  {breadcrumb_html([('首页', rel_to_math_root(grade['output'])), (grade['title'], '#')])}
+  {breadcrumb_html([('首页', rel_to_subject_root(grade['output'])), (grade['title'], '#')])}
   <section class="hero hero--light"><h1>{html.escape(grade['title'])}</h1><p>按册次浏览，进入章节总览或章节级 flipbook / slipbook 阅读模式。</p></section>
   <section class="cards-grid">{''.join(grade_cards)}</section>
 </main>
@@ -1875,7 +1989,7 @@ for grade in site['grades']:
             chapter_cards.append(f'''<article class="card"><div class="page-tag">{chapter['code'].upper()}</div><h2>{html.escape(chapter['title'])}</h2><p>{html.escape(chapter_summary(chapter))}</p><div class="hero__actions"><a class="btn btn--primary" href="{href}">章节总览</a><a class="btn btn--secondary" href="{flip_href}">Flipbook</a></div></article>''')
         volume_body = f'''
 <main class="page-shell">
-  {breadcrumb_html([('首页', rel_to_math_root(volume['output'])), (grade['title'], rel_href(volume['output'], grade['output'])), (volume['title'], '#')])}
+  {breadcrumb_html([('首页', rel_to_subject_root(volume['output'])), (grade['title'], rel_href(volume['output'], grade['output'])), (volume['title'], '#')])}
   <section class="hero hero--light"><h1>{html.escape(volume['title'])}</h1><p>共 {len(volume['chapters'])} 个章节，可逐章进入总览页和翻页阅读模式。</p></section>
   <section class="cards-grid">{''.join(chapter_cards)}</section>
 </main>
@@ -1887,7 +2001,7 @@ for grade in site['grades']:
             diagram_title, diagram_html = render_optional_section(sections, DIAGRAM_SECTION_TITLES, chapter['output'], chapter['source'])
             legend_title, legend_html = render_optional_section(sections, LEGEND_SECTION_TITLES, chapter['output'], chapter['source'])
             chapter_breadcrumbs = breadcrumb_html([
-                ('首页', rel_to_math_root(chapter['output'])),
+                ('首页', rel_to_subject_root(chapter['output'])),
                 (grade['title'], rel_href(chapter['output'], grade['output'])),
                 (volume['title'], rel_href(chapter['output'], volume['output'])),
                 (chapter['title'], '#')
@@ -2011,8 +2125,8 @@ for grade in site['grades']:
                 manifest_lookup[topic['id']]['pageRange'] = device_page_range(topic_range[0], topic_range[1])
                 tree_lookup[topic['id']]['pageRange'] = device_page_range(topic_range[0], topic_range[1])
             reader_tree_html = render_reader_tree(grade, volume, chapter, chapter['flipbook_output'], chapter_range, topic_page_ranges)
-            desktop_json = PAGE_DATA_DIR / f'{chapter["id"]}.desktop.json'
-            mobile_json = PAGE_DATA_DIR / f'{chapter["id"]}.mobile.json'
+            desktop_json = SUBJECT_PAGE_DATA_DIR / f'{chapter["id"]}.desktop.json'
+            mobile_json = SUBJECT_PAGE_DATA_DIR / f'{chapter["id"]}.mobile.json'
             desktop_json.write_text(json.dumps(pages, ensure_ascii=False, indent=2), encoding='utf-8')
             mobile_json.write_text(json.dumps(pages, ensure_ascii=False, indent=2), encoding='utf-8')
             desktop_pages = ''.join([
@@ -2031,9 +2145,9 @@ for grade in site['grades']:
             ])
             flipbook_body = f'''
 <main class="page-shell">
-  {breadcrumb_html([('首页', rel_to_math_root(chapter['flipbook_output'])), (grade['title'], rel_href(chapter['flipbook_output'], grade['output'])), (volume['title'], rel_href(chapter['flipbook_output'], volume['output'])), (chapter['title'], rel_href(chapter['flipbook_output'], chapter['output'])), ('Flipbook', '#')])}
+  {breadcrumb_html([('首页', rel_to_subject_root(chapter['flipbook_output'])), (grade['title'], rel_href(chapter['flipbook_output'], grade['output'])), (volume['title'], rel_href(chapter['flipbook_output'], volume['output'])), (chapter['title'], rel_href(chapter['flipbook_output'], chapter['output'])), ('Flipbook', '#')])}
   <section class="hero hero--light"><h1>{html.escape(chapter['title'])} · Flipbook</h1><p>桌面端提供章节级翻页阅读，移动端自动退化为 scroll-snap slipbook。</p><div class="hero__actions"><a class="btn btn--secondary" href="{rel_href(chapter['flipbook_output'], chapter['output'])}">返回章节总览</a></div></section>
-  <section class="flipbook-shell" data-reader data-storage-key="reading::{chapter['id']}">
+  <section class="flipbook-shell" data-reader data-storage-key="reading::{SUBJECT_SLUG}::{chapter['id']}">
     <div class="flipbook-toolbar"><div class="hero__actions"><button class="btn btn--secondary" type="button" data-action="prev">上一页</button><button class="btn btn--primary" type="button" data-action="next">下一页</button></div><div class="flipbook-counter" data-counter></div></div>
     <div class="reader-main"><div class="flipbook-desktop">{desktop_pages}</div><div class="flipbook-mobile"><div class="flipbook-mobile__track" data-mobile-track>{mobile_pages}</div></div></div>
   </section>
@@ -2059,7 +2173,7 @@ for grade in site['grades']:
                     nav_links.append(f'<a href="{rel_href(topic["output"], next_topic["output"])}">下一个：{html.escape(next_topic["title"])} →' + '</a>')
                 topic_body = f'''
 <main class="page-shell">
-  {breadcrumb_html([('首页', rel_to_math_root(topic['output'])), (grade['title'], rel_href(topic['output'], grade['output'])), (volume['title'], rel_href(topic['output'], volume['output'])), (chapter['title'], rel_href(topic['output'], chapter['output'])), (topic['title'], '#')])}
+  {breadcrumb_html([('首页', rel_to_subject_root(topic['output'])), (grade['title'], rel_href(topic['output'], grade['output'])), (volume['title'], rel_href(topic['output'], volume['output'])), (chapter['title'], rel_href(topic['output'], chapter['output'])), (topic['title'], '#')])}
   <section class="hero hero--light"><h1>{html.escape(topic['title'])}</h1><p>{html.escape(topic_summary(topic))}</p></section>
   <ul class="meta-list"><li><a href="{rel_href(topic['output'], chapter['output'])}">所属章节</a></li><li><a href="{rel_href(topic['output'], volume['output'])}">所属册次</a></li><li><a href="{rel_href(topic['output'], grade['output'])}">所属年级</a></li></ul>
   <section class="section-card prose"><h2>知识点概括</h2>{markdown_fragment_to_html(tsections.get('知识点概括', []), topic['output'], topic['source'])}</section>
@@ -2074,10 +2188,12 @@ for grade in site['grades']:
                 topic_scripts = [JS_DIR / 'interactive.js'] if topic_interactives else None
                 write_page(topic['output'], page_shell(topic['output'], topic['title'], topic_body, extra_scripts=topic_scripts, global_tree_html=render_global_tree(topic['output'], current_grade_id=grade['id'], current_volume_id=volume['id'], current_chapter_id=chapter['id'], current_topic_id=topic['id'])))
 
-(DATA_DIR / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
-(DATA_DIR / 'tree.json').write_text(json.dumps(tree, ensure_ascii=False, indent=2), encoding='utf-8')
+(SUBJECT_DATA_DIR / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
+(SUBJECT_DATA_DIR / 'tree.json').write_text(json.dumps(tree, ensure_ascii=False, indent=2), encoding='utf-8')
 
-routes = [HTML_ROOT / 'index.html', HTML_ROOT / 'math' / 'index.html', HTML_ROOT / 'math' / 'search.html']
+write_portal_index()
+
+routes = [HTML_ROOT / 'index.html', SUBJECT_ROOT / 'index.html', SUBJECT_ROOT / 'search.html']
 for grade in site['grades']:
     routes.append(grade['output'])
     for volume in grade['volumes']:
@@ -2088,8 +2204,9 @@ for grade in site['grades']:
             for topic in chapter['topics']:
                 routes.append(topic['output'])
 
+sitemap_routes = sorted(path for path in HTML_ROOT.glob('**/*.html') if path.is_file())
 sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-for route in routes:
+for route in sitemap_routes:
     loc = route.relative_to(HTML_ROOT).as_posix()
     sitemap.append(f'  <url><loc>/{loc}</loc></url>')
 sitemap.append('</urlset>')
@@ -2103,7 +2220,7 @@ precache_paths = [
     rel_from_html_root(PWA_MANIFEST_FILE),
     rel_from_html_root(HTML_ROOT / 'sitemap.xml'),
 ]
-for asset_root in [ASSETS_DIR, DATA_DIR]:
+for asset_root in [ASSETS_DIR, SUBJECT_DATA_DIR]:
     for file_path in sorted(asset_root.glob('**/*')):
         if file_path.is_file():
             precache_paths.append(rel_from_html_root(file_path))
