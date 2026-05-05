@@ -1,0 +1,38 @@
+{
+  "currentVersion": "003335f69dea",
+  "embeddedVersionFile": "_data/content-version.json",
+  "appBundleMeta": "_data/app-bundle.json",
+  "remote": {
+    "enabled": false,
+    "manifestUrl": "",
+    "packageBaseUrl": "",
+    "timeoutMs": 5000
+  },
+  "package": {
+    "entryHtml": "index.html",
+    "integrityAlgorithm": "sha256",
+    "bundleDigest": "128c9068b0e013cd790c7b26fa8d6904ea77f3ca61d6f80c0f685171913dccee",
+    "fileCount": 751,
+    "precacheCount": 751
+  },
+  "storage": {
+    "activePointer": "content-bundles/active.json",
+    "stagingDir": "content-bundles/staging",
+    "versionsDir": "content-bundles/versions",
+    "retainVersions": 1
+  },
+  "rollback": {
+    "enabled": true,
+    "fallbackVersion": "003335f69dea"
+  },
+  "subjects": {
+    "math": {
+      "contentVersionFile": "math/_data/content-version.json",
+      "contentUpdateFile": "math/_data/content-update.json"
+    },
+    "english": {
+      "contentVersionFile": "english/_data/content-version.json",
+      "contentUpdateFile": "english/_data/content-update.json"
+    }
+  }
+}

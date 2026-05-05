@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Math Flipbooks</string>
-    <string name="title_activity_main">Math Flipbooks</string>
+    <string name="app_name">Middle School Flipbooks</string>
+    <string name="title_activity_main">Middle School Flipbooks</string>
     <string name="package_name">com.arieszhan.flipbooksmiddleschool</string>
     <string name="custom_url_scheme">com.arieszhan.flipbooksmiddleschool</string>
 </resources>

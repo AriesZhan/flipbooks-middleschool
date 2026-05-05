@@ -21,7 +21,7 @@ class HeadParser(HTMLParser):
         super().__init__()
         self.meta_theme_color = False
         self.meta_ios_capable = False
-        self.meta_ios_title = False
+        self.meta_ios_title: str | None = None
         self.link_manifest = False
         self.link_apple_touch_icon = False
 
@@ -31,8 +31,8 @@ class HeadParser(HTMLParser):
             self.meta_theme_color = True
         if tag == 'meta' and attrs_map.get('name') == 'apple-mobile-web-app-capable' and attrs_map.get('content') == 'yes':
             self.meta_ios_capable = True
-        if tag == 'meta' and attrs_map.get('name') == 'apple-mobile-web-app-title' and attrs_map.get('content') == 'Math Flipbooks':
-            self.meta_ios_title = True
+        if tag == 'meta' and attrs_map.get('name') == 'apple-mobile-web-app-title' and attrs_map.get('content'):
+            self.meta_ios_title = attrs_map.get('content')
         if tag == 'link' and attrs_map.get('rel') == 'manifest' and (attrs_map.get('href') or '').endswith('manifest.webmanifest'):
             self.link_manifest = True
         if tag == 'link' and attrs_map.get('rel') == 'apple-touch-icon' and (attrs_map.get('href') or '').endswith('apple-touch-icon.png'):
@@ -41,7 +41,7 @@ class HeadParser(HTMLParser):
 
 root = Path(os.environ['ROOT_DIR'])
 report_path = Path(os.environ['REPORT_PATH'])
-html_root = root / 'html'
+html_root = root / 'html-combined'
 manifest_path = html_root / 'manifest.webmanifest'
 sw_path = html_root / 'sw.js'
 icon_paths = [
@@ -56,7 +56,7 @@ missing_required = [str(path.relative_to(root)) for path in required_paths if no
 
 manifest = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {}
 expected_manifest = {
-    'name': 'Math Flipbooks',
+    'name': 'Middle School Flipbooks',
     'short_name': 'Flipbooks',
     'display': 'standalone',
     'orientation': 'portrait-primary',
@@ -91,6 +91,8 @@ for html_file in html_files:
         page_errors.append(f'missing-ios-capable:{html_file.relative_to(root)}')
     if not parser.meta_ios_title:
         page_errors.append(f'missing-ios-title:{html_file.relative_to(root)}')
+    elif html_file == html_root / 'index.html' and parser.meta_ios_title != 'Middle School Flipbooks':
+        page_errors.append(f'invalid-root-ios-title:{parser.meta_ios_title!r}')
     if not parser.link_manifest:
         page_errors.append(f'missing-manifest-link:{html_file.relative_to(root)}')
     if not parser.link_apple_touch_icon:
@@ -103,8 +105,6 @@ sw_tokens = [
     'self.addEventListener(\'install\'',
     'self.addEventListener(\'activate\'',
     'self.addEventListener(\'fetch\'',
-    'search-core.json',
-    'manifest.webmanifest',
     'OFFLINE_HTML',
 ]
 sw_errors = [token for token in sw_tokens if token not in sw_text]

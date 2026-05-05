@@ -47,18 +47,22 @@ required_paths = [
     app_shell / 'ios',
     app_shell / 'android' / 'app' / 'src' / 'main' / 'assets' / 'public' / 'index.html',
     app_shell / 'android' / 'app' / 'src' / 'main' / 'assets' / 'public' / 'manifest.webmanifest',
+    app_shell / 'android' / 'app' / 'src' / 'main' / 'assets' / 'public' / 'math' / 'index.html',
+    app_shell / 'android' / 'app' / 'src' / 'main' / 'assets' / 'public' / 'english' / 'index.html',
     app_shell / 'android' / 'app' / 'src' / 'main' / 'res' / 'mipmap-xxhdpi' / 'ic_launcher.png',
     app_shell / 'android' / 'app' / 'src' / 'main' / 'res' / 'drawable-port-xhdpi' / 'splash.png',
     app_shell / 'ios' / 'App' / 'App' / 'public' / 'index.html',
     app_shell / 'ios' / 'App' / 'App' / 'public' / 'manifest.webmanifest',
+    app_shell / 'ios' / 'App' / 'App' / 'public' / 'math' / 'index.html',
+    app_shell / 'ios' / 'App' / 'App' / 'public' / 'english' / 'index.html',
 ]
 missing_required = [str(path.relative_to(root)) for path in required_paths if not path.exists()]
 
 config_errors: list[str] = []
 expected_config = {
     'appId': 'com.arieszhan.flipbooksmiddleschool',
-    'appName': 'Math Flipbooks',
-    'webDir': '../html',
+    'appName': 'Middle School Flipbooks',
+    'webDir': '../html-combined',
 }
 for key, expected in expected_config.items():
     if config.get(key) != expected:
@@ -72,7 +76,7 @@ if 'StatusBar' not in plugins:
 
 scripts = package_json.get('scripts', {}) if isinstance(package_json.get('scripts'), dict) else {}
 missing_scripts = sorted({
-    'prepare:web', 'copy:android', 'copy:ios', 'sync', 'sync:android', 'sync:ios', 'doctor:android', 'doctor:ios'
+    'prepare:web', 'copy:android', 'copy:ios', 'sync', 'sync:android', 'sync:ios', 'build:android:debug', 'doctor:android', 'doctor:ios'
 } - set(scripts))
 
 dependency_names = set(package_json.get('dependencies', {})) | set(package_json.get('devDependencies', {}))

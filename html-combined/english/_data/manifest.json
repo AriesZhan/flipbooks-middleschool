@@ -1,0 +1,7333 @@
+{
+  "grades": [
+    {
+      "id": "g7",
+      "title": "七年级 Flipbooks",
+      "href": "english/g7/index.html",
+      "volumeIds": [
+        "g7-v1",
+        "g7-v2"
+      ],
+      "chapterCount": 22,
+      "topicCount": 88
+    },
+    {
+      "id": "g8",
+      "title": "八年级 Flipbooks",
+      "href": "english/g8/index.html",
+      "volumeIds": [
+        "g8-v1",
+        "g8-v2"
+      ],
+      "chapterCount": 20,
+      "topicCount": 80
+    },
+    {
+      "id": "g9",
+      "title": "九年级 Flipbooks",
+      "href": "english/g9/index.html",
+      "volumeIds": [
+        "g9-v1",
+        "g9-v2"
+      ],
+      "chapterCount": 14,
+      "topicCount": 56
+    }
+  ],
+  "volumes": [
+    {
+      "id": "g7-v1",
+      "title": "七年级上册 Flipbooks",
+      "gradeId": "g7",
+      "href": "english/g7/v1/index.html",
+      "chapterIds": [
+        "g7-v1-c01",
+        "g7-v1-c02",
+        "g7-v1-c03",
+        "g7-v1-c04",
+        "g7-v1-c05",
+        "g7-v1-c06",
+        "g7-v1-c07",
+        "g7-v1-c08",
+        "g7-v1-c09",
+        "g7-v1-c10"
+      ],
+      "chapterCount": 10,
+      "topicCount": 40
+    },
+    {
+      "id": "g7-v2",
+      "title": "七年级下册 Flipbooks",
+      "gradeId": "g7",
+      "href": "english/g7/v2/index.html",
+      "chapterIds": [
+        "g7-v2-c01",
+        "g7-v2-c02",
+        "g7-v2-c03",
+        "g7-v2-c04",
+        "g7-v2-c05",
+        "g7-v2-c06",
+        "g7-v2-c07",
+        "g7-v2-c08",
+        "g7-v2-c09",
+        "g7-v2-c10",
+        "g7-v2-c11",
+        "g7-v2-c12"
+      ],
+      "chapterCount": 12,
+      "topicCount": 48
+    },
+    {
+      "id": "g8-v1",
+      "title": "八年级上册 Flipbooks",
+      "gradeId": "g8",
+      "href": "english/g8/v1/index.html",
+      "chapterIds": [
+        "g8-v1-c01",
+        "g8-v1-c02",
+        "g8-v1-c03",
+        "g8-v1-c04",
+        "g8-v1-c05",
+        "g8-v1-c06",
+        "g8-v1-c07",
+        "g8-v1-c08",
+        "g8-v1-c09",
+        "g8-v1-c10"
+      ],
+      "chapterCount": 10,
+      "topicCount": 40
+    },
+    {
+      "id": "g8-v2",
+      "title": "八年级下册 Flipbooks",
+      "gradeId": "g8",
+      "href": "english/g8/v2/index.html",
+      "chapterIds": [
+        "g8-v2-c01",
+        "g8-v2-c02",
+        "g8-v2-c03",
+        "g8-v2-c04",
+        "g8-v2-c05",
+        "g8-v2-c06",
+        "g8-v2-c07",
+        "g8-v2-c08",
+        "g8-v2-c09",
+        "g8-v2-c10"
+      ],
+      "chapterCount": 10,
+      "topicCount": 40
+    },
+    {
+      "id": "g9-v1",
+      "title": "九年级全一册（上半学年） Flipbooks",
+      "gradeId": "g9",
+      "href": "english/g9/v1/index.html",
+      "chapterIds": [
+        "g9-v1-c01",
+        "g9-v1-c02",
+        "g9-v1-c03",
+        "g9-v1-c04",
+        "g9-v1-c05",
+        "g9-v1-c06",
+        "g9-v1-c07"
+      ],
+      "chapterCount": 7,
+      "topicCount": 28
+    },
+    {
+      "id": "g9-v2",
+      "title": "九年级全一册（下半学年） Flipbooks",
+      "gradeId": "g9",
+      "href": "english/g9/v2/index.html",
+      "chapterIds": [
+        "g9-v2-c01",
+        "g9-v2-c02",
+        "g9-v2-c03",
+        "g9-v2-c04",
+        "g9-v2-c05",
+        "g9-v2-c06",
+        "g9-v2-c07"
+      ],
+      "chapterCount": 7,
+      "topicCount": 28
+    }
+  ],
+  "chapters": [
+    {
+      "id": "g7-v1-c01",
+      "title": "Starter Units 1-3（字母、问候、拼写、颜色与课堂基础表达）",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "href": "english/g7/v1/c01/index.html",
+      "flipbookHref": "english/g7/v1/c01/flipbook/index.html",
+      "summary": "本章围绕“字母、问候、拼写、颜色与课堂基础表达”展开，重点掌握 字母名称、问候语、教室物品、颜色、数字与基础礼貌表达，并把这些词句放进问候同学和老师、拼写简单单词并确认物品名称、询问颜色与表达感谢等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 1,
+      "topicIds": [
+        "g7-v1-c01-t01",
+        "g7-v1-c01-t02",
+        "g7-v1-c01-t03",
+        "g7-v1-c01-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v1-c02",
+      "title": "Unit 1 My name's Gina.（姓名、电话号码和身份信息表达）",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "href": "english/g7/v1/c02/index.html",
+      "flipbookHref": "english/g7/v1/c02/flipbook/index.html",
+      "summary": "本章围绕“姓名、电话号码和身份信息表达”展开，重点掌握 first name、last name、phone number、friend、school 等身份信息词汇，并把这些词句放进询问并介绍姓名、询问并记录电话号码、区分姓与名等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 2,
+      "topicIds": [
+        "g7-v1-c02-t01",
+        "g7-v1-c02-t02",
+        "g7-v1-c02-t03",
+        "g7-v1-c02-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v1-c03",
+      "title": "Unit 2 This is my sister.（家庭成员称呼与人物介绍）",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "href": "english/g7/v1/c03/index.html",
+      "flipbookHref": "english/g7/v1/c03/flipbook/index.html",
+      "summary": "本章围绕“家庭成员称呼与人物介绍”展开，重点掌握 father、mother、parents、brother、sister、grandparents 等家庭成员词汇，并把这些词句放进介绍家庭成员、询问人物身份、在照片语境中说明人物关系等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 3,
+      "topicIds": [
+        "g7-v1-c03-t01",
+        "g7-v1-c03-t02",
+        "g7-v1-c03-t03",
+        "g7-v1-c03-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v1-c04",
+      "title": "Unit 3 Is this your pencil?（学习用品识别与物品归属表达）",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "href": "english/g7/v1/c04/index.html",
+      "flipbookHref": "english/g7/v1/c04/flipbook/index.html",
+      "summary": "本章围绕“学习用品识别与物品归属表达”展开，重点掌握 pencil、eraser、dictionary、schoolbag、mine、yours 等学习用品词汇，并把这些词句放进询问物品是否属于某人、确认和归还失物、礼貌求助和致谢等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 4,
+      "topicIds": [
+        "g7-v1-c04-t01",
+        "g7-v1-c04-t02",
+        "g7-v1-c04-t03",
+        "g7-v1-c04-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v1-c05",
+      "title": "Unit 4 Where's my schoolbag?（房间物品位置与整理习惯表达）",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "href": "english/g7/v1/c05/index.html",
+      "flipbookHref": "english/g7/v1/c05/flipbook/index.html",
+      "summary": "本章围绕“房间物品位置与整理习惯表达”展开，重点掌握 table、bed、bookcase、sofa、under、on、in 等位置词汇，并把这些词句放进询问和描述物品位置、根据房间场景发布整理建议、表达整洁与否等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 5,
+      "topicIds": [
+        "g7-v1-c05-t01",
+        "g7-v1-c05-t02",
+        "g7-v1-c05-t03",
+        "g7-v1-c05-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v1-c06",
+      "title": "Unit 5 Do you have a soccer ball?（运动器材、拥有关系与兴趣表达）",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "href": "english/g7/v1/c06/index.html",
+      "flipbookHref": "english/g7/v1/c06/flipbook/index.html",
+      "summary": "本章围绕“运动器材、拥有关系与兴趣表达”展开，重点掌握 soccer ball、basketball、ping-pong bat、tennis、interesting、relaxing 等词汇，并把这些词句放进询问是否拥有某物、表达运动喜好、发出一起运动的邀请等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 6,
+      "topicIds": [
+        "g7-v1-c06-t01",
+        "g7-v1-c06-t02",
+        "g7-v1-c06-t03",
+        "g7-v1-c06-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v1-c07",
+      "title": "Unit 6 Do you like bananas?（食物名称、喜好表达与健康饮食意识）",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "href": "english/g7/v1/c07/index.html",
+      "flipbookHref": "english/g7/v1/c07/flipbook/index.html",
+      "summary": "本章围绕“食物名称、喜好表达与健康饮食意识”展开，重点掌握 banana、hamburger、salad、strawberry、milk、breakfast 等饮食词汇，并把这些词句放进表达喜欢与不喜欢、谈论三餐搭配、给出健康饮食建议等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 7,
+      "topicIds": [
+        "g7-v1-c07-t01",
+        "g7-v1-c07-t02",
+        "g7-v1-c07-t03",
+        "g7-v1-c07-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v1-c08",
+      "title": "Unit 7 How much are these socks?（服装购物、价格询问与售货对话）",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "href": "english/g7/v1/c08/index.html",
+      "flipbookHref": "english/g7/v1/c08/flipbook/index.html",
+      "summary": "本章围绕“服装购物、价格询问与售货对话”展开，重点掌握 socks、T-shirt、trousers、shorts、dollar、cheap、sale 等购物词汇，并把这些词句放进询问价格、描述颜色和尺码、完成购物问答等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 8,
+      "topicIds": [
+        "g7-v1-c08-t01",
+        "g7-v1-c08-t02",
+        "g7-v1-c08-t03",
+        "g7-v1-c08-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v1-c09",
+      "title": "Unit 8 When is your birthday?（日期、月份、序数词与生日活动表达）",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "href": "english/g7/v1/c09/index.html",
+      "flipbookHref": "english/g7/v1/c09/flipbook/index.html",
+      "summary": "本章围绕“日期、月份、序数词与生日活动表达”展开，重点掌握 January、March、birthday、party、test、trip、festival 等词汇，并把这些词句放进询问生日日期、安排校园活动时间、介绍生日庆祝方式等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 9,
+      "topicIds": [
+        "g7-v1-c09-t01",
+        "g7-v1-c09-t02",
+        "g7-v1-c09-t03",
+        "g7-v1-c09-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v1-c10",
+      "title": "Unit 9 My favorite subject is science.（学校科目、课程安排与原因表达）",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "href": "english/g7/v1/c10/index.html",
+      "flipbookHref": "english/g7/v1/c10/flipbook/index.html",
+      "summary": "本章围绕“学校科目、课程安排与原因表达”展开，重点掌握 science、P.E.、history、math、useful、interesting、boring 等词汇，并把这些词句放进询问最喜欢的学科、说明喜欢或不喜欢的原因、谈论课程时间表等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 10,
+      "topicIds": [
+        "g7-v1-c10-t01",
+        "g7-v1-c10-t02",
+        "g7-v1-c10-t03",
+        "g7-v1-c10-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c01",
+      "title": "Unit 1 Can you play the guitar?（个人能力、社团招募与加入活动表达）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c01/index.html",
+      "flipbookHref": "english/g7/v2/c01/flipbook/index.html",
+      "summary": "本章围绕“个人能力、社团招募与加入活动表达”展开，重点掌握 guitar、sing、dance、swim、club、story、drum 等能力词汇，并把这些词句放进询问和说明个人能力、进行社团招募、表达加入社团的意愿等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 1,
+      "topicIds": [
+        "g7-v2-c01-t01",
+        "g7-v2-c01-t02",
+        "g7-v2-c01-t03",
+        "g7-v2-c01-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c02",
+      "title": "Unit 2 What time do you go to school?（日常作息、钟点表达与健康生活习惯）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c02/index.html",
+      "flipbookHref": "english/g7/v2/c02/flipbook/index.html",
+      "summary": "本章围绕“日常作息、钟点表达与健康生活习惯”展开，重点掌握 get up、brush teeth、go to school、usually、never、exercise 等词汇，并把这些词句放进询问起居时间、描述日常安排、比较不同作息习惯等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 2,
+      "topicIds": [
+        "g7-v2-c02-t01",
+        "g7-v2-c02-t02",
+        "g7-v2-c02-t03",
+        "g7-v2-c02-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c03",
+      "title": "Unit 3 How do you get to school?（出行方式、距离与交通安全）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c03/index.html",
+      "flipbookHref": "english/g7/v2/c03/flipbook/index.html",
+      "summary": "本章围绕“出行方式、距离与交通安全”展开，重点掌握 train、bus、subway、bike、kilometer、minute、far 等交通词汇，并把这些词句放进询问出行方式、说明距离和花费时间、谈论交通安全与绿色出行等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 3,
+      "topicIds": [
+        "g7-v2-c03-t01",
+        "g7-v2-c03-t02",
+        "g7-v2-c03-t03",
+        "g7-v2-c03-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c04",
+      "title": "Unit 4 Don’t eat in class.（校规、公共规则与行为建议）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c04/index.html",
+      "flipbookHref": "english/g7/v2/c04/flipbook/index.html",
+      "summary": "本章围绕“校规、公共规则与行为建议”展开，重点掌握 rule、hallway、fight、listen、outside、practice、uniform 等词汇，并把这些词句放进说明规则和禁止事项、征求在校行为建议、表达遵守规则的重要性等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 4,
+      "topicIds": [
+        "g7-v2-c04-t01",
+        "g7-v2-c04-t02",
+        "g7-v2-c04-t03",
+        "g7-v2-c04-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c05",
+      "title": "Unit 5 Why do you like pandas?（动物特征、喜好原因与动物保护）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c05/index.html",
+      "flipbookHref": "english/g7/v2/c05/flipbook/index.html",
+      "summary": "本章围绕“动物特征、喜好原因与动物保护”展开，重点掌握 panda、koala、tiger、smart、cute、lazy、danger 等词汇，并把这些词句放进询问和说明喜欢某种动物的原因、描述动物外貌与习性、讨论保护动物等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 5,
+      "topicIds": [
+        "g7-v2-c05-t01",
+        "g7-v2-c05-t02",
+        "g7-v2-c05-t03",
+        "g7-v2-c05-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c06",
+      "title": "Unit 6 I’m watching TV.（家庭活动、即时动作与电话交流）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c06/index.html",
+      "flipbookHref": "english/g7/v2/c06/flipbook/index.html",
+      "summary": "本章围绕“家庭活动、即时动作与电话交流”展开，重点掌握 watch TV、read a newspaper、talk on the phone、clean、use the computer 等词汇，并把这些词句放进描述正在发生的动作、进行电话问答、说明不同家庭成员的活动等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 6,
+      "topicIds": [
+        "g7-v2-c06-t01",
+        "g7-v2-c06-t02",
+        "g7-v2-c06-t03",
+        "g7-v2-c06-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c07",
+      "title": "Unit 7 It’s raining!（天气、季节与不同天气下的活动安排）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c07/index.html",
+      "flipbookHref": "english/g7/v2/c07/flipbook/index.html",
+      "summary": "本章围绕“天气、季节与不同天气下的活动安排”展开，重点掌握 rain、snow、windy、cloudy、sunny、cook、visit 等词汇，并把这些词句放进询问和描述天气、说明正在做的事情、谈论不同地区的天气差异等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 7,
+      "topicIds": [
+        "g7-v2-c07-t01",
+        "g7-v2-c07-t02",
+        "g7-v2-c07-t03",
+        "g7-v2-c07-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c08",
+      "title": "Unit 8 Is there a post office near here?（社区设施、方位描述与问路指路）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c08/index.html",
+      "flipbookHref": "english/g7/v2/c08/flipbook/index.html",
+      "summary": "本章围绕“社区设施、方位描述与问路指路”展开，重点掌握 post office、hospital、restaurant、street、turn、across、behind 等词汇，并把这些词句放进询问附近是否有某设施、问路和指路、描述社区布局等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 8,
+      "topicIds": [
+        "g7-v2-c08-t01",
+        "g7-v2-c08-t02",
+        "g7-v2-c08-t03",
+        "g7-v2-c08-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c09",
+      "title": "Unit 9 What does he look like?（外貌、发型与人物识别）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c09/index.html",
+      "flipbookHref": "english/g7/v2/c09/flipbook/index.html",
+      "summary": "本章围绕“外貌、发型与人物识别”展开，重点掌握 tall、short、curly、straight、glasses、handsome、actor 等词汇，并把这些词句放进询问和描述外貌、根据特征辨认人物、比较人物形象等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 9,
+      "topicIds": [
+        "g7-v2-c09-t01",
+        "g7-v2-c09-t02",
+        "g7-v2-c09-t03",
+        "g7-v2-c09-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c10",
+      "title": "Unit 10 I’d like some noodles.（餐馆点餐、食物种类与礼貌需求表达）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c10/index.html",
+      "flipbookHref": "english/g7/v2/c10/flipbook/index.html",
+      "summary": "本章围绕“餐馆点餐、食物种类与礼貌需求表达”展开，重点掌握 noodles、beef、dumplings、size、special、order、drink 等词汇，并把这些词句放进表达想要的食物、询问口味和份量、完成餐馆点餐对话等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 10,
+      "topicIds": [
+        "g7-v2-c10-t01",
+        "g7-v2-c10-t02",
+        "g7-v2-c10-t03",
+        "g7-v2-c10-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c11",
+      "title": "Unit 11 How was your school trip?（学校旅行、活动体验与一般过去时）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c11/index.html",
+      "flipbookHref": "english/g7/v2/c11/flipbook/index.html",
+      "summary": "本章围绕“学校旅行、活动体验与一般过去时”展开，重点掌握 farm、feed、grow、pick、excellent、museum、gift 等词汇，并把这些词句放进谈论过去的旅行经历、评价活动体验、按时间顺序复述行程等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 11,
+      "topicIds": [
+        "g7-v2-c11-t01",
+        "g7-v2-c11-t02",
+        "g7-v2-c11-t03",
+        "g7-v2-c11-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g7-v2-c12",
+      "title": "Unit 12 What did you do last weekend?（周末活动、经历叙述与时间顺序表达）",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "href": "english/g7/v2/c12/index.html",
+      "flipbookHref": "english/g7/v2/c12/flipbook/index.html",
+      "summary": "本章围绕“周末活动、经历叙述与时间顺序表达”展开，重点掌握 camp、beach、kite、stay up late、sheep、mouse 等词汇，并把这些词句放进询问周末做了什么、描述连续发生的过去动作、表达感受和反思等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 12,
+      "topicIds": [
+        "g7-v2-c12-t01",
+        "g7-v2-c12-t02",
+        "g7-v2-c12-t03",
+        "g7-v2-c12-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v1-c01",
+      "title": "Unit 1 Where did you go on vacation?（假期经历、活动感受与一般过去时复习）",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "href": "english/g8/v1/c01/index.html",
+      "flipbookHref": "english/g8/v1/c01/flipbook/index.html",
+      "summary": "本章围绕“假期经历、活动感受与一般过去时复习”展开，重点掌握 vacation、wonderful、anyone、something、decide、try、diary 等词汇，并把这些词句放进询问假期去了哪里、描述旅行活动和感受、写旅行日记等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 1,
+      "topicIds": [
+        "g8-v1-c01-t01",
+        "g8-v1-c01-t02",
+        "g8-v1-c01-t03",
+        "g8-v1-c01-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v1-c02",
+      "title": "Unit 2 How often do you exercise?（生活习惯、频率表达与健康管理）",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "href": "english/g8/v1/c02/index.html",
+      "flipbookHref": "english/g8/v1/c02/flipbook/index.html",
+      "summary": "本章围绕“生活习惯、频率表达与健康管理”展开，重点掌握 exercise、hardly、once、twice、Internet、program、health 等词汇，并把这些词句放进询问做某事的频率、描述健康习惯、根据调查给出建议等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 2,
+      "topicIds": [
+        "g8-v1-c02-t01",
+        "g8-v1-c02-t02",
+        "g8-v1-c02-t03",
+        "g8-v1-c02-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v1-c03",
+      "title": "Unit 3 I’m more outgoing than my sister.（人物比较、性格特征与比较级）",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "href": "english/g8/v1/c03/index.html",
+      "flipbookHref": "english/g8/v1/c03/flipbook/index.html",
+      "summary": "本章围绕“人物比较、性格特征与比较级”展开，重点掌握 outgoing、quiet、hard-working、serious、similar、both、talented 等词汇，并把这些词句放进比较两个人的外貌和性格、说明相同点和不同点、表达择友标准等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 3,
+      "topicIds": [
+        "g8-v1-c03-t01",
+        "g8-v1-c03-t02",
+        "g8-v1-c03-t03",
+        "g8-v1-c03-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v1-c04",
+      "title": "Unit 4 What’s the best movie theater?（地点选择、服务评价与最高级）",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "href": "english/g8/v1/c04/index.html",
+      "flipbookHref": "english/g8/v1/c04/flipbook/index.html",
+      "summary": "本章围绕“地点选择、服务评价与最高级”展开，重点掌握 theater、seat、screen、cheaply、comfortably、creative、service 等词汇，并把这些词句放进比较和评价地点、说明选择理由、进行调查并汇报结果等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 4,
+      "topicIds": [
+        "g8-v1-c04-t01",
+        "g8-v1-c04-t02",
+        "g8-v1-c04-t03",
+        "g8-v1-c04-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v1-c05",
+      "title": "Unit 5 Do you want to watch a game show?（电视节目、个人偏好与不定式表达）",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "href": "english/g8/v1/c05/index.html",
+      "flipbookHref": "english/g8/v1/c05/flipbook/index.html",
+      "summary": "本章围绕“电视节目、个人偏好与不定式表达”展开，重点掌握 sitcom、news、soap opera、plan、hope、expect、discussion 等词汇，并把这些词句放进表达观看偏好、谈论节目内容、说明个人观点等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 5,
+      "topicIds": [
+        "g8-v1-c05-t01",
+        "g8-v1-c05-t02",
+        "g8-v1-c05-t03",
+        "g8-v1-c05-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v1-c06",
+      "title": "Unit 6 I’m going to study computer science.（职业理想、未来计划与目标制定）",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "href": "english/g8/v1/c06/index.html",
+      "flipbookHref": "english/g8/v1/c06/flipbook/index.html",
+      "summary": "本章围绕“职业理想、未来计划与目标制定”展开，重点掌握 engineer、pilot、college、education、medicine、grow up、plan 等词汇，并把这些词句放进谈论长大后想做什么、说明实现目标的方法、制定新年计划等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 6,
+      "topicIds": [
+        "g8-v1-c06-t01",
+        "g8-v1-c06-t02",
+        "g8-v1-c06-t03",
+        "g8-v1-c06-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v1-c07",
+      "title": "Unit 7 Will people have robots?（科技发展、未来生活与预测表达）",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "href": "english/g8/v1/c07/index.html",
+      "flipbookHref": "english/g8/v1/c07/flipbook/index.html",
+      "summary": "本章围绕“科技发展、未来生活与预测表达”展开，重点掌握 robot、paper、pollution、future、planet、environment、believe 等词汇，并把这些词句放进对未来做预测、讨论环境变化、提出改善未来的建议等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 7,
+      "topicIds": [
+        "g8-v1-c07-t01",
+        "g8-v1-c07-t02",
+        "g8-v1-c07-t03",
+        "g8-v1-c07-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v1-c08",
+      "title": "Unit 8 How do you make a banana milk shake?（食谱步骤、顺序表达与烹饪实践）",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "href": "english/g8/v1/c08/index.html",
+      "flipbookHref": "english/g8/v1/c08/flipbook/index.html",
+      "summary": "本章围绕“食谱步骤、顺序表达与烹饪实践”展开，重点掌握 shake、pour、peel、yogurt、spoon、salt、finally 等词汇，并把这些词句放进说明食物制作步骤、询问数量、按顺序进行操作等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 8,
+      "topicIds": [
+        "g8-v1-c08-t01",
+        "g8-v1-c08-t02",
+        "g8-v1-c08-t03",
+        "g8-v1-c08-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v1-c09",
+      "title": "Unit 9 Can you come to my party?（邀请、接受与礼貌拒绝）",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "href": "english/g8/v1/c09/index.html",
+      "flipbookHref": "english/g8/v1/c09/flipbook/index.html",
+      "summary": "本章围绕“邀请、接受与礼貌拒绝”展开，重点掌握 party、prepare、available、exam、hang out、weekday、another time 等词汇，并把这些词句放进发出邀请、接受或礼貌拒绝邀请、说明无法参加的原因等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 9,
+      "topicIds": [
+        "g8-v1-c09-t01",
+        "g8-v1-c09-t02",
+        "g8-v1-c09-t03",
+        "g8-v1-c09-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v1-c10",
+      "title": "Unit 10 If you go to the party, you’ll have a great time!（条件与结果表达、问题解决与建议）",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "href": "english/g8/v1/c10/index.html",
+      "flipbookHref": "english/g8/v1/c10/flipbook/index.html",
+      "summary": "本章围绕“条件与结果表达、问题解决与建议”展开，重点掌握 meeting、video、organize、advice、careless、wallet、travel 等词汇，并把这些词句放进讨论如果发生某事会怎样、分析问题并提出建议、表达担心与结果等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 10,
+      "topicIds": [
+        "g8-v1-c10-t01",
+        "g8-v1-c10-t02",
+        "g8-v1-c10-t03",
+        "g8-v1-c10-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v2-c01",
+      "title": "Unit 1 What's the matter?（身体状况、就医建议与自我保护）",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "href": "english/g8/v2/c01/index.html",
+      "flipbookHref": "english/g8/v2/c01/flipbook/index.html",
+      "summary": "本章围绕“身体状况、就医建议与自我保护”展开，重点掌握 matter、stomachache、fever、cough、rest、bandage、accident 等词汇，并把这些词句放进描述身体不适、给出建议、说明突发情况处理方法等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 1,
+      "topicIds": [
+        "g8-v2-c01-t01",
+        "g8-v2-c01-t02",
+        "g8-v2-c01-t03",
+        "g8-v2-c01-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v2-c02",
+      "title": "Unit 2 I'll help to clean up the city parks.（志愿服务、公益行动与动词短语）",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "href": "english/g8/v2/c02/index.html",
+      "flipbookHref": "english/g8/v2/c02/flipbook/index.html",
+      "summary": "本章围绕“志愿服务、公益行动与动词短语”展开，重点掌握 clean up、cheer up、give out、volunteer、notice、repair、raise 等词汇，并把这些词句放进说明帮助他人的方式、表达做志愿者的意愿、介绍公益活动计划等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 2,
+      "topicIds": [
+        "g8-v2-c02-t01",
+        "g8-v2-c02-t02",
+        "g8-v2-c02-t03",
+        "g8-v2-c02-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v2-c03",
+      "title": "Unit 3 Could you please clean your room?（家庭家务、礼貌请求与合作分工）",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "href": "english/g8/v2/c03/index.html",
+      "flipbookHref": "english/g8/v2/c03/flipbook/index.html",
+      "summary": "本章围绕“家庭家务、礼貌请求与合作分工”展开，重点掌握 chore、sweep、fold、borrow、lend、snack、stress 等词汇，并把这些词句放进礼貌地提出请求、礼貌回应请求、讨论家务分工等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 3,
+      "topicIds": [
+        "g8-v2-c03-t01",
+        "g8-v2-c03-t02",
+        "g8-v2-c03-t03",
+        "g8-v2-c03-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v2-c04",
+      "title": "Unit 4 Why don't you talk to your parents?（问题表达、建议句型与人际沟通）",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "href": "english/g8/v2/c04/index.html",
+      "flipbookHref": "english/g8/v2/c04/flipbook/index.html",
+      "summary": "本章围绕“问题表达、建议句型与人际沟通”展开，重点掌握 argue、allow、relation、communicate、pressure、compare、opinion 等词汇，并把这些词句放进表达烦恼和压力、给出建议、讨论家庭与同伴关系等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 4,
+      "topicIds": [
+        "g8-v2-c04-t01",
+        "g8-v2-c04-t02",
+        "g8-v2-c04-t03",
+        "g8-v2-c04-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v2-c05",
+      "title": "Unit 5 What were you doing when the rainstorm came?（突发事件、时间背景与过去进行时）",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "href": "english/g8/v2/c05/index.html",
+      "flipbookHref": "english/g8/v2/c05/flipbook/index.html",
+      "summary": "本章围绕“突发事件、时间背景与过去进行时”展开，重点掌握 rainstorm、alarm、begin、heavily、suddenly、strange、report 等词汇，并把这些词句放进描述某时正在发生的事情、叙述突发事件经过、说明背景与结果等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 5,
+      "topicIds": [
+        "g8-v2-c05-t01",
+        "g8-v2-c05-t02",
+        "g8-v2-c05-t03",
+        "g8-v2-c05-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v2-c06",
+      "title": "Unit 6 An old man tried to move the mountains.（神话故事、叙事结构与文化理解）",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "href": "english/g8/v2/c06/index.html",
+      "flipbookHref": "english/g8/v2/c06/flipbook/index.html",
+      "summary": "本章围绕“神话故事、叙事结构与文化理解”展开，重点掌握 shoot、stone、weak、god、remind、magic、hide 等词汇，并把这些词句放进复述故事情节、评价人物品质、说明故事寓意等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 6,
+      "topicIds": [
+        "g8-v2-c06-t01",
+        "g8-v2-c06-t02",
+        "g8-v2-c06-t03",
+        "g8-v2-c06-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v2-c07",
+      "title": "Unit 7 What's the highest mountain in the world?（世界地理、数据比较与事实说明）",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "href": "english/g8/v2/c07/index.html",
+      "flipbookHref": "english/g8/v2/c07/flipbook/index.html",
+      "summary": "本章围绕“世界地理、数据比较与事实说明”展开，重点掌握 mountain、desert、population、meter、ancient、protect、achievement 等词汇，并把这些词句放进介绍地理事实、比较事物大小高低、关注濒危动物保护等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 7,
+      "topicIds": [
+        "g8-v2-c07-t01",
+        "g8-v2-c07-t02",
+        "g8-v2-c07-t03",
+        "g8-v2-c07-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v2-c08",
+      "title": "Unit 8 Have you read Treasure Island yet?（阅读经历、完成情况与作品推荐）",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "href": "english/g8/v2/c08/index.html",
+      "flipbookHref": "english/g8/v2/c08/flipbook/index.html",
+      "summary": "本章围绕“阅读经历、完成情况与作品推荐”展开，重点掌握 treasure、island、page、fiction、technology、ship、mark 等词汇，并把这些词句放进询问是否做过某事、介绍书籍内容、表达阅读感受等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 8,
+      "topicIds": [
+        "g8-v2-c08-t01",
+        "g8-v2-c08-t02",
+        "g8-v2-c08-t03",
+        "g8-v2-c08-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v2-c09",
+      "title": "Unit 9 Have you ever been to a museum?（个人经历、博物馆参观与世界见闻）",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "href": "english/g8/v2/c09/index.html",
+      "flipbookHref": "english/g8/v2/c09/flipbook/index.html",
+      "summary": "本章围绕“个人经历、博物馆参观与世界见闻”展开，重点掌握 museum、amusement、camera、invent、province、unbelievable、progress 等词汇，并把这些词句放进询问是否去过某地、介绍旅行经历、分享感兴趣的见闻等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 9,
+      "topicIds": [
+        "g8-v2-c09-t01",
+        "g8-v2-c09-t02",
+        "g8-v2-c09-t03",
+        "g8-v2-c09-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g8-v2-c10",
+      "title": "Unit 10 I've had this bike for three years.（拥有经历、持续性动作与旧物情感）",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "href": "english/g8/v2/c10/index.html",
+      "flipbookHref": "english/g8/v2/c10/flipbook/index.html",
+      "summary": "本章围绕“拥有经历、持续性动作与旧物情感”展开，重点掌握 bike、bear、yard sale、sweet、memory、honest、certain 等词汇，并把这些词句放进说明拥有某物多久、谈论旧物处理、表达成长回忆等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 10,
+      "topicIds": [
+        "g8-v2-c10-t01",
+        "g8-v2-c10-t02",
+        "g8-v2-c10-t03",
+        "g8-v2-c10-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v1-c01",
+      "title": "Unit 1 How can we become good learners?（学习方法、学习习惯与 by 方式表达）",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "href": "english/g9/v1/c01/index.html",
+      "flipbookHref": "english/g9/v1/c01/flipbook/index.html",
+      "summary": "本章围绕“学习方法、学习习惯与 by 方式表达”展开，重点掌握 textbook、conversation、pronunciation、patient、discover、secret、review 等词汇，并把这些词句放进交流英语学习方法、说明学习困难、提出提高学习效率的建议等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 1,
+      "topicIds": [
+        "g9-v1-c01-t01",
+        "g9-v1-c01-t02",
+        "g9-v1-c01-t03",
+        "g9-v1-c01-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v1-c02",
+      "title": "Unit 2 I think that mooncakes are delicious!（中西方节日、文化内涵与感叹表达）",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "href": "english/g9/v1/c02/index.html",
+      "flipbookHref": "english/g9/v1/c02/flipbook/index.html",
+      "summary": "本章围绕“中西方节日、文化内涵与感叹表达”展开，重点掌握 mooncake、lantern、stranger、relative、dessert、admire、tradition 等词汇，并把这些词句放进介绍节日活动、表达节日感受、讲述节日故事等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 2,
+      "topicIds": [
+        "g9-v1-c02-t01",
+        "g9-v1-c02-t02",
+        "g9-v1-c02-t03",
+        "g9-v1-c02-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v1-c03",
+      "title": "Unit 3 Could you please tell me where the restrooms are?（公共场所问路、礼貌表达与宾语从句）",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "href": "english/g9/v1/c03/index.html",
+      "flipbookHref": "english/g9/v1/c03/flipbook/index.html",
+      "summary": "本章围绕“公共场所问路、礼貌表达与宾语从句”展开，重点掌握 restroom、stamp、beside、rush、convenient、corner、request 等词汇，并把这些词句放进礼貌问路、解释路线和位置、根据对象调整表达语气等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 3,
+      "topicIds": [
+        "g9-v1-c03-t01",
+        "g9-v1-c03-t02",
+        "g9-v1-c03-t03",
+        "g9-v1-c03-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v1-c04",
+      "title": "Unit 4 I used to be afraid of the dark.（成长变化、过去与现在对比）",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "href": "english/g9/v1/c04/index.html",
+      "flipbookHref": "english/g9/v1/c04/flipbook/index.html",
+      "summary": "本章围绕“成长变化、过去与现在对比”展开，重点掌握 humorous、silent、helpful、score、interview、deal with、in public 等词汇，并把这些词句放进谈论过去与现在的变化、描述性格和习惯变化、表达成长收获等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 4,
+      "topicIds": [
+        "g9-v1-c04-t01",
+        "g9-v1-c04-t02",
+        "g9-v1-c04-t03",
+        "g9-v1-c04-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v1-c05",
+      "title": "Unit 5 What are the shirts made of?（产品材料、产地与中国制造）",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "href": "english/g9/v1/c05/index.html",
+      "flipbookHref": "english/g9/v1/c05/flipbook/index.html",
+      "summary": "本章围绕“产品材料、产地与中国制造”展开，重点掌握 cotton、steel、product、local、international、avoid、widely 等词汇，并把这些词句放进询问产品由什么制成、说明产地和用途、介绍中国传统工艺等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 5,
+      "topicIds": [
+        "g9-v1-c05-t01",
+        "g9-v1-c05-t02",
+        "g9-v1-c05-t03",
+        "g9-v1-c05-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v1-c06",
+      "title": "Unit 6 When was it invented?（发明创造、历史背景与被动语态）",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "href": "english/g9/v1/c06/index.html",
+      "flipbookHref": "english/g9/v1/c06/flipbook/index.html",
+      "summary": "本章围绕“发明创造、历史背景与被动语态”展开，重点掌握 invent、style、project、pleasure、daily、website、pioneer 等词汇，并把这些词句放进介绍发明时间和用途、说明意外发明、谈论科技改变生活等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 6,
+      "topicIds": [
+        "g9-v1-c06-t01",
+        "g9-v1-c06-t02",
+        "g9-v1-c06-t03",
+        "g9-v1-c06-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v1-c07",
+      "title": "Unit 7 Teenagers should be allowed to choose their own clothes.（校园规则、个人选择与责任讨论）",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "href": "english/g9/v1/c07/index.html",
+      "flipbookHref": "english/g9/v1/c07/flipbook/index.html",
+      "summary": "本章围绕“校园规则、个人选择与责任讨论”展开，重点掌握 license、safety、field、support、enter、regret、community 等词汇，并把这些词句放进讨论规则是否合理、表达允许与禁止、说明个人观点和理由等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 7,
+      "topicIds": [
+        "g9-v1-c07-t01",
+        "g9-v1-c07-t02",
+        "g9-v1-c07-t03",
+        "g9-v1-c07-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v2-c01",
+      "title": "Unit 8 It must belong to Carla.（物品归属、推测判断与逻辑表达）",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "href": "english/g9/v2/c01/index.html",
+      "flipbookHref": "english/g9/v2/c01/flipbook/index.html",
+      "summary": "本章围绕“物品归属、推测判断与逻辑表达”展开，重点掌握 belong、truck、rabbit、coat、valuable、noise、policeman 等词汇，并把这些词句放进对事物归属做推测、根据线索判断、说明不确定性等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 1,
+      "topicIds": [
+        "g9-v2-c01-t01",
+        "g9-v2-c01-t02",
+        "g9-v2-c01-t03",
+        "g9-v2-c01-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v2-c02",
+      "title": "Unit 9 I like music that I can dance to.（音乐电影偏好、人物评价与定语从句）",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "href": "english/g9/v2/c02/index.html",
+      "flipbookHref": "english/g9/v2/c02/flipbook/index.html",
+      "summary": "本章围绕“音乐电影偏好、人物评价与定语从句”展开，重点掌握 suppose、smooth、director、case、war、sadness、dialog 等词汇，并把这些词句放进表达音乐和电影偏好、说明喜欢的理由、根据情绪选择内容等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 2,
+      "topicIds": [
+        "g9-v2-c02-t01",
+        "g9-v2-c02-t02",
+        "g9-v2-c02-t03",
+        "g9-v2-c02-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v2-c03",
+      "title": "Unit 10 You’re supposed to shake hands.（跨文化礼仪、习俗差异与得体行为）",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "href": "english/g9/v2/c03/index.html",
+      "flipbookHref": "english/g9/v2/c03/flipbook/index.html",
+      "summary": "本章围绕“跨文化礼仪、习俗差异与得体行为”展开，重点掌握 custom、bow、greet、kiss、passport、season、gradually 等词汇，并把这些词句放进介绍不同国家礼仪、表达应该与不应该做的事、比较文化差异等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 3,
+      "topicIds": [
+        "g9-v2-c03-t01",
+        "g9-v2-c03-t02",
+        "g9-v2-c03-t03",
+        "g9-v2-c03-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v2-c04",
+      "title": "Unit 11 Sad movies make me cry.（情绪感受、环境影响与使役表达）",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "href": "english/g9/v2/c04/index.html",
+      "flipbookHref": "english/g9/v2/c04/flipbook/index.html",
+      "summary": "本章围绕“情绪感受、环境影响与使役表达”展开，重点掌握 drive、friendship、power、banker、pale、exam、fame 等词汇，并把这些词句放进表达某事带来的情绪变化、分析环境对人的影响、讨论真正的快乐来源等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 4,
+      "topicIds": [
+        "g9-v2-c04-t01",
+        "g9-v2-c04-t02",
+        "g9-v2-c04-t03",
+        "g9-v2-c04-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v2-c05",
+      "title": "Unit 12 Life is full of the unexpected.（意外经历、时间先后与过去完成时）",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "href": "english/g9/v2/c05/index.html",
+      "flipbookHref": "english/g9/v2/c05/flipbook/index.html",
+      "summary": "本章围绕“意外经历、时间先后与过去完成时”展开，重点掌握 unexpected、oversleep、block、worker、airport、announce、cancel 等词汇，并把这些词句放进叙述意外事件、表达事件先后顺序、总结经验教训等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 5,
+      "topicIds": [
+        "g9-v2-c05-t01",
+        "g9-v2-c05-t02",
+        "g9-v2-c05-t03",
+        "g9-v2-c05-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v2-c06",
+      "title": "Unit 13 We’re trying to save the earth!（环境问题、绿色行动与倡议）",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "href": "english/g9/v2/c06/index.html",
+      "flipbookHref": "english/g9/v2/c06/flipbook/index.html",
+      "summary": "本章围绕“环境问题、绿色行动与倡议”展开，重点掌握 litter、bottom、fisherman、coal、ugly、recycle、environment 等词汇，并把这些词句放进描述环境问题、提出环保措施、发起绿色倡议等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 6,
+      "topicIds": [
+        "g9-v2-c06-t01",
+        "g9-v2-c06-t02",
+        "g9-v2-c06-t03",
+        "g9-v2-c06-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "g9-v2-c07",
+      "title": "Unit 14 I remember meeting all of you in Grade 7.（毕业回顾、感恩表达与未来规划）",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "href": "english/g9/v2/c07/index.html",
+      "flipbookHref": "english/g9/v2/c07/flipbook/index.html",
+      "summary": "本章围绕“毕业回顾、感恩表达与未来规划”展开，重点掌握 survey、standard、gentleman、congratulate、caring、separate、ahead 等词汇，并把这些词句放进回忆初中生活、表达感谢和祝福、展望未来目标等真实情境中反复练习，逐步做到会听、会说、会用。",
+      "order": 7,
+      "topicIds": [
+        "g9-v2-c07-t01",
+        "g9-v2-c07-t02",
+        "g9-v2-c07-t03",
+        "g9-v2-c07-t04"
+      ],
+      "pageRange": {
+        "desktop": [
+          1,
+          16
+        ],
+        "mobile": [
+          1,
+          16
+        ]
+      },
+      "sectionRanges": {
+        "intro": {
+          "desktop": [
+            1,
+            3
+          ],
+          "mobile": [
+            1,
+            3
+          ]
+        },
+        "outro": {
+          "desktop": [
+            16,
+            16
+          ],
+          "mobile": [
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ],
+  "topics": [
+    {
+      "id": "g7-v1-c01-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c01",
+      "href": "english/g7/v1/c01/t01/index.html",
+      "summary": "围绕“字母、问候、拼写、颜色与课堂基础表达”建立词汇网络，重点掌握 字母名称、问候语、教室物品、颜色、数字与基础礼貌表达。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c01-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c01",
+      "href": "english/g7/v1/c01/t02/index.html",
+      "summary": "本章的核心任务是“问候同学和老师”“拼写简单单词并确认物品名称”“询问颜色与表达感谢”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c01-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c01",
+      "href": "english/g7/v1/c01/t03/index.html",
+      "summary": "本章语法重点包括 字母大小写和基础书写规则、be 动词与 what / how / what color 疑问句入门、名词单复数和简单冠词的初步感知。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c01-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c01",
+      "href": "english/g7/v1/c01/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能完成姓名卡、课堂口令和 2—3 句打招呼表达。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c02-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c02",
+      "href": "english/g7/v1/c02/t01/index.html",
+      "summary": "围绕“姓名、电话号码和身份信息表达”建立词汇网络，重点掌握 first name、last name、phone number、friend、school 等身份信息词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c02-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c02",
+      "href": "english/g7/v1/c02/t02/index.html",
+      "summary": "本章的核心任务是“询问并介绍姓名”“询问并记录电话号码”“区分姓与名”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c02-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c02",
+      "href": "english/g7/v1/c02/t03/index.html",
+      "summary": "本章语法重点包括 be 动词的一般现在时、what 引导的特殊疑问句、形容词性物主代词 my / your。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c02-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c02",
+      "href": "english/g7/v1/c02/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写出简单的自我介绍卡和同学信息表。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c03-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c03",
+      "href": "english/g7/v1/c03/t01/index.html",
+      "summary": "围绕“家庭成员称呼与人物介绍”建立词汇网络，重点掌握 father、mother、parents、brother、sister、grandparents 等家庭成员词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c03-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c03",
+      "href": "english/g7/v1/c03/t02/index.html",
+      "summary": "本章的核心任务是“介绍家庭成员”“询问人物身份”“在照片语境中说明人物关系”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c03-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c03",
+      "href": "english/g7/v1/c03/t03/index.html",
+      "summary": "本章语法重点包括 指示代词 this / that / these / those、who 引导的特殊疑问句、名词单复数与系表结构。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c03-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c03",
+      "href": "english/g7/v1/c03/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能围绕一张家庭照片完成口头介绍或短文介绍。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c04-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c04",
+      "href": "english/g7/v1/c04/t01/index.html",
+      "summary": "围绕“学习用品识别与物品归属表达”建立词汇网络，重点掌握 pencil、eraser、dictionary、schoolbag、mine、yours 等学习用品词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c04-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c04",
+      "href": "english/g7/v1/c04/t02/index.html",
+      "summary": "本章的核心任务是“询问物品是否属于某人”“确认和归还失物”“礼貌求助和致谢”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c04-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c04",
+      "href": "english/g7/v1/c04/t03/index.html",
+      "summary": "本章语法重点包括 一般疑问句 Is this ...? / Are these ...?、名词性物主代词 mine / yours / his / hers、缩略形式与简短回答。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c04-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c04",
+      "href": "english/g7/v1/c04/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写失物招领和寻物启事。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c05-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c05",
+      "href": "english/g7/v1/c05/t01/index.html",
+      "summary": "围绕“房间物品位置与整理习惯表达”建立词汇网络，重点掌握 table、bed、bookcase、sofa、under、on、in 等位置词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c05-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c05",
+      "href": "english/g7/v1/c05/t02/index.html",
+      "summary": "本章的核心任务是“询问和描述物品位置”“根据房间场景发布整理建议”“表达整洁与否”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c05-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c05",
+      "href": "english/g7/v1/c05/t03/index.html",
+      "summary": "本章语法重点包括 where 引导的特殊疑问句、方位介词 in / on / under、单复数主语对应的 be 动词形式。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c05-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c05",
+      "href": "english/g7/v1/c05/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能描述自己的书桌或卧室布局。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c06-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c06",
+      "href": "english/g7/v1/c06/t01/index.html",
+      "summary": "围绕“运动器材、拥有关系与兴趣表达”建立词汇网络，重点掌握 soccer ball、basketball、ping-pong bat、tennis、interesting、relaxing 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c06-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c06",
+      "href": "english/g7/v1/c06/t02/index.html",
+      "summary": "本章的核心任务是“询问是否拥有某物”“表达运动喜好”“发出一起运动的邀请”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c06-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c06",
+      "href": "english/g7/v1/c06/t03/index.html",
+      "summary": "本章语法重点包括 实义动词 have 的一般现在时、do / does 引导的一般疑问句、let’s 引导的建议句。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c06-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c06",
+      "href": "english/g7/v1/c06/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写一段关于自己和朋友运动偏好的介绍。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c07-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c07",
+      "href": "english/g7/v1/c07/t01/index.html",
+      "summary": "围绕“食物名称、喜好表达与健康饮食意识”建立词汇网络，重点掌握 banana、hamburger、salad、strawberry、milk、breakfast 等饮食词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c07-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c07",
+      "href": "english/g7/v1/c07/t02/index.html",
+      "summary": "本章的核心任务是“表达喜欢与不喜欢”“谈论三餐搭配”“给出健康饮食建议”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c07-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c07",
+      "href": "english/g7/v1/c07/t03/index.html",
+      "summary": "本章语法重点包括 like 的肯定句、否定句和一般疑问句、可数名词与不可数名词、and / but 连接并列表达。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c07-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c07",
+      "href": "english/g7/v1/c07/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写个人饮食习惯调查表和健康菜单。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c08-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c08",
+      "href": "english/g7/v1/c08/t01/index.html",
+      "summary": "围绕“服装购物、价格询问与售货对话”建立词汇网络，重点掌握 socks、T-shirt、trousers、shorts、dollar、cheap、sale 等购物词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c08-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c08",
+      "href": "english/g7/v1/c08/t02/index.html",
+      "summary": "本章的核心任务是“询问价格”“描述颜色和尺码”“完成购物问答”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c08-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c08",
+      "href": "english/g7/v1/c08/t03/index.html",
+      "summary": "本章语法重点包括 how much 引导的价格问句、指示代词 this / that / these / those 在购物中的使用、基数词与名词单复数搭配。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c08-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c08",
+      "href": "english/g7/v1/c08/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能设计服装店促销海报或购物清单。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c09-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c09",
+      "href": "english/g7/v1/c09/t01/index.html",
+      "summary": "围绕“日期、月份、序数词与生日活动表达”建立词汇网络，重点掌握 January、March、birthday、party、test、trip、festival 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c09-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c09",
+      "href": "english/g7/v1/c09/t02/index.html",
+      "summary": "本章的核心任务是“询问生日日期”“安排校园活动时间”“介绍生日庆祝方式”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c09-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c09",
+      "href": "english/g7/v1/c09/t03/index.html",
+      "summary": "本章语法重点包括 when 引导的特殊疑问句、月份与序数词表达日期、介词 on / in / at 表时间。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c09-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c09",
+      "href": "english/g7/v1/c09/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写班级活动安排表和生日邀请信息。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c10-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c10",
+      "href": "english/g7/v1/c10/t01/index.html",
+      "summary": "围绕“学校科目、课程安排与原因表达”建立词汇网络，重点掌握 science、P.E.、history、math、useful、interesting、boring 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c10-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c10",
+      "href": "english/g7/v1/c10/t02/index.html",
+      "summary": "本章的核心任务是“询问最喜欢的学科”“说明喜欢或不喜欢的原因”“谈论课程时间表”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c10-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c10",
+      "href": "english/g7/v1/c10/t03/index.html",
+      "summary": "本章语法重点包括 why / because 结构、形容词作表语、what / who / when 复合问答。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v1-c10-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v1",
+      "chapterId": "g7-v1-c10",
+      "href": "english/g7/v1/c10/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写个人课程表介绍和学科推荐短文。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c01-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c01",
+      "href": "english/g7/v2/c01/t01/index.html",
+      "summary": "围绕“个人能力、社团招募与加入活动表达”建立词汇网络，重点掌握 guitar、sing、dance、swim、club、story、drum 等能力词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c01-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c01",
+      "href": "english/g7/v2/c01/t02/index.html",
+      "summary": "本章的核心任务是“询问和说明个人能力”“进行社团招募”“表达加入社团的意愿”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c01-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c01",
+      "href": "english/g7/v2/c01/t03/index.html",
+      "summary": "本章语法重点包括 情态动词 can 表能力、can 引导的一般疑问句及简短回答、and / but 连接并列能力表达。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c01-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c01",
+      "href": "english/g7/v2/c01/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写一则社团招募启事或个人报名信息。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c02-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c02",
+      "href": "english/g7/v2/c02/t01/index.html",
+      "summary": "围绕“日常作息、钟点表达与健康生活习惯”建立词汇网络，重点掌握 get up、brush teeth、go to school、usually、never、exercise 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c02-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c02",
+      "href": "english/g7/v2/c02/t02/index.html",
+      "summary": "本章的核心任务是“询问起居时间”“描述日常安排”“比较不同作息习惯”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c02-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c02",
+      "href": "english/g7/v2/c02/t03/index.html",
+      "summary": "本章语法重点包括 what time / when 问时间、频率副词 usually / always / never、一般现在时描述习惯。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c02-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c02",
+      "href": "english/g7/v2/c02/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写自己的作息表或健康生活建议。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c03-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c03",
+      "href": "english/g7/v2/c03/t01/index.html",
+      "summary": "围绕“出行方式、距离与交通安全”建立词汇网络，重点掌握 train、bus、subway、bike、kilometer、minute、far 等交通词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c03-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c03",
+      "href": "english/g7/v2/c03/t02/index.html",
+      "summary": "本章的核心任务是“询问出行方式”“说明距离和花费时间”“谈论交通安全与绿色出行”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c03-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c03",
+      "href": "english/g7/v2/c03/t03/index.html",
+      "summary": "本章语法重点包括 how / how far / how long 问句、take / ride / walk 的用法、It takes sb. some time to do sth.。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c03-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c03",
+      "href": "english/g7/v2/c03/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写上学路线说明或绿色出行倡议。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c04-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c04",
+      "href": "english/g7/v2/c04/t01/index.html",
+      "summary": "围绕“校规、公共规则与行为建议”建立词汇网络，重点掌握 rule、hallway、fight、listen、outside、practice、uniform 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c04-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c04",
+      "href": "english/g7/v2/c04/t02/index.html",
+      "summary": "本章的核心任务是“说明规则和禁止事项”“征求在校行为建议”“表达遵守规则的重要性”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c04-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c04",
+      "href": "english/g7/v2/c04/t03/index.html",
+      "summary": "本章语法重点包括 祈使句肯定式与否定式、can / must / have to 表规则、情态动词的肯否对比。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c04-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c04",
+      "href": "english/g7/v2/c04/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写班规、宿舍规则或文明公约。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c05-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c05",
+      "href": "english/g7/v2/c05/t01/index.html",
+      "summary": "围绕“动物特征、喜好原因与动物保护”建立词汇网络，重点掌握 panda、koala、tiger、smart、cute、lazy、danger 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c05-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c05",
+      "href": "english/g7/v2/c05/t02/index.html",
+      "summary": "本章的核心任务是“询问和说明喜欢某种动物的原因”“描述动物外貌与习性”“讨论保护动物”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c05-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c05",
+      "href": "english/g7/v2/c05/t03/index.html",
+      "summary": "本章语法重点包括 why / because 结构、形容词描述性用法、第三人称单数描述动物习性。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c05-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c05",
+      "href": "english/g7/v2/c05/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写动物介绍卡或动物园宣传语。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c06-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c06",
+      "href": "english/g7/v2/c06/t01/index.html",
+      "summary": "围绕“家庭活动、即时动作与电话交流”建立词汇网络，重点掌握 watch TV、read a newspaper、talk on the phone、clean、use the computer 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c06-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c06",
+      "href": "english/g7/v2/c06/t02/index.html",
+      "summary": "本章的核心任务是“描述正在发生的动作”“进行电话问答”“说明不同家庭成员的活动”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c06-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c06",
+      "href": "english/g7/v2/c06/t03/index.html",
+      "summary": "本章语法重点包括 现在进行时 am / is / are + doing、现在分词构成规则、what 引导的即时场景问答。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c06-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c06",
+      "href": "english/g7/v2/c06/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写一段关于家庭活动的即时播报。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c07-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c07",
+      "href": "english/g7/v2/c07/t01/index.html",
+      "summary": "围绕“天气、季节与不同天气下的活动安排”建立词汇网络，重点掌握 rain、snow、windy、cloudy、sunny、cook、visit 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c07-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c07",
+      "href": "english/g7/v2/c07/t02/index.html",
+      "summary": "本章的核心任务是“询问和描述天气”“说明正在做的事情”“谈论不同地区的天气差异”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c07-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c07",
+      "href": "english/g7/v2/c07/t03/index.html",
+      "summary": "本章语法重点包括 现在进行时在天气场景中的运用、How’s the weather? / What’s the weather like?、现在分词与形容词区分。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c07-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c07",
+      "href": "english/g7/v2/c07/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写天气播报或旅行天气提醒。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c08-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c08",
+      "href": "english/g7/v2/c08/t01/index.html",
+      "summary": "围绕“社区设施、方位描述与问路指路”建立词汇网络，重点掌握 post office、hospital、restaurant、street、turn、across、behind 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c08-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c08",
+      "href": "english/g7/v2/c08/t02/index.html",
+      "summary": "本章的核心任务是“询问附近是否有某设施”“问路和指路”“描述社区布局”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c08-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c08",
+      "href": "english/g7/v2/c08/t03/index.html",
+      "summary": "本章语法重点包括 there be 句型、方位介词和介词短语、祈使句用于路线说明。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c08-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c08",
+      "href": "english/g7/v2/c08/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写社区导览介绍或校园地图说明。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c09-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c09",
+      "href": "english/g7/v2/c09/t01/index.html",
+      "summary": "围绕“外貌、发型与人物识别”建立词汇网络，重点掌握 tall、short、curly、straight、glasses、handsome、actor 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c09-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c09",
+      "href": "english/g7/v2/c09/t02/index.html",
+      "summary": "本章的核心任务是“询问和描述外貌”“根据特征辨认人物”“比较人物形象”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c09-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c09",
+      "href": "english/g7/v2/c09/t03/index.html",
+      "summary": "本章语法重点包括 what does/do ... look like 句型、have / has 与 be 的区别、形容词顺序的基础意识。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c09-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c09",
+      "href": "english/g7/v2/c09/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写寻人启事或人物介绍卡。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c10-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c10",
+      "href": "english/g7/v2/c10/t01/index.html",
+      "summary": "围绕“餐馆点餐、食物种类与礼貌需求表达”建立词汇网络，重点掌握 noodles、beef、dumplings、size、special、order、drink 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c10-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c10",
+      "href": "english/g7/v2/c10/t02/index.html",
+      "summary": "本章的核心任务是“表达想要的食物”“询问口味和份量”“完成餐馆点餐对话”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c10-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c10",
+      "href": "english/g7/v2/c10/t03/index.html",
+      "summary": "本章语法重点包括 would like 的用法、some / any 与量词表达、可数名词复数和不可数名词搭配。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c10-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c10",
+      "href": "english/g7/v2/c10/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写菜单介绍或点餐记录。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c11-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c11",
+      "href": "english/g7/v2/c11/t01/index.html",
+      "summary": "围绕“学校旅行、活动体验与一般过去时”建立词汇网络，重点掌握 farm、feed、grow、pick、excellent、museum、gift 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c11-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c11",
+      "href": "english/g7/v2/c11/t02/index.html",
+      "summary": "本章的核心任务是“谈论过去的旅行经历”“评价活动体验”“按时间顺序复述行程”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c11-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c11",
+      "href": "english/g7/v2/c11/t03/index.html",
+      "summary": "本章语法重点包括 一般过去时规则动词与不规则动词、how was / were 评价句型、did 引导的一般疑问句。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c11-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c11",
+      "href": "english/g7/v2/c11/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写学校旅行日记或参观报告。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c12-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c12",
+      "href": "english/g7/v2/c12/t01/index.html",
+      "summary": "围绕“周末活动、经历叙述与时间顺序表达”建立词汇网络，重点掌握 camp、beach、kite、stay up late、sheep、mouse 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c12-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c12",
+      "href": "english/g7/v2/c12/t02/index.html",
+      "summary": "本章的核心任务是“询问周末做了什么”“描述连续发生的过去动作”“表达感受和反思”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c12-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c12",
+      "href": "english/g7/v2/c12/t03/index.html",
+      "summary": "本章语法重点包括 一般过去时的特殊疑问句、时间顺序词 first / then / finally、动词过去式的规则变化。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g7-v2-c12-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g7",
+      "volumeId": "g7-v2",
+      "chapterId": "g7-v2-c12",
+      "href": "english/g7/v2/c12/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写周末回顾或一次难忘的周末经历。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c01-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c01",
+      "href": "english/g8/v1/c01/t01/index.html",
+      "summary": "围绕“假期经历、活动感受与一般过去时复习”建立词汇网络，重点掌握 vacation、wonderful、anyone、something、decide、try、diary 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c01-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c01",
+      "href": "english/g8/v1/c01/t02/index.html",
+      "summary": "本章的核心任务是“询问假期去了哪里”“描述旅行活动和感受”“写旅行日记”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c01-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c01",
+      "href": "english/g8/v1/c01/t03/index.html",
+      "summary": "本章语法重点包括 一般过去时综合运用、复合不定代词 someone / anyone / everything、did 引导的一般疑问句与否定句。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c01-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c01",
+      "href": "english/g8/v1/c01/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写一篇简短的假期日记或旅游分享。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c02-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c02",
+      "href": "english/g8/v1/c02/t01/index.html",
+      "summary": "围绕“生活习惯、频率表达与健康管理”建立词汇网络，重点掌握 exercise、hardly、once、twice、Internet、program、health 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c02-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c02",
+      "href": "english/g8/v1/c02/t02/index.html",
+      "summary": "本章的核心任务是“询问做某事的频率”“描述健康习惯”“根据调查给出建议”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c02-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c02",
+      "href": "english/g8/v1/c02/t03/index.html",
+      "summary": "本章语法重点包括 how often 问频率、频率副词 always / usually / often / hardly ever / never、次数表达 once / twice / three times a week。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c02-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c02",
+      "href": "english/g8/v1/c02/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写个人健康调查报告。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c03-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c03",
+      "href": "english/g8/v1/c03/t01/index.html",
+      "summary": "围绕“人物比较、性格特征与比较级”建立词汇网络，重点掌握 outgoing、quiet、hard-working、serious、similar、both、talented 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c03-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c03",
+      "href": "english/g8/v1/c03/t02/index.html",
+      "summary": "本章的核心任务是“比较两个人的外貌和性格”“说明相同点和不同点”“表达择友标准”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c03-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c03",
+      "href": "english/g8/v1/c03/t03/index.html",
+      "summary": "本章语法重点包括 形容词和副词比较级、as ... as 结构、both / neither 的基础用法。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c03-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c03",
+      "href": "english/g8/v1/c03/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写人物比较短文或朋友介绍。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c04-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c04",
+      "href": "english/g8/v1/c04/t01/index.html",
+      "summary": "围绕“地点选择、服务评价与最高级”建立词汇网络，重点掌握 theater、seat、screen、cheaply、comfortably、creative、service 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c04-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c04",
+      "href": "english/g8/v1/c04/t02/index.html",
+      "summary": "本章的核心任务是“比较和评价地点”“说明选择理由”“进行调查并汇报结果”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c04-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c04",
+      "href": "english/g8/v1/c04/t03/index.html",
+      "summary": "本章语法重点包括 形容词和副词最高级、the + 最高级 结构、close to / far from 等比较表达。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c04-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c04",
+      "href": "english/g8/v1/c04/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写一次关于城市最佳场所的调查报告。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c05-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c05",
+      "href": "english/g8/v1/c05/t01/index.html",
+      "summary": "围绕“电视节目、个人偏好与不定式表达”建立词汇网络，重点掌握 sitcom、news、soap opera、plan、hope、expect、discussion 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c05-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c05",
+      "href": "english/g8/v1/c05/t02/index.html",
+      "summary": "本章的核心任务是“表达观看偏好”“谈论节目内容”“说明个人观点”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c05-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c05",
+      "href": "english/g8/v1/c05/t03/index.html",
+      "summary": "本章语法重点包括 want / plan / hope / expect to do sth.、动词不定式作宾语、what do you think of ...?。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c05-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c05",
+      "href": "english/g8/v1/c05/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写自己喜欢的电视节目推荐。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c06-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c06",
+      "href": "english/g8/v1/c06/t01/index.html",
+      "summary": "围绕“职业理想、未来计划与目标制定”建立词汇网络，重点掌握 engineer、pilot、college、education、medicine、grow up、plan 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c06-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c06",
+      "href": "english/g8/v1/c06/t02/index.html",
+      "summary": "本章的核心任务是“谈论长大后想做什么”“说明实现目标的方法”“制定新年计划”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c06-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c06",
+      "href": "english/g8/v1/c06/t03/index.html",
+      "summary": "本章语法重点包括 be going to 表计划、want to be / want to do 结构、when / where / how 引导的未来计划问答。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c06-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c06",
+      "href": "english/g8/v1/c06/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写个人未来规划和新年决心。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c07-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c07",
+      "href": "english/g8/v1/c07/t01/index.html",
+      "summary": "围绕“科技发展、未来生活与预测表达”建立词汇网络，重点掌握 robot、paper、pollution、future、planet、environment、believe 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c07-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c07",
+      "href": "english/g8/v1/c07/t02/index.html",
+      "summary": "本章的核心任务是“对未来做预测”“讨论环境变化”“提出改善未来的建议”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c07-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c07",
+      "href": "english/g8/v1/c07/t03/index.html",
+      "summary": "本章语法重点包括 will 表将来、there will be 结构、more / less / fewer 比较数量变化。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c07-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c07",
+      "href": "english/g8/v1/c07/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写未来城市或未来校园预测短文。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c08-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c08",
+      "href": "english/g8/v1/c08/t01/index.html",
+      "summary": "围绕“食谱步骤、顺序表达与烹饪实践”建立词汇网络，重点掌握 shake、pour、peel、yogurt、spoon、salt、finally 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c08-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c08",
+      "href": "english/g8/v1/c08/t02/index.html",
+      "summary": "本章的核心任务是“说明食物制作步骤”“询问数量”“按顺序进行操作”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c08-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c08",
+      "href": "english/g8/v1/c08/t03/index.html",
+      "summary": "本章语法重点包括 祈使句表示步骤、how many / how much 问数量、first / next / then / finally 顺序词。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c08-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c08",
+      "href": "english/g8/v1/c08/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写一份简单食谱或劳动实践记录。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c09-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c09",
+      "href": "english/g8/v1/c09/t01/index.html",
+      "summary": "围绕“邀请、接受与礼貌拒绝”建立词汇网络，重点掌握 party、prepare、available、exam、hang out、weekday、another time 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c09-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c09",
+      "href": "english/g8/v1/c09/t02/index.html",
+      "summary": "本章的核心任务是“发出邀请”“接受或礼貌拒绝邀请”“说明无法参加的原因”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c09-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c09",
+      "href": "english/g8/v1/c09/t03/index.html",
+      "summary": "本章语法重点包括 can 表邀请、情态动词 must / have to 的原因说明、Would you like to ...? / Sure, I’d love to.。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c09-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c09",
+      "href": "english/g8/v1/c09/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写邀请函、回复邮件或活动安排。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c10-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c10",
+      "href": "english/g8/v1/c10/t01/index.html",
+      "summary": "围绕“条件与结果表达、问题解决与建议”建立词汇网络，重点掌握 meeting、video、organize、advice、careless、wallet、travel 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c10-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c10",
+      "href": "english/g8/v1/c10/t02/index.html",
+      "summary": "本章的核心任务是“讨论如果发生某事会怎样”“分析问题并提出建议”“表达担心与结果”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c10-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c10",
+      "href": "english/g8/v1/c10/t03/index.html",
+      "summary": "本章语法重点包括 if 引导的条件状语从句（主将从现）、should 提建议、unless 的基础意识。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v1-c10-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v1",
+      "chapterId": "g8-v1-c10",
+      "href": "english/g8/v1/c10/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写问题解决建议单或活动风险提示。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c01-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c01",
+      "href": "english/g8/v2/c01/t01/index.html",
+      "summary": "围绕“身体状况、就医建议与自我保护”建立词汇网络，重点掌握 matter、stomachache、fever、cough、rest、bandage、accident 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c01-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c01",
+      "href": "english/g8/v2/c01/t02/index.html",
+      "summary": "本章的核心任务是“描述身体不适”“给出建议”“说明突发情况处理方法”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c01-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c01",
+      "href": "english/g8/v2/c01/t03/index.html",
+      "summary": "本章语法重点包括 What’s the matter? 句型、should / shouldn’t 提建议、反身代词与身体部位表达。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c01-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c01",
+      "href": "english/g8/v2/c01/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写一段健康建议或急救提示。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c02-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c02",
+      "href": "english/g8/v2/c02/t01/index.html",
+      "summary": "围绕“志愿服务、公益行动与动词短语”建立词汇网络，重点掌握 clean up、cheer up、give out、volunteer、notice、repair、raise 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c02-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c02",
+      "href": "english/g8/v2/c02/t02/index.html",
+      "summary": "本章的核心任务是“说明帮助他人的方式”“表达做志愿者的意愿”“介绍公益活动计划”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c02-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c02",
+      "href": "english/g8/v2/c02/t03/index.html",
+      "summary": "本章语法重点包括 动词不定式表目的、动词短语搭配、could 表建议和委婉请求。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c02-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c02",
+      "href": "english/g8/v2/c02/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写志愿活动倡议书或招募海报。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c03-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c03",
+      "href": "english/g8/v2/c03/t01/index.html",
+      "summary": "围绕“家庭家务、礼貌请求与合作分工”建立词汇网络，重点掌握 chore、sweep、fold、borrow、lend、snack、stress 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c03-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c03",
+      "href": "english/g8/v2/c03/t02/index.html",
+      "summary": "本章的核心任务是“礼貌地提出请求”“礼貌回应请求”“讨论家务分工”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c03-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c03",
+      "href": "english/g8/v2/c03/t03/index.html",
+      "summary": "本章语法重点包括 Could you please ...? / Could I ...?、情态动词 could 表委婉请求、借入借出 borrow / lend。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c03-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c03",
+      "href": "english/g8/v2/c03/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写家庭分工表或礼貌请求对话。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c04-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c04",
+      "href": "english/g8/v2/c04/t01/index.html",
+      "summary": "围绕“问题表达、建议句型与人际沟通”建立词汇网络，重点掌握 argue、allow、relation、communicate、pressure、compare、opinion 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c04-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c04",
+      "href": "english/g8/v2/c04/t02/index.html",
+      "summary": "本章的核心任务是“表达烦恼和压力”“给出建议”“讨论家庭与同伴关系”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c04-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c04",
+      "href": "english/g8/v2/c04/t03/index.html",
+      "summary": "本章语法重点包括 Why don’t you ...? / Why not ...?、should / could / maybe 提建议、until / so that / although 基础连接作用。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c04-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c04",
+      "href": "english/g8/v2/c04/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写求助信和建议回信。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c05-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c05",
+      "href": "english/g8/v2/c05/t01/index.html",
+      "summary": "围绕“突发事件、时间背景与过去进行时”建立词汇网络，重点掌握 rainstorm、alarm、begin、heavily、suddenly、strange、report 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c05-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c05",
+      "href": "english/g8/v2/c05/t02/index.html",
+      "summary": "本章的核心任务是“描述某时正在发生的事情”“叙述突发事件经过”“说明背景与结果”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c05-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c05",
+      "href": "english/g8/v2/c05/t03/index.html",
+      "summary": "本章语法重点包括 过去进行时 was / were + doing、when / while 引导时间状语从句、过去时与过去进行时对比。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c05-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c05",
+      "href": "english/g8/v2/c05/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写一则事件报道或经历回顾。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c06-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c06",
+      "href": "english/g8/v2/c06/t01/index.html",
+      "summary": "围绕“神话故事、叙事结构与文化理解”建立词汇网络，重点掌握 shoot、stone、weak、god、remind、magic、hide 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c06-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c06",
+      "href": "english/g8/v2/c06/t02/index.html",
+      "summary": "本章的核心任务是“复述故事情节”“评价人物品质”“说明故事寓意”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c06-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c06",
+      "href": "english/g8/v2/c06/t03/index.html",
+      "summary": "本章语法重点包括 动词过去式叙事、as soon as / unless / so ... that ...、宾语从句与直接引语的初步感知。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c06-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c06",
+      "href": "english/g8/v2/c06/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写故事梗概或改写结局。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c07-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c07",
+      "href": "english/g8/v2/c07/t01/index.html",
+      "summary": "围绕“世界地理、数据比较与事实说明”建立词汇网络，重点掌握 mountain、desert、population、meter、ancient、protect、achievement 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c07-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c07",
+      "href": "english/g8/v2/c07/t02/index.html",
+      "summary": "本章的核心任务是“介绍地理事实”“比较事物大小高低”“关注濒危动物保护”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c07-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c07",
+      "href": "english/g8/v2/c07/t03/index.html",
+      "summary": "本章语法重点包括 最高级与比较级复现、large numbers 表达、one of the + 最高级 + 名词复数。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c07-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c07",
+      "href": "english/g8/v2/c07/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写世界之最介绍卡或科普短文。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c08-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c08",
+      "href": "english/g8/v2/c08/t01/index.html",
+      "summary": "围绕“阅读经历、完成情况与作品推荐”建立词汇网络，重点掌握 treasure、island、page、fiction、technology、ship、mark 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c08-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c08",
+      "href": "english/g8/v2/c08/t02/index.html",
+      "summary": "本章的核心任务是“询问是否做过某事”“介绍书籍内容”“表达阅读感受”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c08-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c08",
+      "href": "english/g8/v2/c08/t03/index.html",
+      "summary": "本章语法重点包括 现在完成时 have / has + done、already / yet / just、现在完成时与一般过去时的区别。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c08-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c08",
+      "href": "english/g8/v2/c08/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写阅读记录或图书推荐。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c09-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c09",
+      "href": "english/g8/v2/c09/t01/index.html",
+      "summary": "围绕“个人经历、博物馆参观与世界见闻”建立词汇网络，重点掌握 museum、amusement、camera、invent、province、unbelievable、progress 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c09-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c09",
+      "href": "english/g8/v2/c09/t02/index.html",
+      "summary": "本章的核心任务是“询问是否去过某地”“介绍旅行经历”“分享感兴趣的见闻”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c09-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c09",
+      "href": "english/g8/v2/c09/t03/index.html",
+      "summary": "本章语法重点包括 Have you ever been to ...?、ever / never / so far、have gone to / have been to 的区别。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c09-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c09",
+      "href": "english/g8/v2/c09/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写参观体验或旅行分享。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c10-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c10",
+      "href": "english/g8/v2/c10/t01/index.html",
+      "summary": "围绕“拥有经历、持续性动作与旧物情感”建立词汇网络，重点掌握 bike、bear、yard sale、sweet、memory、honest、certain 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c10-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c10",
+      "href": "english/g8/v2/c10/t02/index.html",
+      "summary": "本章的核心任务是“说明拥有某物多久”“谈论旧物处理”“表达成长回忆”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c10-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c10",
+      "href": "english/g8/v2/c10/t03/index.html",
+      "summary": "本章语法重点包括 for / since 与现在完成时、延续性动词的使用、how long 引导的持续时间问句。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g8-v2-c10-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g8",
+      "volumeId": "g8-v2",
+      "chapterId": "g8-v2-c10",
+      "href": "english/g8/v2/c10/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写旧物故事或班级义卖说明。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c01-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c01",
+      "href": "english/g9/v1/c01/t01/index.html",
+      "summary": "围绕“学习方法、学习习惯与 by 方式表达”建立词汇网络，重点掌握 textbook、conversation、pronunciation、patient、discover、secret、review 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c01-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c01",
+      "href": "english/g9/v1/c01/t02/index.html",
+      "summary": "本章的核心任务是“交流英语学习方法”“说明学习困难”“提出提高学习效率的建议”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c01-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c01",
+      "href": "english/g9/v1/c01/t03/index.html",
+      "summary": "本章语法重点包括 by + doing 表方式、how 引导的方式问句、动名词作宾语。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c01-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c01",
+      "href": "english/g9/v1/c01/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写个人英语学习计划或方法分享。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c02-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c02",
+      "href": "english/g9/v1/c02/t01/index.html",
+      "summary": "围绕“中西方节日、文化内涵与感叹表达”建立词汇网络，重点掌握 mooncake、lantern、stranger、relative、dessert、admire、tradition 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c02-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c02",
+      "href": "english/g9/v1/c02/t02/index.html",
+      "summary": "本章的核心任务是“介绍节日活动”“表达节日感受”“讲述节日故事”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c02-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c02",
+      "href": "english/g9/v1/c02/t03/index.html",
+      "summary": "本章语法重点包括 宾语从句 that / if / whether 基础用法、What / How 感叹句、used to? not here no。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c02-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c02",
+      "href": "english/g9/v1/c02/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写节日介绍或节日体验短文。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c03-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c03",
+      "href": "english/g9/v1/c03/t01/index.html",
+      "summary": "围绕“公共场所问路、礼貌表达与宾语从句”建立词汇网络，重点掌握 restroom、stamp、beside、rush、convenient、corner、request 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c03-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c03",
+      "href": "english/g9/v1/c03/t02/index.html",
+      "summary": "本章的核心任务是“礼貌问路”“解释路线和位置”“根据对象调整表达语气”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c03-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c03",
+      "href": "english/g9/v1/c03/t03/index.html",
+      "summary": "本章语法重点包括 宾语从句的语序、Could you please ...? / Excuse me ...、where / when / how 引导的间接问句。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c03-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c03",
+      "href": "english/g9/v1/c03/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写公共场所指引说明。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c04-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c04",
+      "href": "english/g9/v1/c04/t01/index.html",
+      "summary": "围绕“成长变化、过去与现在对比”建立词汇网络，重点掌握 humorous、silent、helpful、score、interview、deal with、in public 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c04-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c04",
+      "href": "english/g9/v1/c04/t02/index.html",
+      "summary": "本章的核心任务是“谈论过去与现在的变化”“描述性格和习惯变化”“表达成长收获”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c04-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c04",
+      "href": "english/g9/v1/c04/t03/index.html",
+      "summary": "本章语法重点包括 used to do / be、一般过去与一般现在的对比、反义疑问和程度副词的辅助表达。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c04-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c04",
+      "href": "english/g9/v1/c04/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写成长变化对比短文。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c05-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c05",
+      "href": "english/g9/v1/c05/t01/index.html",
+      "summary": "围绕“产品材料、产地与中国制造”建立词汇网络，重点掌握 cotton、steel、product、local、international、avoid、widely 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c05-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c05",
+      "href": "english/g9/v1/c05/t02/index.html",
+      "summary": "本章的核心任务是“询问产品由什么制成”“说明产地和用途”“介绍中国传统工艺”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c05-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c05",
+      "href": "english/g9/v1/c05/t03/index.html",
+      "summary": "本章语法重点包括 一般现在时被动语态、be made of / from / in、特殊疑问句与被动语态结合。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c05-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c05",
+      "href": "english/g9/v1/c05/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写产品介绍卡或传统工艺说明。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c06-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c06",
+      "href": "english/g9/v1/c06/t01/index.html",
+      "summary": "围绕“发明创造、历史背景与被动语态”建立词汇网络，重点掌握 invent、style、project、pleasure、daily、website、pioneer 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c06-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c06",
+      "href": "english/g9/v1/c06/t02/index.html",
+      "summary": "本章的核心任务是“介绍发明时间和用途”“说明意外发明”“谈论科技改变生活”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c06-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c06",
+      "href": "english/g9/v1/c06/t03/index.html",
+      "summary": "本章语法重点包括 一般过去时被动语态、When was it invented?、被动语态中的 by 短语。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c06-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c06",
+      "href": "english/g9/v1/c06/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写发明介绍或科技小论文。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c07-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c07",
+      "href": "english/g9/v1/c07/t01/index.html",
+      "summary": "围绕“校园规则、个人选择与责任讨论”建立词汇网络，重点掌握 license、safety、field、support、enter、regret、community 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c07-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c07",
+      "href": "english/g9/v1/c07/t02/index.html",
+      "summary": "本章的核心任务是“讨论规则是否合理”“表达允许与禁止”“说明个人观点和理由”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c07-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c07",
+      "href": "english/g9/v1/c07/t03/index.html",
+      "summary": "本章语法重点包括 情态动词 should + be allowed to、含情态动词的被动语态、同意与不同意表达。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v1-c07-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v1",
+      "chapterId": "g9-v1-c07",
+      "href": "english/g9/v1/c07/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写关于校规的观点短文。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c01-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c01",
+      "href": "english/g9/v2/c01/t01/index.html",
+      "summary": "围绕“物品归属、推测判断与逻辑表达”建立词汇网络，重点掌握 belong、truck、rabbit、coat、valuable、noise、policeman 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c01-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c01",
+      "href": "english/g9/v2/c01/t02/index.html",
+      "summary": "本章的核心任务是“对事物归属做推测”“根据线索判断”“说明不确定性”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c01-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c01",
+      "href": "english/g9/v2/c01/t03/index.html",
+      "summary": "本章语法重点包括 must / might / could / can’t 表推测、belong to 结构、情态动词表可能性的程度差异。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c01-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c01",
+      "href": "english/g9/v2/c01/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写侦探推理短文或失物推测记录。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c02-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c02",
+      "href": "english/g9/v2/c02/t01/index.html",
+      "summary": "围绕“音乐电影偏好、人物评价与定语从句”建立词汇网络，重点掌握 suppose、smooth、director、case、war、sadness、dialog 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c02-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c02",
+      "href": "english/g9/v2/c02/t02/index.html",
+      "summary": "本章的核心任务是“表达音乐和电影偏好”“说明喜欢的理由”“根据情绪选择内容”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c02-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c02",
+      "href": "english/g9/v2/c02/t03/index.html",
+      "summary": "本章语法重点包括 that / who / which 引导的定语从句、prefer / like ... that ...、情绪相关词汇的语义搭配。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c02-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c02",
+      "href": "english/g9/v2/c02/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写影评、歌单推荐或人物推荐。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c03-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c03",
+      "href": "english/g9/v2/c03/t01/index.html",
+      "summary": "围绕“跨文化礼仪、习俗差异与得体行为”建立词汇网络，重点掌握 custom、bow、greet、kiss、passport、season、gradually 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c03-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c03",
+      "href": "english/g9/v2/c03/t02/index.html",
+      "summary": "本章的核心任务是“介绍不同国家礼仪”“表达应该与不应该做的事”“比较文化差异”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c03-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c03",
+      "href": "english/g9/v2/c03/t03/index.html",
+      "summary": "本章语法重点包括 be supposed to do、be expected to do、It is + adj. + to do sth.。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c03-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c03",
+      "href": "english/g9/v2/c03/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写出国礼仪提示或文化比较短文。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c04-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c04",
+      "href": "english/g9/v2/c04/t01/index.html",
+      "summary": "围绕“情绪感受、环境影响与使役表达”建立词汇网络，重点掌握 drive、friendship、power、banker、pale、exam、fame 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c04-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c04",
+      "href": "english/g9/v2/c04/t02/index.html",
+      "summary": "本章的核心任务是“表达某事带来的情绪变化”“分析环境对人的影响”“讨论真正的快乐来源”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c04-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c04",
+      "href": "english/g9/v2/c04/t03/index.html",
+      "summary": "本章语法重点包括 make sb. do / make sb. + adj.、would rather 结构、neither / nor 基础表达。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c04-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c04",
+      "href": "english/g9/v2/c04/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写情绪日记或观点短文。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c05-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c05",
+      "href": "english/g9/v2/c05/t01/index.html",
+      "summary": "围绕“意外经历、时间先后与过去完成时”建立词汇网络，重点掌握 unexpected、oversleep、block、worker、airport、announce、cancel 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c05-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c05",
+      "href": "english/g9/v2/c05/t02/index.html",
+      "summary": "本章的核心任务是“叙述意外事件”“表达事件先后顺序”“总结经验教训”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c05-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c05",
+      "href": "english/g9/v2/c05/t03/index.html",
+      "summary": "本章语法重点包括 过去完成时 had + done、by the time 结构、过去完成时与一般过去时对比。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c05-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c05",
+      "href": "english/g9/v2/c05/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写一则意外经历回顾。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c06-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c06",
+      "href": "english/g9/v2/c06/t01/index.html",
+      "summary": "围绕“环境问题、绿色行动与倡议”建立词汇网络，重点掌握 litter、bottom、fisherman、coal、ugly、recycle、environment 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c06-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c06",
+      "href": "english/g9/v2/c06/t02/index.html",
+      "summary": "本章的核心任务是“描述环境问题”“提出环保措施”“发起绿色倡议”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c06-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c06",
+      "href": "english/g9/v2/c06/t03/index.html",
+      "summary": "本章语法重点包括 现在进行时表示正在努力做的事、used to / be used for 的辨析、情态动词 should / can 在倡议中的使用。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c06-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c06",
+      "href": "english/g9/v2/c06/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写环保倡议书或宣传海报。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c07-t01",
+      "title": "主题词汇与场景表达",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c07",
+      "href": "english/g9/v2/c07/t01/index.html",
+      "summary": "围绕“毕业回顾、感恩表达与未来规划”建立词汇网络，重点掌握 survey、standard、gentleman、congratulate、caring、separate、ahead 等词汇。",
+      "order": 1,
+      "pageRange": {
+        "desktop": [
+          4,
+          6
+        ],
+        "mobile": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c07-t02",
+      "title": "重点句型与交际功能",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c07",
+      "href": "english/g9/v2/c07/t02/index.html",
+      "summary": "本章的核心任务是“回忆初中生活”“表达感谢和祝福”“展望未来目标”。",
+      "order": 2,
+      "pageRange": {
+        "desktop": [
+          7,
+          9
+        ],
+        "mobile": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c07-t03",
+      "title": "核心语法与语言规则",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c07",
+      "href": "english/g9/v2/c07/t03/index.html",
+      "summary": "本章语法重点包括 remember doing sth.、宾语从句与感叹表达综合运用、将来计划和祝愿表达。",
+      "order": 3,
+      "pageRange": {
+        "desktop": [
+          10,
+          12
+        ],
+        "mobile": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "id": "g9-v2-c07-t04",
+      "title": "阅读写作与文化意识",
+      "gradeId": "g9",
+      "volumeId": "g9-v2",
+      "chapterId": "g9-v2-c07",
+      "href": "english/g9/v2/c07/t04/index.html",
+      "summary": "本章不只要求会说会写，还要尝试做到：能写毕业演讲、感谢信或未来计划。",
+      "order": 4,
+      "pageRange": {
+        "desktop": [
+          13,
+          15
+        ],
+        "mobile": [
+          13,
+          15
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "gradeCount": 3,
+    "volumeCount": 6,
+    "chapterCount": 56,
+    "topicCount": 224
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "embeddedVersionFile": "../html/_data/content-version.json",
-  "embeddedUpdateFile": "../html/_data/content-update.json",
+  "embeddedVersionFile": "../html-combined/_data/content-version.json",
+  "embeddedUpdateFile": "../html-combined/_data/content-update.json",
   "activeBundlePointer": "content-bundles/active.json",
   "versionsDir": "content-bundles/versions",
   "stagingDir": "content-bundles/staging",
