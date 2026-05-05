@@ -1,0 +1,29 @@
+{
+  "name": "flipbooks-middleschool-app-shell",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Capacitor app shell for the generated middle-school math flipbooks site.",
+  "scripts": {
+    "prepare:web": "python3 ../scripts/prepare_app_bundle.py",
+    "copy:android": "npm run prepare:web && npx cap copy android",
+    "copy:ios": "npm run prepare:web && npx cap copy ios",
+    "sync": "npm run prepare:web && npx cap sync",
+    "sync:android": "npm run prepare:web && npx cap sync android",
+    "sync:ios": "npm run prepare:web && npx cap sync ios",
+    "doctor:android": "npx cap doctor android",
+    "doctor:ios": "npx cap doctor ios",
+    "open:android": "npx cap open android",
+    "open:ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/ios": "^7.4.3",
+    "@capacitor/splash-screen": "^7.0.2",
+    "@capacitor/status-bar": "^7.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.4.3"
+  }
+}

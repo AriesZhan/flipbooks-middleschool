@@ -1,0 +1,28 @@
+{
+  "currentVersion": "3d50db341d0c",
+  "embeddedVersionFile": "_data/content-version.json",
+  "appBundleMeta": "_data/app-bundle.json",
+  "remote": {
+    "enabled": false,
+    "manifestUrl": "",
+    "packageBaseUrl": "",
+    "timeoutMs": 5000
+  },
+  "package": {
+    "entryHtml": "index.html",
+    "integrityAlgorithm": "sha256",
+    "bundleDigest": "899391ccdcea1eebd05f3589e749ea2ecea7e402fc16a9548dbe71769ac19fb6",
+    "fileCount": 278,
+    "precacheCount": 280
+  },
+  "storage": {
+    "activePointer": "content-bundles/active.json",
+    "stagingDir": "content-bundles/staging",
+    "versionsDir": "content-bundles/versions",
+    "retainVersions": 1
+  },
+  "rollback": {
+    "enabled": true,
+    "fallbackVersion": "3d50db341d0c"
+  }
+}

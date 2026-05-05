@@ -8,8 +8,10 @@ import json
 import os
 import re
 import shutil
+import struct
 import subprocess
 import tempfile
+import zlib
 from typing import Dict, List, Tuple
 
 from render_geometry import render_geometry_svg
@@ -22,9 +24,24 @@ ASSETS_DIR = HTML_ROOT / '_assets'
 CSS_DIR = ASSETS_DIR / 'css'
 JS_DIR = ASSETS_DIR / 'js'
 SVG_DIR = ASSETS_DIR / 'svg'
+ICON_DIR = ASSETS_DIR / 'icons'
 DATA_DIR = HTML_ROOT / '_data'
 PAGE_DATA_DIR = DATA_DIR / 'page-data'
 MERMAID_ERROR_FILE = DATA_DIR / 'mermaid-errors.json'
+APP_BUNDLE_META_FILE = DATA_DIR / 'app-bundle.json'
+CONTENT_VERSION_FILE = DATA_DIR / 'content-version.json'
+CONTENT_UPDATE_FILE = DATA_DIR / 'content-update.json'
+PWA_MANIFEST_FILE = HTML_ROOT / 'manifest.webmanifest'
+SERVICE_WORKER_FILE = HTML_ROOT / 'sw.js'
+PWA_THEME_COLOR = '#0a84ff'
+PWA_BACKGROUND_COLOR = '#ffffff'
+APP_DISPLAY_NAME = 'Math Flipbooks'
+APP_SHORT_NAME = 'Flipbooks'
+APPLE_TOUCH_ICON_FILE = ICON_DIR / 'apple-touch-icon.png'
+ICON_192_FILE = ICON_DIR / 'icon-192.png'
+ICON_512_FILE = ICON_DIR / 'icon-512.png'
+ICON_MASKABLE_FILE = ICON_DIR / 'icon-512-maskable.png'
+FAVICON_FILE = ICON_DIR / 'favicon.svg'
 
 if HTML_ROOT.exists():
     for child in HTML_ROOT.iterdir():
@@ -33,7 +50,7 @@ if HTML_ROOT.exists():
         else:
             child.unlink()
 
-for path in [CSS_DIR, JS_DIR, SVG_DIR, DATA_DIR, PAGE_DATA_DIR, HTML_ROOT / 'math']:
+for path in [CSS_DIR, JS_DIR, SVG_DIR, ICON_DIR, DATA_DIR, PAGE_DATA_DIR, HTML_ROOT / 'math']:
     path.mkdir(parents=True, exist_ok=True)
 
 
@@ -64,6 +81,342 @@ def topic_code(name: str) -> str:
 
 def read_text(path: Path) -> str:
     return path.read_text(encoding='utf-8')
+
+
+def png_chunk(tag: bytes, payload: bytes) -> bytes:
+    checksum = zlib.crc32(tag + payload) & 0xffffffff
+    return struct.pack('>I', len(payload)) + tag + payload + struct.pack('>I', checksum)
+
+
+def build_icon_pixels(size: int, *, padded: bool) -> bytes:
+    background = (10, 132, 255, 255)
+    card = (255, 255, 255, 255)
+    divider = (187, 222, 255, 255)
+    accent = (255, 159, 10, 255)
+    inset = int(size * (0.24 if padded else 0.18))
+    bookmark_left = int(size * 0.58)
+    bookmark_right = int(size * 0.72)
+    bookmark_bottom = int(size * 0.44)
+    divider_left = size // 2 - max(1, size // 64)
+    divider_right = size // 2 + max(1, size // 64)
+    rows = bytearray()
+    for y in range(size):
+        rows.append(0)
+        for x in range(size):
+            pixel = background
+            if inset <= x < size - inset and inset <= y < size - inset:
+                pixel = card
+            if divider_left <= x <= divider_right and inset <= y < size - inset:
+                pixel = divider
+            if bookmark_left <= x < bookmark_right and inset <= y < bookmark_bottom:
+                notch_depth = max(2, size // 18)
+                center = (bookmark_left + bookmark_right) / 2
+                if y <= bookmark_bottom - notch_depth:
+                    pixel = accent
+                elif abs(x - center) >= (y - (bookmark_bottom - notch_depth)):
+                    pixel = accent
+            rows.extend(pixel)
+    return bytes(rows)
+
+
+def write_brand_png(path: Path, size: int, *, padded: bool = False) -> None:
+    header = struct.pack('>IIBBBBB', size, size, 8, 6, 0, 0, 0)
+    payload = zlib.compress(build_icon_pixels(size, padded=padded), level=9)
+    png = b'\x89PNG\r\n\x1a\n'
+    png += png_chunk(b'IHDR', header)
+    png += png_chunk(b'IDAT', payload)
+    png += png_chunk(b'IEND', b'')
+    path.write_bytes(png)
+
+
+def write_brand_svg(path: Path) -> None:
+    path.write_text('''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Math Flipbooks icon">
+  <rect width="512" height="512" rx="108" fill="#0a84ff" />
+  <rect x="92" y="92" width="328" height="328" rx="36" fill="#ffffff" />
+  <rect x="248" y="92" width="16" height="328" fill="#bbdeff" />
+  <path d="M296 92h72v136l-36-24-36 24z" fill="#ff9f0a" />
+</svg>
+''', encoding='utf-8')
+
+
+def write_pwa_icons() -> None:
+    write_brand_svg(FAVICON_FILE)
+    write_brand_png(APPLE_TOUCH_ICON_FILE, 180)
+    write_brand_png(ICON_192_FILE, 192)
+    write_brand_png(ICON_512_FILE, 512)
+    write_brand_png(ICON_MASKABLE_FILE, 512, padded=True)
+
+
+def rel_from_html_root(path: Path) -> str:
+    return path.relative_to(HTML_ROOT).as_posix()
+
+
+def prefixed_root_rel(path: Path) -> str:
+    return './' + rel_from_html_root(path)
+
+
+def unique_paths(paths: List[Path]) -> List[Path]:
+    seen = set()
+    ordered: List[Path] = []
+    for path in paths:
+        rel_path = rel_from_html_root(path)
+        if rel_path in seen:
+            continue
+        seen.add(rel_path)
+        ordered.append(path)
+    return ordered
+
+
+def build_pwa_manifest() -> dict:
+    return {
+        'id': './index.html',
+        'name': APP_DISPLAY_NAME,
+        'short_name': APP_SHORT_NAME,
+        'description': '初中数学静态学习站点，支持知识树、搜索、Flipbook 阅读与离线访问。',
+        'lang': 'zh-CN',
+        'dir': 'ltr',
+        'start_url': './index.html',
+        'scope': './',
+        'display': 'standalone',
+        'orientation': 'portrait-primary',
+        'theme_color': PWA_THEME_COLOR,
+        'background_color': PWA_BACKGROUND_COLOR,
+        'categories': ['education', 'books', 'reference'],
+        'prefer_related_applications': False,
+        'icons': [
+            {
+                'src': prefixed_root_rel(ICON_192_FILE),
+                'sizes': '192x192',
+                'type': 'image/png',
+                'purpose': 'any',
+            },
+            {
+                'src': prefixed_root_rel(ICON_512_FILE),
+                'sizes': '512x512',
+                'type': 'image/png',
+                'purpose': 'any',
+            },
+            {
+                'src': prefixed_root_rel(ICON_MASKABLE_FILE),
+                'sizes': '512x512',
+                'type': 'image/png',
+                'purpose': 'maskable',
+            },
+        ],
+    }
+
+
+def pwa_cache_version(precache_paths: List[str]) -> str:
+    digest = hashlib.sha1('\n'.join(sorted(precache_paths)).encode('utf-8')).hexdigest()[:12]
+    return f'math-flipbooks-{digest}'
+
+
+def build_json_fallback_map() -> dict:
+    search_path = rel_from_html_root(DATA_DIR / 'search-core.json')
+    tree_path = rel_from_html_root(DATA_DIR / 'tree.json')
+    manifest_path = rel_from_html_root(DATA_DIR / 'manifest.json')
+    page_data_prefix = rel_from_html_root(PAGE_DATA_DIR) + '/'
+    return {
+        search_path: [],
+        tree_path: {
+            'id': 'math',
+            'type': 'root',
+            'title': site['title'],
+            'href': 'math/index.html',
+            'children': [],
+            'counts': {'gradeCount': 0, 'volumeCount': 0, 'chapterCount': 0, 'topicCount': 0},
+        },
+        manifest_path: {
+            'grades': [],
+            'volumes': [],
+            'chapters': [],
+            'topics': [],
+            'counts': {'gradeCount': 0, 'volumeCount': 0, 'chapterCount': 0, 'topicCount': 0},
+        },
+        page_data_prefix: [],
+    }
+
+
+def build_service_worker_script(precache_paths: List[str]) -> str:
+    cache_name = pwa_cache_version(precache_paths)
+    precache_json = json.dumps(['./' + path for path in precache_paths], ensure_ascii=False, indent=2)
+    fallback_map_json = json.dumps(build_json_fallback_map(), ensure_ascii=False, indent=2)
+    offline_html = json.dumps(
+        '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />'
+        f'<meta name="theme-color" content="{PWA_THEME_COLOR}" /><title>{APP_DISPLAY_NAME} · 离线提示</title>'
+        '<style>body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;'
+        'background:#f5f5f7;color:#1d1d1f;display:grid;place-items:center;min-height:100vh;padding:24px}.card{max-width:520px;'
+        'background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:24px;padding:28px;box-shadow:0 12px 40px rgba(0,0,0,.08)}'
+        'h1{margin:0 0 12px;font-size:1.8rem}p{margin:0 0 12px;line-height:1.7;color:rgba(0,0,0,.75)}code{background:rgba(0,0,0,.05);'
+        'padding:.1em .35em;border-radius:6px}</style></head><body><main class="card"><h1>当前处于离线状态</h1>'
+        '<p>核心页面和已缓存内容仍可使用；若当前页面尚未缓存，请先联网打开一次。</p>'
+        '<p>搜索页会优先读取 <code>_data/search-core.json</code> 的离线缓存，重新联网后会自动刷新缓存版本。</p>'
+        '</main></body></html>',
+        ensure_ascii=False,
+    )
+    return f'''const CACHE_NAME = {json.dumps(cache_name)};
+const PRECACHE_URLS = {precache_json};
+const JSON_FALLBACKS = {fallback_map_json};
+const OFFLINE_HTML = {offline_html};
+
+self.addEventListener('install', (event) => {{
+  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_URLS)).then(() => self.skipWaiting()));
+}});
+
+self.addEventListener('activate', (event) => {{
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))))
+      .then(() => self.clients.claim())
+  );
+}});
+
+function jsonFallback(pathname) {{
+  if (JSON_FALLBACKS[pathname]) return JSON_FALLBACKS[pathname];
+  const pageDataPrefix = Object.keys(JSON_FALLBACKS).find((key) => key.endsWith('/'));
+  if (pageDataPrefix && pathname.startsWith(pageDataPrefix)) return JSON_FALLBACKS[pageDataPrefix];
+  return null;
+}}
+
+self.addEventListener('fetch', (event) => {{
+  const request = event.request;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+  event.respondWith((async () => {{
+    const cache = await caches.open(CACHE_NAME);
+    const cached = await cache.match(request, {{ ignoreSearch: true }});
+    if (cached) return cached;
+    try {{
+      const response = await fetch(request);
+      if (response && response.ok) await cache.put(request, response.clone());
+      return response;
+    }} catch (error) {{
+      if (request.mode === 'navigate' || request.destination === 'document') {{
+        return new Response(OFFLINE_HTML, {{
+          headers: {{ 'Content-Type': 'text/html; charset=utf-8' }},
+          status: 503,
+          statusText: 'Offline',
+        }});
+      }}
+      if (url.pathname.endsWith('.json')) {{
+        const fallback = jsonFallback(url.pathname.replace(/^\\//, ''));
+        if (fallback !== null) {{
+          return new Response(JSON.stringify(fallback), {{
+            headers: {{ 'Content-Type': 'application/json; charset=utf-8' }},
+            status: 200,
+          }});
+        }}
+      }}
+      throw error;
+    }}
+  }})());
+}});
+'''
+
+
+def build_app_bundle_meta(routes: List[Path], precache_paths: List[str]) -> dict:
+    required_files = [
+        'index.html',
+        'math/index.html',
+        'math/search.html',
+        rel_from_html_root(PWA_MANIFEST_FILE),
+        rel_from_html_root(SERVICE_WORKER_FILE),
+        rel_from_html_root(HTML_ROOT / 'sitemap.xml'),
+        rel_from_html_root(DATA_DIR / 'manifest.json'),
+        rel_from_html_root(DATA_DIR / 'tree.json'),
+        rel_from_html_root(DATA_DIR / 'search-core.json'),
+        rel_from_html_root(APP_BUNDLE_META_FILE),
+        rel_from_html_root(CONTENT_VERSION_FILE),
+        rel_from_html_root(CONTENT_UPDATE_FILE),
+    ]
+    required_files.extend(rel_from_html_root(path) for path in [
+        FAVICON_FILE,
+        APPLE_TOUCH_ICON_FILE,
+        ICON_192_FILE,
+        ICON_512_FILE,
+        ICON_MASKABLE_FILE,
+    ])
+    return {
+        'schemaVersion': 1,
+        'appShellDir': 'app-shell',
+        'entryHtml': 'index.html',
+        'entryRoute': '/index.html',
+        'contentHome': 'math/index.html',
+        'searchPage': 'math/search.html',
+        'webManifest': rel_from_html_root(PWA_MANIFEST_FILE),
+        'serviceWorker': rel_from_html_root(SERVICE_WORKER_FILE),
+        'contentVersionFile': rel_from_html_root(CONTENT_VERSION_FILE),
+        'contentUpdateFile': rel_from_html_root(CONTENT_UPDATE_FILE),
+        'assetRoots': ['_assets', '_data', 'math'],
+        'resourceWhitelist': {
+            'files': sorted(set(required_files)),
+            'prefixes': ['_assets/', '_data/', 'math/'],
+        },
+        'routes': [rel_from_html_root(route) for route in routes],
+        'precachePaths': precache_paths,
+    }
+
+
+def digest_file_set(paths: List[Path]) -> str:
+    digest = hashlib.sha256()
+    for path in paths:
+        digest.update(rel_from_html_root(path).encode('utf-8'))
+        digest.update(b'\0')
+        digest.update(path.read_bytes())
+        digest.update(b'\0')
+    return digest.hexdigest()
+
+
+def build_content_release_meta(precache_paths: List[str]) -> Tuple[dict, dict]:
+    content_sources = sorted(CONTENT_ROOT.glob('**/*.md'))
+    bundle_files = sorted(path for path in HTML_ROOT.glob('**/*') if path.is_file())
+    content_digest = hashlib.sha256()
+    for source_path in content_sources:
+        content_digest.update(source_path.relative_to(CONTENT_ROOT).as_posix().encode('utf-8'))
+        content_digest.update(b'\0')
+        content_digest.update(source_path.read_bytes())
+        content_digest.update(b'\0')
+    content_version = content_digest.hexdigest()[:12]
+    bundle_digest = digest_file_set(bundle_files)
+    version_meta = {
+        'version': content_version,
+        'contentDigest': content_digest.hexdigest(),
+        'bundleDigest': bundle_digest,
+        'contentFileCount': len(content_sources),
+        'bundleFileCount': len(bundle_files),
+        'entryHtml': 'index.html',
+        'appBundleMeta': rel_from_html_root(APP_BUNDLE_META_FILE),
+    }
+    update_meta = {
+        'currentVersion': content_version,
+        'embeddedVersionFile': rel_from_html_root(CONTENT_VERSION_FILE),
+        'appBundleMeta': rel_from_html_root(APP_BUNDLE_META_FILE),
+        'remote': {
+            'enabled': False,
+            'manifestUrl': '',
+            'packageBaseUrl': '',
+            'timeoutMs': 5000,
+        },
+        'package': {
+            'entryHtml': 'index.html',
+            'integrityAlgorithm': 'sha256',
+            'bundleDigest': bundle_digest,
+            'fileCount': len(bundle_files),
+            'precacheCount': len(precache_paths),
+        },
+        'storage': {
+            'activePointer': 'content-bundles/active.json',
+            'stagingDir': 'content-bundles/staging',
+            'versionsDir': 'content-bundles/versions',
+            'retainVersions': 1,
+        },
+        'rollback': {
+            'enabled': True,
+            'fallbackVersion': content_version,
+        },
+    }
+    return version_meta, update_meta
 
 
 def parse_markdown_doc(path: Path) -> dict:
@@ -501,7 +854,7 @@ def render_interactive_section(lines: List[str], current_output: Path, source_pa
         interactive['mountId'] = f'interactive-{interactive["id"]}'
         interactive['fallbackHtml'] = fallback_html
         interactives.append(interactive)
-        payload_json = json.dumps(interactive, ensure_ascii=False).replace('</', '<\\/')
+        payload_json = json.dumps(interactive, ensure_ascii=False).replace('</', r'<\\/')
         mounts.append(
             f'<div class="interactive-widget" data-interactive-id="{html.escape(interactive["id"])}"></div>'
             f'<script type="application/json" data-interactive-payload="{html.escape(interactive["id"])}">{payload_json}</script>'
@@ -522,9 +875,28 @@ def rel_to_search(page_output: Path) -> str:
     return rel_href(page_output, HTML_ROOT / 'math' / 'search.html')
 
 
+def pwa_head_tags(page_output: Path) -> str:
+    manifest_href = rel_href(page_output, PWA_MANIFEST_FILE)
+    apple_icon_href = rel_href(page_output, APPLE_TOUCH_ICON_FILE)
+    favicon_href = rel_href(page_output, FAVICON_FILE)
+    return '\n'.join([
+        f'  <meta name="theme-color" content="{PWA_THEME_COLOR}" />',
+        '  <meta name="mobile-web-app-capable" content="yes" />',
+        '  <meta name="apple-mobile-web-app-capable" content="yes" />',
+        f'  <meta name="apple-mobile-web-app-title" content="{html.escape(APP_DISPLAY_NAME)}" />',
+        '  <meta name="apple-mobile-web-app-status-bar-style" content="default" />',
+        f'  <link rel="manifest" href="{manifest_href}" />',
+        f'  <link rel="icon" href="{favicon_href}" type="image/svg+xml" />',
+        f'  <link rel="apple-touch-icon" href="{apple_icon_href}" />',
+    ])
+
+
 def page_shell(page_output: Path, title: str, body: str, *, page_class: str = '', extra_scripts: List[Path] | None = None, head_extra: str = '', global_tree_html: str = '') -> str:
     css_href = rel_href(page_output, CSS_DIR / 'main.css')
     site_js = rel_href(page_output, JS_DIR / 'site.js')
+    service_worker_href = rel_href(page_output, SERVICE_WORKER_FILE)
+    content_version_href = rel_href(page_output, CONTENT_VERSION_FILE)
+    content_update_href = rel_href(page_output, CONTENT_UPDATE_FILE)
     script_tags = f'<script defer src="{site_js}"></script>'
     if extra_scripts:
         for script_path in extra_scripts:
@@ -539,10 +911,11 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{html.escape(make_title(title))}</title>
   <meta name="description" content="基于 content/math 自动生成的初中数学 flipbooks 页面" />
+{pwa_head_tags(page_output)}
   <link rel="stylesheet" href="{css_href}" />
   {head_extra}
 </head>
-<body class="{page_class}">
+<body class="{page_class}" data-sw-href="{service_worker_href}" data-content-version-href="{content_version_href}" data-content-update-href="{content_update_href}">
   <header class="site-header">
     <div class="site-header__inner">
       <a class="site-header__brand" href="{home_href}">Math Flipbooks</a>
@@ -994,6 +1367,8 @@ for grade in site['grades']:
                     'keywords': collect_keywords(example_payloads),
                 })
 
+write_pwa_icons()
+
 (CSS_DIR / 'main.css').write_text('''
 :root {
   --color-bg: #ffffff;
@@ -1144,6 +1519,51 @@ window.addEventListener('DOMContentLoaded', () => {
   footer.className = 'site-footer';
   footer.innerHTML = '<div>Generated from <code>content/math</code> · Apple-inspired educational reading UI</div>';
   document.body.appendChild(footer);
+
+  const serviceWorkerHref = document.body.dataset.swHref || '';
+  if ('serviceWorker' in navigator && serviceWorkerHref) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register(serviceWorkerHref).then((registration) => {
+        console.info('[pwa] service worker ready', registration.scope);
+      }).catch((error) => {
+        console.error('[pwa] service worker registration failed', error);
+      });
+    }, { once: true });
+  }
+
+  const contentVersionHref = document.body.dataset.contentVersionHref || '';
+  const contentUpdateHref = document.body.dataset.contentUpdateHref || '';
+  const loadContentVersionState = async () => {
+    if (!contentVersionHref || !contentUpdateHref) return;
+    try {
+      const [versionResponse, updateResponse] = await Promise.all([
+        fetch(contentVersionHref),
+        fetch(contentUpdateHref),
+      ]);
+      const versionData = await versionResponse.json();
+      const updateData = await updateResponse.json();
+      if (versionData && versionData.version) {
+        localStorage.setItem('content::embeddedVersion', String(versionData.version));
+      }
+      const remoteConfig = updateData && updateData.remote ? updateData.remote : null;
+      if (remoteConfig && remoteConfig.enabled && remoteConfig.manifestUrl) {
+        fetch(remoteConfig.manifestUrl).then((response) => response.json()).then((remoteMeta) => {
+          const remoteVersion = remoteMeta && remoteMeta.version ? String(remoteMeta.version) : '';
+          if (remoteVersion) {
+            localStorage.setItem('content::remoteVersion', remoteVersion);
+            if (versionData && versionData.version && remoteVersion !== String(versionData.version)) {
+              console.info('[content-update] remote version available', remoteVersion);
+            }
+          }
+        }).catch((error) => {
+          console.warn('[content-update] remote version check skipped', error);
+        });
+      }
+    } catch (error) {
+      console.warn('[content-update] embedded version load skipped', error);
+    }
+  };
+  loadContentVersionState();
 
   document.querySelectorAll('[data-global-tree-layout]').forEach((layout) => {
     const treeToggle = document.querySelector('[data-global-tree-toggle]');
@@ -1354,7 +1774,7 @@ window.addEventListener('DOMContentLoaded', async () => {
     const response = await fetch('../_data/search-core.json');
     entries = await response.json();
   } catch (error) {
-    results.innerHTML = '<p class="search-empty">搜索索引加载失败，请通过本地静态服务访问 html 目录。</p>';
+    results.innerHTML = '<p class="search-empty">搜索索引暂时不可用。若当前处于离线状态，请先联网打开一次以完成缓存。</p>';
     return;
   }
   const render = (items) => {
@@ -1674,6 +2094,33 @@ for route in routes:
     sitemap.append(f'  <url><loc>/{loc}</loc></url>')
 sitemap.append('</urlset>')
 (HTML_ROOT / 'sitemap.xml').write_text('\n'.join(sitemap), encoding='utf-8')
+
+pwa_manifest = build_pwa_manifest()
+PWA_MANIFEST_FILE.write_text(json.dumps(pwa_manifest, ensure_ascii=False, indent=2), encoding='utf-8')
+
+precache_paths = [
+    *[rel_from_html_root(route) for route in routes],
+    rel_from_html_root(PWA_MANIFEST_FILE),
+    rel_from_html_root(HTML_ROOT / 'sitemap.xml'),
+]
+for asset_root in [ASSETS_DIR, DATA_DIR]:
+    for file_path in sorted(asset_root.glob('**/*')):
+        if file_path.is_file():
+            precache_paths.append(rel_from_html_root(file_path))
+precache_paths.append(rel_from_html_root(APP_BUNDLE_META_FILE))
+precache_paths.append(rel_from_html_root(CONTENT_VERSION_FILE))
+precache_paths.append(rel_from_html_root(CONTENT_UPDATE_FILE))
+precache_paths = sorted(set(precache_paths))
+
+app_bundle_meta = build_app_bundle_meta(routes, precache_paths)
+APP_BUNDLE_META_FILE.write_text(json.dumps(app_bundle_meta, ensure_ascii=False, indent=2), encoding='utf-8')
+
+content_version_meta, content_update_meta = build_content_release_meta(precache_paths)
+CONTENT_VERSION_FILE.write_text(json.dumps(content_version_meta, ensure_ascii=False, indent=2), encoding='utf-8')
+CONTENT_UPDATE_FILE.write_text(json.dumps(content_update_meta, ensure_ascii=False, indent=2), encoding='utf-8')
+
+SERVICE_WORKER_FILE.write_text(build_service_worker_script(precache_paths), encoding='utf-8')
+
 MERMAID_ERROR_FILE.write_text(json.dumps(renderer.errors, ensure_ascii=False, indent=2), encoding='utf-8')
 
 print('Generated HTML pages:', len(routes))

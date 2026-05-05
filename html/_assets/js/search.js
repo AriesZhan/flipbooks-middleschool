@@ -9,7 +9,7 @@ window.addEventListener('DOMContentLoaded', async () => {
     const response = await fetch('../_data/search-core.json');
     entries = await response.json();
   } catch (error) {
-    results.innerHTML = '<p class="search-empty">搜索索引加载失败，请通过本地静态服务访问 html 目录。</p>';
+    results.innerHTML = '<p class="search-empty">搜索索引暂时不可用。若当前处于离线状态，请先联网打开一次以完成缓存。</p>';
     return;
   }
   const render = (items) => {

@@ -5,6 +5,51 @@ window.addEventListener('DOMContentLoaded', () => {
   footer.innerHTML = '<div>Generated from <code>content/math</code> · Apple-inspired educational reading UI</div>';
   document.body.appendChild(footer);
 
+  const serviceWorkerHref = document.body.dataset.swHref || '';
+  if ('serviceWorker' in navigator && serviceWorkerHref) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register(serviceWorkerHref).then((registration) => {
+        console.info('[pwa] service worker ready', registration.scope);
+      }).catch((error) => {
+        console.error('[pwa] service worker registration failed', error);
+      });
+    }, { once: true });
+  }
+
+  const contentVersionHref = document.body.dataset.contentVersionHref || '';
+  const contentUpdateHref = document.body.dataset.contentUpdateHref || '';
+  const loadContentVersionState = async () => {
+    if (!contentVersionHref || !contentUpdateHref) return;
+    try {
+      const [versionResponse, updateResponse] = await Promise.all([
+        fetch(contentVersionHref),
+        fetch(contentUpdateHref),
+      ]);
+      const versionData = await versionResponse.json();
+      const updateData = await updateResponse.json();
+      if (versionData && versionData.version) {
+        localStorage.setItem('content::embeddedVersion', String(versionData.version));
+      }
+      const remoteConfig = updateData && updateData.remote ? updateData.remote : null;
+      if (remoteConfig && remoteConfig.enabled && remoteConfig.manifestUrl) {
+        fetch(remoteConfig.manifestUrl).then((response) => response.json()).then((remoteMeta) => {
+          const remoteVersion = remoteMeta && remoteMeta.version ? String(remoteMeta.version) : '';
+          if (remoteVersion) {
+            localStorage.setItem('content::remoteVersion', remoteVersion);
+            if (versionData && versionData.version && remoteVersion !== String(versionData.version)) {
+              console.info('[content-update] remote version available', remoteVersion);
+            }
+          }
+        }).catch((error) => {
+          console.warn('[content-update] remote version check skipped', error);
+        });
+      }
+    } catch (error) {
+      console.warn('[content-update] embedded version load skipped', error);
+    }
+  };
+  loadContentVersionState();
+
   document.querySelectorAll('[data-global-tree-layout]').forEach((layout) => {
     const treeToggle = document.querySelector('[data-global-tree-toggle]');
     const treePanel = layout.querySelector('[data-global-tree-panel]');
