@@ -1,5 +1,5 @@
 {
-  "currentVersion": "40c21ac89efb",
+  "currentVersion": "d7b3e5d5eb82",
   "embeddedVersionFile": "english/_data/content-version.json",
   "appBundleMeta": "english/_data/app-bundle.json",
   "remote": {
@@ -11,7 +11,7 @@
   "package": {
     "entryHtml": "english/index.html",
     "integrityAlgorithm": "sha256",
-    "bundleDigest": "63119a09016e1d5e7f7afb11047851f6720b867dd524ab55b9393dad82e5007b",
+    "bundleDigest": "ac2e5759342726382a2722d0458ad261dcbd4292201a4696552b41d603dd3181",
     "fileCount": 476,
     "precacheCount": 478
   },
@@ -23,6 +23,6 @@
   },
   "rollback": {
     "enabled": true,
-    "fallbackVersion": "40c21ac89efb"
+    "fallbackVersion": "d7b3e5d5eb82"
   }
 }

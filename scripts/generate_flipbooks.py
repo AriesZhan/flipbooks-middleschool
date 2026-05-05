@@ -949,6 +949,7 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
     content_version_href = rel_href(page_output, CONTENT_VERSION_FILE)
     content_update_href = rel_href(page_output, CONTENT_UPDATE_FILE)
     search_index_href = rel_href(page_output, SUBJECT_DATA_DIR / 'search-core.json')
+    portal_href = rel_href(page_output, HTML_ROOT / 'index.html')
     script_tags = f'<script defer src="{site_js}"></script>'
     if extra_scripts:
         for script_path in extra_scripts:
@@ -972,6 +973,7 @@ def page_shell(page_output: Path, title: str, body: str, *, page_class: str = ''
     <div class="site-header__inner">
       <a class="site-header__brand" href="{home_href}">{html.escape(APP_DISPLAY_NAME)}</a>
       <nav class="site-header__nav" aria-label="主导航">
+        <a href="{portal_href}">统一入口</a>
         <a href="{home_href}">首页</a>
         <a href="{search_href}">搜索</a>
       </nav>

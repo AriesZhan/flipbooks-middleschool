@@ -1,7 +1,7 @@
 {
-  "version": "92d850ed761d",
-  "contentDigest": "3ca110adaaa8c036c9a73184e6ee0f43c57692f10ec19ed36edeeaf159093a01",
-  "bundleDigest": "17b86a0da3ebd630a76495342217f442901b75819e168182df1370633034aa50",
+  "version": "003335f69dea",
+  "contentDigest": "d041c27639c73e1980760751037898e1585db9f9c97d0a638984068c84d15eb3",
+  "bundleDigest": "8974d26f169de86000e8b9e4116c95ee5c9b40921c7a71b91967fbf89e59b5e9",
   "contentFileCount": 465,
   "bundleFileCount": 751,
   "entryHtml": "index.html",
@@ -13,9 +13,9 @@
       "contentDigest": "3d50db341d0c893f0eb6aa402dc45c1ac88fa30e923712944c06847690735f02"
     },
     "english": {
-      "version": "40c21ac89efb",
+      "version": "d7b3e5d5eb82",
       "entryHtml": "english/index.html",
-      "contentDigest": "40c21ac89efbb5c2d389f3c5ab698d62e89dcbe3027d1e67658c3fbfd0c7edbb"
+      "contentDigest": "d7b3e5d5eb82528355952e42077a6967179219b91a622b0c6f1918053cdc184d"
     }
   }
 }
