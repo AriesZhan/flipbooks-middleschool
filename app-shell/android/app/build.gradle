@@ -14,32 +14,35 @@ def envOrProperty = { String key ->
     return null
 }
 
-def releaseStorePath = envOrProperty('ANDROID_KEYSTORE_PATH')
+def releaseStorePath = envOrProperty('ANDROID_KEYSTORE_PATH') ?: envOrProperty('ANDROID_KEYSTORE_FILE')
 def releaseStorePassword = envOrProperty('ANDROID_KEYSTORE_PASSWORD')
 def releaseKeyAlias = envOrProperty('ANDROID_KEY_ALIAS')
 def releaseKeyPassword = envOrProperty('ANDROID_KEY_PASSWORD')
 def debugKeystore = new File(System.getProperty('user.home'), '.android/debug.keystore')
-def hasCustomReleaseSigning = [releaseStorePath, releaseStorePassword, releaseKeyAlias, releaseKeyPassword].any { it }
+def hasAnyCustomReleaseSigning = [releaseStorePath, releaseStorePassword, releaseKeyAlias, releaseKeyPassword].any { it }
+def hasCompleteCustomReleaseSigning = [releaseStorePath, releaseStorePassword, releaseKeyAlias, releaseKeyPassword].every { it }
+def releaseStoreFile = releaseStorePath ? file(releaseStorePath) : null
+def hasUsableCustomReleaseSigning = hasCompleteCustomReleaseSigning && releaseStoreFile.exists()
 
-if (hasCustomReleaseSigning && ![releaseStorePath, releaseStorePassword, releaseKeyAlias, releaseKeyPassword].every { it }) {
+if (hasAnyCustomReleaseSigning && !hasCompleteCustomReleaseSigning) {
     throw new GradleException('Release signing requires ANDROID_KEYSTORE_PATH, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, and ANDROID_KEY_PASSWORD together.')
 }
 
-if (hasCustomReleaseSigning && !file(releaseStorePath).exists()) {
-    throw new GradleException("ANDROID_KEYSTORE_PATH does not exist: ${releaseStorePath}")
+if (hasCompleteCustomReleaseSigning && !hasUsableCustomReleaseSigning) {
+    logger.warn("ANDROID_KEYSTORE_PATH does not exist: ${releaseStorePath}. Falling back to ~/.android/debug.keystore for this build.")
 }
 
-if (!hasCustomReleaseSigning && !debugKeystore.exists()) {
+if (!hasUsableCustomReleaseSigning && !debugKeystore.exists()) {
     throw new GradleException('No signing config found. Provide ANDROID_KEYSTORE_* variables or create ~/.android/debug.keystore.')
 }
 
 android {
     namespace "com.arieszhan.flipbooksmiddleschool"
-    compileSdk rootProject.ext.compileSdkVersion
+    compileSdk (rootProject.ext.has('compileSdkVersion') ? rootProject.ext.compileSdkVersion : 35)
     signingConfigs {
         release {
-            if (hasCustomReleaseSigning) {
-                storeFile file(releaseStorePath)
+            if (hasUsableCustomReleaseSigning) {
+                storeFile releaseStoreFile
                 storePassword releaseStorePassword
                 keyAlias releaseKeyAlias
                 keyPassword releaseKeyPassword
@@ -53,8 +56,8 @@ android {
     }
     defaultConfig {
         applicationId "com.arieszhan.flipbooksmiddleschool"
-        minSdkVersion rootProject.ext.minSdkVersion
-        targetSdkVersion rootProject.ext.targetSdkVersion
+        minSdkVersion (rootProject.ext.has('minSdkVersion') ? rootProject.ext.minSdkVersion : 23)
+        targetSdkVersion (rootProject.ext.has('targetSdkVersion') ? rootProject.ext.targetSdkVersion : 35)
         versionCode 1
         versionName "1.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
