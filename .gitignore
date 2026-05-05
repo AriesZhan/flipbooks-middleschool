@@ -1,0 +1,9 @@
+test/tmp/
+app-shell/node_modules/
+app-shell/.capacitor/
+app-shell/android/.gradle/
+app-shell/android/build/
+app-shell/android/app/build/
+app-shell/ios/App/App/public/
+app-shell/ios/App/build/
+app-shell/dist/
