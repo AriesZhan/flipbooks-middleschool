@@ -1,0 +1,21 @@
+{
+  "version": "92d850ed761d",
+  "contentDigest": "3ca110adaaa8c036c9a73184e6ee0f43c57692f10ec19ed36edeeaf159093a01",
+  "bundleDigest": "17b86a0da3ebd630a76495342217f442901b75819e168182df1370633034aa50",
+  "contentFileCount": 465,
+  "bundleFileCount": 751,
+  "entryHtml": "index.html",
+  "appBundleMeta": "_data/app-bundle.json",
+  "subjects": {
+    "math": {
+      "version": "3d50db341d0c",
+      "entryHtml": "math/index.html",
+      "contentDigest": "3d50db341d0c893f0eb6aa402dc45c1ac88fa30e923712944c06847690735f02"
+    },
+    "english": {
+      "version": "40c21ac89efb",
+      "entryHtml": "english/index.html",
+      "contentDigest": "40c21ac89efbb5c2d389f3c5ab698d62e89dcbe3027d1e67658c3fbfd0c7edbb"
+    }
+  }
+}

@@ -1,0 +1,275 @@
+[
+  {
+    "id": "g8-v1-c01-p01",
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第十一章 三角形</h2><p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p>",
+    "ownerId": "g8-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "cover",
+    "pageRange": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p02",
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p>",
+    "ownerId": "g8-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-summary",
+    "pageRange": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p03",
+    "pageNo": 3,
+    "label": "几何示意图",
+    "html": "<div class=\"page-tag\">几何示意图</div><h2>第十一章 三角形</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><polygon stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"rgba(0,113,227,0.06)\" points=\"72.00,172.00 270.00,172.00 170.00,54.00\" /><circle cx=\"72.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"62.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"270.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"280.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><circle cx=\"170.0\" cy=\"54.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"170.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><text x=\"170.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">△ABC</text></svg></figure>",
+    "ownerId": "g8-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-diagram",
+    "pageRange": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p04",
+    "pageNo": 4,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>三角形按边可分为不等边三角形、等腰三角形、等边三角形；按角可分为锐角、直角、钝角三角形。</li><li>三角形任意两边之和大于第三边，任意两边之差小于第三边。</li><li>三角形内角和恒等于 <code>180°</code>，外角等于与它不相邻的两个内角之和。</li><li>多边形内角和公式为 <code>(n-2)×180°</code>，本质上是把多边形分割成若干个三角形。</li><li>三角形知识是后续全等、相似、勾股定理、三角函数的基础。</li></ol>",
+    "ownerId": "g8-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-detail",
+    "pageRange": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p05",
+    "pageNo": 5,
+    "label": "三角形的概念与分类",
+    "html": "<div class=\"page-tag\">知识点</div><h2>三角形的概念与分类</h2><p>从边和角两个角度认识三角形的基本类型。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p>",
+    "ownerId": "g8-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      5,
+      8
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p06",
+    "pageNo": 6,
+    "label": "三角形的概念与分类 · 几何示意图",
+    "html": "<div class=\"page-tag\">几何示意图</div><h2>三角形的概念与分类</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"220\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"三角形示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"72.0\" y1=\"160.0\" x2=\"252.0\" y2=\"160.0\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"252.0\" y1=\"160.0\" x2=\"162.0\" y2=\"48.0\" /><line stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"162.0\" y1=\"48.0\" x2=\"72.0\" y2=\"160.0\" /><circle cx=\"72.0\" cy=\"160.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"62.0\" y=\"178.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"252.0\" cy=\"160.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"262.0\" y=\"178.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><circle cx=\"162.0\" cy=\"48.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"162.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><text x=\"162.0\" y=\"192.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">三角形 ABC</text></svg></figure>",
+    "ownerId": "g8-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      5,
+      8
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p07",
+    "pageNo": 7,
+    "label": "三角形的概念与分类 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>三角形的概念与分类</h2><ul><li>三角形按边可分为不等边三角形、等腰三角形、等边三角形；按角可分为锐角、直角、钝角三角形。</li></ul>",
+    "ownerId": "g8-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      5,
+      8
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p08",
+    "pageNo": 8,
+    "label": "三角形的概念与分类 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>三角形的概念与分类</h2><p><strong>示例 1（初级）</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：已知 <code>∠AOB=120°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把一个角分成相等的两部分</li><li>所以 <code>∠AOC=120°÷2=60°</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：两条平行线被第三条直线所截，同位角为 <code>(3x-10)°</code>，内错角为 <code>(2x+20)°</code>。求 <code>x</code>，并求这两个角的度数。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线性质：同位角相等（也可用内错角相等）</li><li>列方程 <code>3x-10=2x+20</code>，解得 <code>x=30</code></li><li>代回得角度为 <code>3×30-10=80°</code>（另一个也为 <code>80°</code>）</li></ul>",
+    "ownerId": "g8-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      5,
+      8
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p09",
+    "pageNo": 9,
+    "label": "三边关系",
+    "html": "<div class=\"page-tag\">知识点</div><h2>三边关系</h2><p>理解三角形构成时边长需要满足的条件。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p>",
+    "ownerId": "g8-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      9,
+      12
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p10",
+    "pageNo": 10,
+    "label": "三边关系 · 几何示意图",
+    "html": "<div class=\"page-tag\">几何示意图</div><h2>三边关系</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><polygon stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"rgba(0,113,227,0.06)\" points=\"72.00,172.00 270.00,172.00 170.00,54.00\" /><circle cx=\"72.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"62.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"270.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"280.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><circle cx=\"170.0\" cy=\"54.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"170.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><text x=\"170.0\" y=\"188.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">a</text><text x=\"238.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">b</text><text x=\"102.0\" y=\"108.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">c</text></svg></figure>",
+    "ownerId": "g8-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      9,
+      12
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p11",
+    "pageNo": 11,
+    "label": "三边关系 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>三边关系</h2><ul><li>三角形任意两边之和大于第三边，任意两边之差小于第三边。</li></ul>",
+    "ownerId": "g8-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      9,
+      12
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p12",
+    "pageNo": 12,
+    "label": "三边关系 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>三边关系</h2><p><strong>示例 1（初级）</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：已知 <code>∠AOB=120°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把一个角分成相等的两部分</li><li>所以 <code>∠AOC=120°÷2=60°</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：两条平行线被第三条直线所截，同位角为 <code>(3x-10)°</code>，内错角为 <code>(2x+20)°</code>。求 <code>x</code>，并求这两个角的度数。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线性质：同位角相等（也可用内错角相等）</li><li>列方程 <code>3x-10=2x+20</code>，解得 <code>x=30</code></li><li>代回得角度为 <code>3×30-10=80°</code>（另一个也为 <code>80°</code>）</li></ul>",
+    "ownerId": "g8-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      9,
+      12
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p13",
+    "pageNo": 13,
+    "label": "内角和与外角性质",
+    "html": "<div class=\"page-tag\">知识点</div><h2>内角和与外角性质</h2><p>掌握三角形角之间最核心的数量关系。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p>",
+    "ownerId": "g8-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      13,
+      16
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p14",
+    "pageNo": 14,
+    "label": "内角和与外角性质 · 几何示意图",
+    "html": "<div class=\"page-tag\">几何示意图</div><h2>内角和与外角性质</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><polygon stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"rgba(0,113,227,0.06)\" points=\"72.00,172.00 270.00,172.00 170.00,54.00\" /><line stroke=\"#0071e3\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" marker-end=\"url(#geo-arrow)\" x1=\"270.0\" y1=\"172.0\" x2=\"338.0\" y2=\"172.0\" /><path stroke=\"#0071e3\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" d=\"M 253.19 152.16 A 26.00 26.00 0 0 1 296.00 172.00\" /><circle cx=\"72.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"62.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"270.0\" cy=\"172.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"280.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><circle cx=\"170.0\" cy=\"54.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"170.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><text x=\"286.8161423542591\" y=\"135.7065108274047\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">外角</text><text x=\"170.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">△ABC</text></svg></figure>",
+    "ownerId": "g8-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      13,
+      16
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p15",
+    "pageNo": 15,
+    "label": "内角和与外角性质 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>内角和与外角性质</h2><ul><li>三角形内角和恒等于 <code>180°</code>，外角等于与它不相邻的两个内角之和。</li></ul>",
+    "ownerId": "g8-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      16
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p16",
+    "pageNo": 16,
+    "label": "内角和与外角性质 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>内角和与外角性质</h2><p><strong>示例 1（初级）</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：已知 <code>∠AOB=120°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把一个角分成相等的两部分</li><li>所以 <code>∠AOC=120°÷2=60°</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：两条平行线被第三条直线所截，同位角为 <code>(3x-10)°</code>，内错角为 <code>(2x+20)°</code>。求 <code>x</code>，并求这两个角的度数。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线性质：同位角相等（也可用内错角相等）</li><li>列方程 <code>3x-10=2x+20</code>，解得 <code>x=30</code></li><li>代回得角度为 <code>3×30-10=80°</code>（另一个也为 <code>80°</code>）</li></ul>",
+    "ownerId": "g8-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      16
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p17",
+    "pageNo": 17,
+    "label": "多边形内角和",
+    "html": "<div class=\"page-tag\">知识点</div><h2>多边形内角和</h2><p>把三角形知识推广到更一般的多边形。</p>\n<p>三角形是最基本的封闭平面图形之一，本章重点研究三角形分类、三边关系、内角和、外角性质以及多边形内角和公式。</p>",
+    "ownerId": "g8-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      17,
+      20
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p18",
+    "pageNo": 18,
+    "label": "多边形内角和 · 几何示意图",
+    "html": "<div class=\"page-tag\">几何示意图</div><h2>多边形内角和</h2><figure class=\"diagram-block diagram-block--geometry\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"240\" viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"几何示意图\"><defs><marker id=\"geo-arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M 0 0 L 8 4 L 0 8 z\" fill=\"#0071e3\" /></marker></defs><rect width=\"100%\" height=\"100%\" rx=\"20\" fill=\"#fbfbfd\" /><polygon stroke=\"#1d1d1f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"rgba(0,113,227,0.1)\" points=\"70.00,164.00 132.00,62.00 246.00,62.00 308.00,164.00 188.00,204.00\" /><line stroke=\"#0071e3\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"70.0\" y1=\"164.0\" x2=\"246.0\" y2=\"62.0\" /><line stroke=\"#0071e3\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" x1=\"70.0\" y1=\"164.0\" x2=\"308.0\" y2=\"164.0\" /><circle cx=\"70.0\" cy=\"164.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"60.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">A</text><circle cx=\"132.0\" cy=\"62.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"132.0\" y=\"48.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">B</text><circle cx=\"246.0\" cy=\"62.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"246.0\" y=\"48.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">C</text><circle cx=\"308.0\" cy=\"164.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"318.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">D</text><circle cx=\"188.0\" cy=\"204.0\" r=\"4.5\" fill=\"#1d1d1f\" /><text x=\"188.0\" y=\"224.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#1d1d1f\">E</text><text x=\"198.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"SF Pro Text, PingFang SC, Arial, sans-serif\" font-size=\"15\" fill=\"#0071e3\">分割成 3 个三角形</text></svg></figure>",
+    "ownerId": "g8-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-diagram",
+    "pageRange": [
+      17,
+      20
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p19",
+    "pageNo": 19,
+    "label": "多边形内角和 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>多边形内角和</h2><ul><li>多边形内角和公式为 <code>(n-2)×180°</code>，本质上是把多边形分割成若干个三角形。</li><li>三角形知识是后续全等、相似、勾股定理、三角函数的基础。</li></ul>",
+    "ownerId": "g8-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      17,
+      20
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p20",
+    "pageNo": 20,
+    "label": "多边形内角和 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>多边形内角和</h2><p><strong>示例 1（初级）</strong>：在三角形中，已知两个内角分别为 <code>50°</code> 和 <code>65°</code>，求第三个内角。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>三角形内角和为 <code>180°</code></li><li>第三个角 <code>=180°-50°-65°=65°</code></li><li>所以该三角形还是等腰三角形。</li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：已知 <code>∠AOB=120°</code>，<code>OC</code> 是 <code>∠AOB</code> 的角平分线，求 <code>∠AOC</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>角平分线把一个角分成相等的两部分</li><li>所以 <code>∠AOC=120°÷2=60°</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：两条平行线被第三条直线所截，同位角为 <code>(3x-10)°</code>，内错角为 <code>(2x+20)°</code>。求 <code>x</code>，并求这两个角的度数。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>平行线性质：同位角相等（也可用内错角相等）</li><li>列方程 <code>3x-10=2x+20</code>，解得 <code>x=30</code></li><li>代回得角度为 <code>3×30-10=80°</code>（另一个也为 <code>80°</code>）</li></ul>",
+    "ownerId": "g8-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      17,
+      20
+    ]
+  },
+  {
+    "id": "g8-v1-c01-p21",
+    "pageNo": 21,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
+    "ownerId": "g8-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-outro",
+    "pageRange": [
+      21,
+      21
+    ]
+  }
+]

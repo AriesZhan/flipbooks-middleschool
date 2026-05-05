@@ -1,0 +1,249 @@
+[
+  {
+    "id": "g9-v1-c01-p01",
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第二十一章 一元二次方程</h2><p>一元二次方程把代数模型提升到二次层次，常见解法包括配方法、公式法、因式分解法和直接开平方法。</p>",
+    "ownerId": "g9-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "cover",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p02",
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>一元二次方程把代数模型提升到二次层次，常见解法包括配方法、公式法、因式分解法和直接开平方法。</p>",
+    "ownerId": "g9-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-summary",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p03",
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>一元二次方程的一般形式是 <code>ax²+bx+c=0(a≠0)</code>。</li><li>对于可配成完全平方的方程，可优先使用配方法；能分解因式时用因式分解法更快捷。</li><li>求根公式 <code>x=[-b±√(b²-4ac)]/(2a)</code> 适用于一般情形。</li><li>判别式 <code>Δ=b²-4ac</code> 可以判断实数根的情况。</li><li>实际应用常涉及面积、利润、增长率、路径优化等问题。</li></ol>",
+    "ownerId": "g9-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-detail",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p04",
+    "pageNo": 4,
+    "label": "一元二次方程的概念",
+    "html": "<div class=\"page-tag\">知识点</div><h2>一元二次方程的概念</h2><p>认识含二次项的代数模型。</p>\n<p>一元二次方程把代数模型提升到二次层次，常见解法包括配方法、公式法、因式分解法和直接开平方法。</p>",
+    "ownerId": "g9-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p05",
+    "pageNo": 5,
+    "label": "一元二次方程的概念 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>一元二次方程的概念</h2><ul><li>一元二次方程的一般形式是 <code>ax²+bx+c=0(a≠0)</code>。</li></ul>",
+    "ownerId": "g9-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p06",
+    "pageNo": 6,
+    "label": "一元二次方程的概念 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>一元二次方程的概念</h2><p><strong>示例 1（初级）</strong>：解方程 <code>x²-5x+6=0</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>因式分解：<code>x²-5x+6=(x-2)(x-3)</code></li><li>所以 <code>x-2=0</code> 或 <code>x-3=0</code></li><li>得 <code>x=2</code> 或 <code>x=3</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：求函数 <code>y=x²+2x-3</code> 的顶点坐标与对称轴。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这里 <code>a=1,b=2</code>，对称轴 <code>x=-b/(2a)=-2/(2×1)=-1</code></li><li>代入 <code>x=-1</code>：<code>y=(-1)²+2×(-1)-3=1-2-3=-4</code></li><li>所以顶点为 <code>(-1,-4)</code>，对称轴为 <code>x=-1</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：抛物线经过点 <code>(0,1)</code>、<code>(1,0)</code>、<code>(2,1)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设 <code>y=ax²+bx+c</code></li><li>代入 <code>(0,1)</code> 得 <code>c=1</code></li><li>代入 <code>(1,0)</code> 得 <code>a+b+1=0</code>，即 <code>a+b=-1</code></li><li>代入 <code>(2,1)</code> 得 <code>4a+2b+1=1</code>，即 <code>2a+b=0</code></li><li>联立解得 <code>a=1,b=-2</code>，所以 <code>y=x²-2x+1=(x-1)²</code></li></ul>",
+    "ownerId": "g9-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p07",
+    "pageNo": 7,
+    "label": "直接开平方法与配方法",
+    "html": "<div class=\"page-tag\">知识点</div><h2>直接开平方法与配方法</h2><p>从结构入手求解特殊与一般二次方程。</p>\n<p>一元二次方程把代数模型提升到二次层次，常见解法包括配方法、公式法、因式分解法和直接开平方法。</p>",
+    "ownerId": "g9-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p08",
+    "pageNo": 8,
+    "label": "直接开平方法与配方法 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>直接开平方法与配方法</h2><ul><li>对于可配成完全平方的方程，可优先使用配方法；能分解因式时用因式分解法更快捷。</li></ul>",
+    "ownerId": "g9-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p09",
+    "pageNo": 9,
+    "label": "直接开平方法与配方法 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>直接开平方法与配方法</h2><p><strong>示例 1（初级）</strong>：解方程 <code>x²-5x+6=0</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>因式分解：<code>x²-5x+6=(x-2)(x-3)</code></li><li>所以 <code>x-2=0</code> 或 <code>x-3=0</code></li><li>得 <code>x=2</code> 或 <code>x=3</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：求函数 <code>y=x²+2x-3</code> 的顶点坐标与对称轴。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这里 <code>a=1,b=2</code>，对称轴 <code>x=-b/(2a)=-2/(2×1)=-1</code></li><li>代入 <code>x=-1</code>：<code>y=(-1)²+2×(-1)-3=1-2-3=-4</code></li><li>所以顶点为 <code>(-1,-4)</code>，对称轴为 <code>x=-1</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：抛物线经过点 <code>(0,1)</code>、<code>(1,0)</code>、<code>(2,1)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设 <code>y=ax²+bx+c</code></li><li>代入 <code>(0,1)</code> 得 <code>c=1</code></li><li>代入 <code>(1,0)</code> 得 <code>a+b+1=0</code>，即 <code>a+b=-1</code></li><li>代入 <code>(2,1)</code> 得 <code>4a+2b+1=1</code>，即 <code>2a+b=0</code></li><li>联立解得 <code>a=1,b=-2</code>，所以 <code>y=x²-2x+1=(x-1)²</code></li></ul>",
+    "ownerId": "g9-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p10",
+    "pageNo": 10,
+    "label": "公式法",
+    "html": "<div class=\"page-tag\">知识点</div><h2>公式法</h2><p>熟练使用求根公式处理标准形式方程。</p>\n<p>一元二次方程把代数模型提升到二次层次，常见解法包括配方法、公式法、因式分解法和直接开平方法。</p>",
+    "ownerId": "g9-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p11",
+    "pageNo": 11,
+    "label": "公式法 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>公式法</h2><ul><li>求根公式 <code>x=[-b±√(b²-4ac)]/(2a)</code> 适用于一般情形。</li></ul>",
+    "ownerId": "g9-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p12",
+    "pageNo": 12,
+    "label": "公式法 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>公式法</h2><p><strong>示例 1（初级）</strong>：解方程 <code>x²-5x+6=0</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>因式分解：<code>x²-5x+6=(x-2)(x-3)</code></li><li>所以 <code>x-2=0</code> 或 <code>x-3=0</code></li><li>得 <code>x=2</code> 或 <code>x=3</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：求函数 <code>y=x²+2x-3</code> 的顶点坐标与对称轴。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这里 <code>a=1,b=2</code>，对称轴 <code>x=-b/(2a)=-2/(2×1)=-1</code></li><li>代入 <code>x=-1</code>：<code>y=(-1)²+2×(-1)-3=1-2-3=-4</code></li><li>所以顶点为 <code>(-1,-4)</code>，对称轴为 <code>x=-1</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：抛物线经过点 <code>(0,1)</code>、<code>(1,0)</code>、<code>(2,1)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设 <code>y=ax²+bx+c</code></li><li>代入 <code>(0,1)</code> 得 <code>c=1</code></li><li>代入 <code>(1,0)</code> 得 <code>a+b+1=0</code>，即 <code>a+b=-1</code></li><li>代入 <code>(2,1)</code> 得 <code>4a+2b+1=1</code>，即 <code>2a+b=0</code></li><li>联立解得 <code>a=1,b=-2</code>，所以 <code>y=x²-2x+1=(x-1)²</code></li></ul>",
+    "ownerId": "g9-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p13",
+    "pageNo": 13,
+    "label": "因式分解法",
+    "html": "<div class=\"page-tag\">知识点</div><h2>因式分解法</h2><p>把方程转化为积为零的形式。</p>\n<p>一元二次方程把代数模型提升到二次层次，常见解法包括配方法、公式法、因式分解法和直接开平方法。</p>",
+    "ownerId": "g9-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p14",
+    "pageNo": 14,
+    "label": "因式分解法 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>因式分解法</h2><ul><li>判别式 <code>Δ=b²-4ac</code> 可以判断实数根的情况。</li></ul>",
+    "ownerId": "g9-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p15",
+    "pageNo": 15,
+    "label": "因式分解法 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>因式分解法</h2><p><strong>示例 1（初级）</strong>：解方程 <code>x²-5x+6=0</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>因式分解：<code>x²-5x+6=(x-2)(x-3)</code></li><li>所以 <code>x-2=0</code> 或 <code>x-3=0</code></li><li>得 <code>x=2</code> 或 <code>x=3</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：求函数 <code>y=x²+2x-3</code> 的顶点坐标与对称轴。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这里 <code>a=1,b=2</code>，对称轴 <code>x=-b/(2a)=-2/(2×1)=-1</code></li><li>代入 <code>x=-1</code>：<code>y=(-1)²+2×(-1)-3=1-2-3=-4</code></li><li>所以顶点为 <code>(-1,-4)</code>，对称轴为 <code>x=-1</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：抛物线经过点 <code>(0,1)</code>、<code>(1,0)</code>、<code>(2,1)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设 <code>y=ax²+bx+c</code></li><li>代入 <code>(0,1)</code> 得 <code>c=1</code></li><li>代入 <code>(1,0)</code> 得 <code>a+b+1=0</code>，即 <code>a+b=-1</code></li><li>代入 <code>(2,1)</code> 得 <code>4a+2b+1=1</code>，即 <code>2a+b=0</code></li><li>联立解得 <code>a=1,b=-2</code>，所以 <code>y=x²-2x+1=(x-1)²</code></li></ul>",
+    "ownerId": "g9-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p16",
+    "pageNo": 16,
+    "label": "应用建模",
+    "html": "<div class=\"page-tag\">知识点</div><h2>应用建模</h2><p>在面积、增长率等情境中建立二次方程。</p>\n<p>一元二次方程把代数模型提升到二次层次，常见解法包括配方法、公式法、因式分解法和直接开平方法。</p>",
+    "ownerId": "g9-v1-c01-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p17",
+    "pageNo": 17,
+    "label": "应用建模 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>应用建模</h2><ul><li>实际应用常涉及面积、利润、增长率、路径优化等问题。</li></ul>",
+    "ownerId": "g9-v1-c01-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p18",
+    "pageNo": 18,
+    "label": "应用建模 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>应用建模</h2><p><strong>示例 1（初级）</strong>：解方程 <code>x²-5x+6=0</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>因式分解：<code>x²-5x+6=(x-2)(x-3)</code></li><li>所以 <code>x-2=0</code> 或 <code>x-3=0</code></li><li>得 <code>x=2</code> 或 <code>x=3</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：求函数 <code>y=x²+2x-3</code> 的顶点坐标与对称轴。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这里 <code>a=1,b=2</code>，对称轴 <code>x=-b/(2a)=-2/(2×1)=-1</code></li><li>代入 <code>x=-1</code>：<code>y=(-1)²+2×(-1)-3=1-2-3=-4</code></li><li>所以顶点为 <code>(-1,-4)</code>，对称轴为 <code>x=-1</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：抛物线经过点 <code>(0,1)</code>、<code>(1,0)</code>、<code>(2,1)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设 <code>y=ax²+bx+c</code></li><li>代入 <code>(0,1)</code> 得 <code>c=1</code></li><li>代入 <code>(1,0)</code> 得 <code>a+b+1=0</code>，即 <code>a+b=-1</code></li><li>代入 <code>(2,1)</code> 得 <code>4a+2b+1=1</code>，即 <code>2a+b=0</code></li><li>联立解得 <code>a=1,b=-2</code>，所以 <code>y=x²-2x+1=(x-1)²</code></li></ul>",
+    "ownerId": "g9-v1-c01-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g9-v1-c01-p19",
+    "pageNo": 19,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
+    "ownerId": "g9-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-outro",
+    "pageRange": [
+      19,
+      19
+    ]
+  }
+]

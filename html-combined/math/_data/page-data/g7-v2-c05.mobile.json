@@ -1,0 +1,249 @@
+[
+  {
+    "id": "g7-v2-c05-p01",
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第九章 不等式与不等式组</h2><p>不等式用来表示“大小范围”的关系，核心在于掌握不等式性质、解集表示与多重条件下的公共范围。</p>",
+    "ownerId": "g7-v2-c05",
+    "ownerType": "chapter",
+    "sectionType": "cover",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p02",
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>不等式用来表示“大小范围”的关系，核心在于掌握不等式性质、解集表示与多重条件下的公共范围。</p>",
+    "ownerId": "g7-v2-c05",
+    "ownerType": "chapter",
+    "sectionType": "chapter-summary",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p03",
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>不等式与方程不同，它的结果通常是一个范围，而不是单个数值。</li><li>不等式两边同时加减同一个数，大小关系不变；同时乘除以负数，不等号方向要改变。</li><li>解一元一次不等式的步骤与解方程相似，但结果要写成解集。</li><li>一元一次不等式组的解是各个不等式解集的公共部分。</li><li>数轴是表示解集最直观的工具，实心点表示取到，空心点表示取不到。</li></ol>",
+    "ownerId": "g7-v2-c05",
+    "ownerType": "chapter",
+    "sectionType": "chapter-detail",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p04",
+    "pageNo": 4,
+    "label": "不等式及其性质",
+    "html": "<div class=\"page-tag\">知识点</div><h2>不等式及其性质</h2><p>理解大小关系在变形中的基本规则。</p>\n<p>不等式用来表示“大小范围”的关系，核心在于掌握不等式性质、解集表示与多重条件下的公共范围。</p>",
+    "ownerId": "g7-v2-c05-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p05",
+    "pageNo": 5,
+    "label": "不等式及其性质 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>不等式及其性质</h2><ul><li>不等式与方程不同，它的结果通常是一个范围，而不是单个数值。</li></ul>",
+    "ownerId": "g7-v2-c05-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p06",
+    "pageNo": 6,
+    "label": "不等式及其性质 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>不等式及其性质</h2><p><strong>示例 1（初级）</strong>：解不等式 <code>2x-3&gt;5</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>移项得 <code>2x&gt;8</code></li><li>两边同时除以 <code>2</code>，得 <code>x&gt;4</code></li><li>解集为 <code>x&gt;4</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul>",
+    "ownerId": "g7-v2-c05-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p07",
+    "pageNo": 7,
+    "label": "一元一次不等式",
+    "html": "<div class=\"page-tag\">知识点</div><h2>一元一次不等式</h2><p>学会求解只含一个未知数的一次不等式。</p>\n<p>不等式用来表示“大小范围”的关系，核心在于掌握不等式性质、解集表示与多重条件下的公共范围。</p>",
+    "ownerId": "g7-v2-c05-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p08",
+    "pageNo": 8,
+    "label": "一元一次不等式 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>一元一次不等式</h2><ul><li>不等式两边同时加减同一个数，大小关系不变；同时乘除以负数，不等号方向要改变。</li></ul>",
+    "ownerId": "g7-v2-c05-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p09",
+    "pageNo": 9,
+    "label": "一元一次不等式 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>一元一次不等式</h2><p><strong>示例 1（初级）</strong>：解不等式 <code>2x-3&gt;5</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>移项得 <code>2x&gt;8</code></li><li>两边同时除以 <code>2</code>，得 <code>x&gt;4</code></li><li>解集为 <code>x&gt;4</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul>",
+    "ownerId": "g7-v2-c05-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p10",
+    "pageNo": 10,
+    "label": "解集的数轴表示",
+    "html": "<div class=\"page-tag\">知识点</div><h2>解集的数轴表示</h2><p>把不等式的解集用数轴直观表示出来。</p>\n<p>不等式用来表示“大小范围”的关系，核心在于掌握不等式性质、解集表示与多重条件下的公共范围。</p>",
+    "ownerId": "g7-v2-c05-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p11",
+    "pageNo": 11,
+    "label": "解集的数轴表示 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>解集的数轴表示</h2><ul><li>解一元一次不等式的步骤与解方程相似，但结果要写成解集。</li></ul>",
+    "ownerId": "g7-v2-c05-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p12",
+    "pageNo": 12,
+    "label": "解集的数轴表示 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>解集的数轴表示</h2><p><strong>示例 1（初级）</strong>：解不等式 <code>2x-3&gt;5</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>移项得 <code>2x&gt;8</code></li><li>两边同时除以 <code>2</code>，得 <code>x&gt;4</code></li><li>解集为 <code>x&gt;4</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul>",
+    "ownerId": "g7-v2-c05-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p13",
+    "pageNo": 13,
+    "label": "一元一次不等式组",
+    "html": "<div class=\"page-tag\">知识点</div><h2>一元一次不等式组</h2><p>综合多个约束条件找出公共解集。</p>\n<p>不等式用来表示“大小范围”的关系，核心在于掌握不等式性质、解集表示与多重条件下的公共范围。</p>",
+    "ownerId": "g7-v2-c05-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p14",
+    "pageNo": 14,
+    "label": "一元一次不等式组 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>一元一次不等式组</h2><ul><li>一元一次不等式组的解是各个不等式解集的公共部分。</li></ul>",
+    "ownerId": "g7-v2-c05-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p15",
+    "pageNo": 15,
+    "label": "一元一次不等式组 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>一元一次不等式组</h2><p><strong>示例 1（初级）</strong>：解不等式 <code>2x-3&gt;5</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>移项得 <code>2x&gt;8</code></li><li>两边同时除以 <code>2</code>，得 <code>x&gt;4</code></li><li>解集为 <code>x&gt;4</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul>",
+    "ownerId": "g7-v2-c05-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p16",
+    "pageNo": 16,
+    "label": "不等式应用",
+    "html": "<div class=\"page-tag\">知识点</div><h2>不等式应用</h2><p>用范围关系描述现实中的限制条件和最值问题。</p>\n<p>不等式用来表示“大小范围”的关系，核心在于掌握不等式性质、解集表示与多重条件下的公共范围。</p>",
+    "ownerId": "g7-v2-c05-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p17",
+    "pageNo": 17,
+    "label": "不等式应用 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>不等式应用</h2><ul><li>数轴是表示解集最直观的工具，实心点表示取到，空心点表示取不到。</li></ul>",
+    "ownerId": "g7-v2-c05-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p18",
+    "pageNo": 18,
+    "label": "不等式应用 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>不等式应用</h2><p><strong>示例 1（初级）</strong>：解不等式 <code>2x-3&gt;5</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>移项得 <code>2x&gt;8</code></li><li>两边同时除以 <code>2</code>，得 <code>x&gt;4</code></li><li>解集为 <code>x&gt;4</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul>",
+    "ownerId": "g7-v2-c05-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g7-v2-c05-p19",
+    "pageNo": 19,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
+    "ownerId": "g7-v2-c05",
+    "ownerType": "chapter",
+    "sectionType": "chapter-outro",
+    "pageRange": [
+      19,
+      19
+    ]
+  }
+]

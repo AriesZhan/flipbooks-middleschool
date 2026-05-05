@@ -1,0 +1,274 @@
+[
+  {
+    "id": "g7-v1-c01-p01",
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第一章 有理数</h2><p>有理数把生活中“相反意义的量”统一到一个数系中，核心内容包括正数与负数、数轴、相反数、绝对值、有理数运算以及科学记数法。学习重点是“符号”和“运算律”。</p>",
+    "ownerId": "g7-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "cover",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p02",
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>有理数把生活中“相反意义的量”统一到一个数系中，核心内容包括正数与负数、数轴、相反数、绝对值、有理数运算以及科学记数法。学习重点是“符号”和“运算律”。</p>",
+    "ownerId": "g7-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-summary",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p03",
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>正数表示大于基准的量，负数表示小于基准的量，<code>0</code> 常作为分界点。</li><li>数轴把数形结合起来：越往右数越大，互为相反数的两个数关于原点对称。</li><li>绝对值表示一个数到原点的距离，因此绝对值一定是非负数。</li><li>有理数加减乘除要重点掌握符号法则；混合运算按“先乘方，再乘除，后加减”的顺序进行。</li><li>科学记数法通常写成 <code>a×10^n</code> 的形式，其中 <code>1≤a&lt;10</code>。</li></ol>",
+    "ownerId": "g7-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-detail",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p04",
+    "pageNo": 4,
+    "label": "正数、负数与 0",
+    "html": "<div class=\"page-tag\">知识点</div><h2>正数、负数与 0</h2><p>用正负数和 0 表示相反意义的量，建立数的方向感。</p>\n<p>有理数把生活中“相反意义的量”统一到一个数系中，核心内容包括正数与负数、数轴、相反数、绝对值、有理数运算以及科学记数法。学习重点是“符号”和“运算律”。</p>",
+    "ownerId": "g7-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p05",
+    "pageNo": 5,
+    "label": "正数、负数与 0 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>正数、负数与 0</h2><ul><li>正数表示大于基准的量，负数表示小于基准的量，<code>0</code> 常作为分界点。</li></ul>",
+    "ownerId": "g7-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p06",
+    "pageNo": 6,
+    "label": "正数、负数与 0 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>正数、负数与 0</h2><p><strong>示例 1（初级）</strong>：计算 <code>-3+5-(-2)×4</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先算乘法：<code>(-2)×4=-8</code></li><li>原式变为 <code>-3+5-(-8)</code></li><li>再化简为 <code>-3+5+8=10</code></li><li>结果：<code>10</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul>",
+    "ownerId": "g7-v1-c01-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p07",
+    "pageNo": 7,
+    "label": "数轴",
+    "html": "<div class=\"page-tag\">知识点</div><h2>数轴</h2><p>借助数轴直观理解数的大小规律与位置关系。</p>\n<p>有理数把生活中“相反意义的量”统一到一个数系中，核心内容包括正数与负数、数轴、相反数、绝对值、有理数运算以及科学记数法。学习重点是“符号”和“运算律”。</p>",
+    "ownerId": "g7-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p08",
+    "pageNo": 8,
+    "label": "数轴 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>数轴</h2><ul><li>数轴把数形结合起来：越往右数越大，互为相反数的两个数关于原点对称。</li></ul>",
+    "ownerId": "g7-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p09",
+    "pageNo": 9,
+    "label": "数轴 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>数轴</h2><p><strong>示例 1（初级）</strong>：计算 <code>-3+5-(-2)×4</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先算乘法：<code>(-2)×4=-8</code></li><li>原式变为 <code>-3+5-(-8)</code></li><li>再化简为 <code>-3+5+8=10</code></li><li>结果：<code>10</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul><div class=\"interactive-widget\" data-interactive-id=\"g7-v1-c01-t02-example-01\"></div><script type=\"application/json\" data-interactive-payload=\"g7-v1-c01-t02-example-01\">{\"id\": \"g7-v1-c01-t02-example-01\", \"type\": \"step-reveal\", \"prompt\": \"计算 -3+5-(-2)×4。\", \"steps\": [\"先算乘法：(-2)×4=-8。\", \"原式化为 -3+5-(-8)。\", \"减去负数等于加上这个数，所以得到 -3+5+8=10。\"], \"hint\": \"先按运算顺序处理乘法，再处理减去负数。\", \"answerPrompt\": \"最终结果是多少？\", \"acceptedAnswers\": [\"10\"], \"keywords\": [\"有理数运算\", \"运算顺序\", \"减去负数\", \"数轴\"], \"mountId\": \"interactive-g7-v1-c01-t02-example-01\", \"fallbackHtml\": \"<p><strong>示例 1（初级）<\\\\/strong>：计算 <code>-3+5-(-2)×4<\\\\/code>。<\\\\/p>\\n<p><strong>解答分析<\\\\/strong>：<\\\\/p>\\n<ul><li>先算乘法：<code>(-2)×4=-8<\\\\/code><\\\\/li><li>原式变为 <code>-3+5-(-8)<\\\\/code><\\\\/li><li>再化简为 <code>-3+5+8=10<\\\\/code><\\\\/li><li>结果：<code>10<\\\\/code><\\\\/li><\\\\/ul>\\n<hr />\\n<p><strong>示例 2（进阶）<\\\\/strong>：解方程 <code>2(3x-1)=5x+7<\\\\/code>。<\\\\/p>\\n<p><strong>解答分析<\\\\/strong>：<\\\\/p>\\n<ul><li>去括号：<code>6x-2=5x+7<\\\\/code><\\\\/li><li>移项：<code>6x-5x=7+2<\\\\/code>，得 <code>x=9<\\\\/code><\\\\/li><\\\\/ul>\\n<hr />\\n<p><strong>示例 3（高级）<\\\\/strong>：已知 <code>x+y=10<\\\\/code>，<code>2x-y=5<\\\\/code>，求 <code>x<\\\\/code> 和 <code>y<\\\\/code>。<\\\\/p>\\n<p><strong>解答分析<\\\\/strong>：<\\\\/p>\\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5<\\\\/code>，得 <code>3x=15<\\\\/code>，所以 <code>x=5<\\\\/code><\\\\/li><li>代入 <code>x+y=10<\\\\/code>：<code>5+y=10<\\\\/code>，得 <code>y=5<\\\\/code><\\\\/li><\\\\/ul>\"}</script>",
+    "ownerId": "g7-v1-c01-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      7,
+      9
+    ],
+    "interactives": [
+      {
+        "id": "g7-v1-c01-t02-example-01",
+        "type": "step-reveal",
+        "prompt": "计算 -3+5-(-2)×4。",
+        "steps": [
+          "先算乘法：(-2)×4=-8。",
+          "原式化为 -3+5-(-8)。",
+          "减去负数等于加上这个数，所以得到 -3+5+8=10。"
+        ],
+        "hint": "先按运算顺序处理乘法，再处理减去负数。",
+        "answerPrompt": "最终结果是多少？",
+        "acceptedAnswers": [
+          "10"
+        ],
+        "keywords": [
+          "有理数运算",
+          "运算顺序",
+          "减去负数",
+          "数轴"
+        ],
+        "mountId": "interactive-g7-v1-c01-t02-example-01",
+        "fallbackHtml": "<p><strong>示例 1（初级）</strong>：计算 <code>-3+5-(-2)×4</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先算乘法：<code>(-2)×4=-8</code></li><li>原式变为 <code>-3+5-(-8)</code></li><li>再化简为 <code>-3+5+8=10</code></li><li>结果：<code>10</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul>"
+      }
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p10",
+    "pageNo": 10,
+    "label": "相反数与绝对值",
+    "html": "<div class=\"page-tag\">知识点</div><h2>相反数与绝对值</h2><p>从对称和距离的角度理解有理数的重要性质。</p>\n<p>有理数把生活中“相反意义的量”统一到一个数系中，核心内容包括正数与负数、数轴、相反数、绝对值、有理数运算以及科学记数法。学习重点是“符号”和“运算律”。</p>",
+    "ownerId": "g7-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p11",
+    "pageNo": 11,
+    "label": "相反数与绝对值 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>相反数与绝对值</h2><ul><li>绝对值表示一个数到原点的距离，因此绝对值一定是非负数。</li></ul>",
+    "ownerId": "g7-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p12",
+    "pageNo": 12,
+    "label": "相反数与绝对值 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>相反数与绝对值</h2><p><strong>示例 1（初级）</strong>：计算 <code>-3+5-(-2)×4</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先算乘法：<code>(-2)×4=-8</code></li><li>原式变为 <code>-3+5-(-8)</code></li><li>再化简为 <code>-3+5+8=10</code></li><li>结果：<code>10</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul>",
+    "ownerId": "g7-v1-c01-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p13",
+    "pageNo": 13,
+    "label": "有理数运算",
+    "html": "<div class=\"page-tag\">知识点</div><h2>有理数运算</h2><p>掌握加减乘除与乘方的符号法则和运算顺序。</p>\n<p>有理数把生活中“相反意义的量”统一到一个数系中，核心内容包括正数与负数、数轴、相反数、绝对值、有理数运算以及科学记数法。学习重点是“符号”和“运算律”。</p>",
+    "ownerId": "g7-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p14",
+    "pageNo": 14,
+    "label": "有理数运算 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>有理数运算</h2><ul><li>有理数加减乘除要重点掌握符号法则；混合运算按“先乘方，再乘除，后加减”的顺序进行。</li></ul>",
+    "ownerId": "g7-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p15",
+    "pageNo": 15,
+    "label": "有理数运算 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>有理数运算</h2><p><strong>示例 1（初级）</strong>：计算 <code>-3+5-(-2)×4</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先算乘法：<code>(-2)×4=-8</code></li><li>原式变为 <code>-3+5-(-8)</code></li><li>再化简为 <code>-3+5+8=10</code></li><li>结果：<code>10</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul>",
+    "ownerId": "g7-v1-c01-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p16",
+    "pageNo": 16,
+    "label": "科学记数法与近似数",
+    "html": "<div class=\"page-tag\">知识点</div><h2>科学记数法与近似数</h2><p>学会简洁表示大数，并理解精确与近似的区别。</p>\n<p>有理数把生活中“相反意义的量”统一到一个数系中，核心内容包括正数与负数、数轴、相反数、绝对值、有理数运算以及科学记数法。学习重点是“符号”和“运算律”。</p>",
+    "ownerId": "g7-v1-c01-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p17",
+    "pageNo": 17,
+    "label": "科学记数法与近似数 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>科学记数法与近似数</h2><ul><li>科学记数法通常写成 <code>a×10^n</code> 的形式，其中 <code>1≤a&lt;10</code>。</li></ul>",
+    "ownerId": "g7-v1-c01-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p18",
+    "pageNo": 18,
+    "label": "科学记数法与近似数 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>科学记数法与近似数</h2><p><strong>示例 1（初级）</strong>：计算 <code>-3+5-(-2)×4</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>先算乘法：<code>(-2)×4=-8</code></li><li>原式变为 <code>-3+5-(-8)</code></li><li>再化简为 <code>-3+5+8=10</code></li><li>结果：<code>10</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：解方程 <code>2(3x-1)=5x+7</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>去括号：<code>6x-2=5x+7</code></li><li>移项：<code>6x-5x=7+2</code>，得 <code>x=9</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：已知 <code>x+y=10</code>，<code>2x-y=5</code>，求 <code>x</code> 和 <code>y</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>两式相加：<code>(x+y)+(2x-y)=10+5</code>，得 <code>3x=15</code>，所以 <code>x=5</code></li><li>代入 <code>x+y=10</code>：<code>5+y=10</code>，得 <code>y=5</code></li></ul>",
+    "ownerId": "g7-v1-c01-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g7-v1-c01-p19",
+    "pageNo": 19,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
+    "ownerId": "g7-v1-c01",
+    "ownerType": "chapter",
+    "sectionType": "chapter-outro",
+    "pageRange": [
+      19,
+      19
+    ]
+  }
+]

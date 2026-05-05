@@ -1,0 +1,249 @@
+[
+  {
+    "id": "g8-v1-c04-p01",
+    "pageNo": 1,
+    "label": "章节封面",
+    "html": "<div class=\"page-tag\">章节封面</div><h2>第十四章 整式的乘法与因式分解</h2><p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>",
+    "ownerId": "g8-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "cover",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p02",
+    "pageNo": 2,
+    "label": "章节概括",
+    "html": "<div class=\"page-tag\">章节概括</div><p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>",
+    "ownerId": "g8-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-summary",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p03",
+    "pageNo": 3,
+    "label": "章节详解",
+    "html": "<div class=\"page-tag\">章节详解</div><ol><li>幂的运算法则包括同底数幂相乘、幂的乘方、积的乘方等。</li><li>整式乘法要注意分配律，特别是多项式与多项式相乘的每一项都不能遗漏。</li><li>常用乘法公式有平方差公式与完全平方公式。</li><li>因式分解是整式乘法的逆过程，常见方法包括提公因式法和公式法。</li><li>因式分解常为分式化简、解方程、求最值等后续内容服务。</li></ol>",
+    "ownerId": "g8-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-detail",
+    "pageRange": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p04",
+    "pageNo": 4,
+    "label": "幂的运算法则",
+    "html": "<div class=\"page-tag\">知识点</div><h2>幂的运算法则</h2><p>统一处理同底数幂、幂的乘方和积的乘方。</p>\n<p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>",
+    "ownerId": "g8-v1-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p05",
+    "pageNo": 5,
+    "label": "幂的运算法则 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>幂的运算法则</h2><ul><li>幂的运算法则包括同底数幂相乘、幂的乘方、积的乘方等。</li></ul>",
+    "ownerId": "g8-v1-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p06",
+    "pageNo": 6,
+    "label": "幂的运算法则 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>幂的运算法则</h2><p><strong>示例 1（初级）</strong>：分解因式 <code>x²-9</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>识别为平方差：<code>x²-3²</code></li><li>按公式 <code>a²-b²=(a+b)(a-b)</code></li><li>得 <code>x²-9=(x+3)(x-3)</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：求函数 <code>y=x²+2x-3</code> 的顶点坐标与对称轴。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这里 <code>a=1,b=2</code>，对称轴 <code>x=-b/(2a)=-2/(2×1)=-1</code></li><li>代入 <code>x=-1</code>：<code>y=(-1)²+2×(-1)-3=1-2-3=-4</code></li><li>所以顶点为 <code>(-1,-4)</code>，对称轴为 <code>x=-1</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：抛物线经过点 <code>(0,1)</code>、<code>(1,0)</code>、<code>(2,1)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设 <code>y=ax²+bx+c</code></li><li>代入 <code>(0,1)</code> 得 <code>c=1</code></li><li>代入 <code>(1,0)</code> 得 <code>a+b+1=0</code>，即 <code>a+b=-1</code></li><li>代入 <code>(2,1)</code> 得 <code>4a+2b+1=1</code>，即 <code>2a+b=0</code></li><li>联立解得 <code>a=1,b=-2</code>，所以 <code>y=x²-2x+1=(x-1)²</code></li></ul>",
+    "ownerId": "g8-v1-c04-t01",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p07",
+    "pageNo": 7,
+    "label": "整式乘法",
+    "html": "<div class=\"page-tag\">知识点</div><h2>整式乘法</h2><p>掌握单项式、多项式之间的乘法规则。</p>\n<p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>",
+    "ownerId": "g8-v1-c04-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p08",
+    "pageNo": 8,
+    "label": "整式乘法 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>整式乘法</h2><ul><li>整式乘法要注意分配律，特别是多项式与多项式相乘的每一项都不能遗漏。</li></ul>",
+    "ownerId": "g8-v1-c04-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p09",
+    "pageNo": 9,
+    "label": "整式乘法 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>整式乘法</h2><p><strong>示例 1（初级）</strong>：分解因式 <code>x²-9</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>识别为平方差：<code>x²-3²</code></li><li>按公式 <code>a²-b²=(a+b)(a-b)</code></li><li>得 <code>x²-9=(x+3)(x-3)</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：求函数 <code>y=x²+2x-3</code> 的顶点坐标与对称轴。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这里 <code>a=1,b=2</code>，对称轴 <code>x=-b/(2a)=-2/(2×1)=-1</code></li><li>代入 <code>x=-1</code>：<code>y=(-1)²+2×(-1)-3=1-2-3=-4</code></li><li>所以顶点为 <code>(-1,-4)</code>，对称轴为 <code>x=-1</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：抛物线经过点 <code>(0,1)</code>、<code>(1,0)</code>、<code>(2,1)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设 <code>y=ax²+bx+c</code></li><li>代入 <code>(0,1)</code> 得 <code>c=1</code></li><li>代入 <code>(1,0)</code> 得 <code>a+b+1=0</code>，即 <code>a+b=-1</code></li><li>代入 <code>(2,1)</code> 得 <code>4a+2b+1=1</code>，即 <code>2a+b=0</code></li><li>联立解得 <code>a=1,b=-2</code>，所以 <code>y=x²-2x+1=(x-1)²</code></li></ul>",
+    "ownerId": "g8-v1-c04-t02",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p10",
+    "pageNo": 10,
+    "label": "乘法公式",
+    "html": "<div class=\"page-tag\">知识点</div><h2>乘法公式</h2><p>用平方差和完全平方公式提高运算效率。</p>\n<p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>",
+    "ownerId": "g8-v1-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p11",
+    "pageNo": 11,
+    "label": "乘法公式 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>乘法公式</h2><ul><li>常用乘法公式有平方差公式与完全平方公式。</li></ul>",
+    "ownerId": "g8-v1-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p12",
+    "pageNo": 12,
+    "label": "乘法公式 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>乘法公式</h2><p><strong>示例 1（初级）</strong>：分解因式 <code>x²-9</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>识别为平方差：<code>x²-3²</code></li><li>按公式 <code>a²-b²=(a+b)(a-b)</code></li><li>得 <code>x²-9=(x+3)(x-3)</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：求函数 <code>y=x²+2x-3</code> 的顶点坐标与对称轴。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这里 <code>a=1,b=2</code>，对称轴 <code>x=-b/(2a)=-2/(2×1)=-1</code></li><li>代入 <code>x=-1</code>：<code>y=(-1)²+2×(-1)-3=1-2-3=-4</code></li><li>所以顶点为 <code>(-1,-4)</code>，对称轴为 <code>x=-1</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：抛物线经过点 <code>(0,1)</code>、<code>(1,0)</code>、<code>(2,1)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设 <code>y=ax²+bx+c</code></li><li>代入 <code>(0,1)</code> 得 <code>c=1</code></li><li>代入 <code>(1,0)</code> 得 <code>a+b+1=0</code>，即 <code>a+b=-1</code></li><li>代入 <code>(2,1)</code> 得 <code>4a+2b+1=1</code>，即 <code>2a+b=0</code></li><li>联立解得 <code>a=1,b=-2</code>，所以 <code>y=x²-2x+1=(x-1)²</code></li></ul>",
+    "ownerId": "g8-v1-c04-t03",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p13",
+    "pageNo": 13,
+    "label": "因式分解",
+    "html": "<div class=\"page-tag\">知识点</div><h2>因式分解</h2><p>把多项式转化为多个整式乘积。</p>\n<p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>",
+    "ownerId": "g8-v1-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p14",
+    "pageNo": 14,
+    "label": "因式分解 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>因式分解</h2><ul><li>因式分解是整式乘法的逆过程，常见方法包括提公因式法和公式法。</li></ul>",
+    "ownerId": "g8-v1-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p15",
+    "pageNo": 15,
+    "label": "因式分解 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>因式分解</h2><p><strong>示例 1（初级）</strong>：分解因式 <code>x²-9</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>识别为平方差：<code>x²-3²</code></li><li>按公式 <code>a²-b²=(a+b)(a-b)</code></li><li>得 <code>x²-9=(x+3)(x-3)</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：求函数 <code>y=x²+2x-3</code> 的顶点坐标与对称轴。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这里 <code>a=1,b=2</code>，对称轴 <code>x=-b/(2a)=-2/(2×1)=-1</code></li><li>代入 <code>x=-1</code>：<code>y=(-1)²+2×(-1)-3=1-2-3=-4</code></li><li>所以顶点为 <code>(-1,-4)</code>，对称轴为 <code>x=-1</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：抛物线经过点 <code>(0,1)</code>、<code>(1,0)</code>、<code>(2,1)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设 <code>y=ax²+bx+c</code></li><li>代入 <code>(0,1)</code> 得 <code>c=1</code></li><li>代入 <code>(1,0)</code> 得 <code>a+b+1=0</code>，即 <code>a+b=-1</code></li><li>代入 <code>(2,1)</code> 得 <code>4a+2b+1=1</code>，即 <code>2a+b=0</code></li><li>联立解得 <code>a=1,b=-2</code>，所以 <code>y=x²-2x+1=(x-1)²</code></li></ul>",
+    "ownerId": "g8-v1-c04-t04",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      13,
+      15
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p16",
+    "pageNo": 16,
+    "label": "因式分解方法",
+    "html": "<div class=\"page-tag\">知识点</div><h2>因式分解方法</h2><p>熟练使用提公因式法和公式法。</p>\n<p>本章把整式运算从“加减”扩展到“乘法与逆向分解”，核心是幂的运算、乘法公式和因式分解方法。</p>",
+    "ownerId": "g8-v1-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-summary",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p17",
+    "pageNo": 17,
+    "label": "因式分解方法 · 讲解",
+    "html": "<div class=\"page-tag\">详细讲解</div><h2>因式分解方法</h2><ul><li>因式分解常为分式化简、解方程、求最值等后续内容服务。</li></ul>",
+    "ownerId": "g8-v1-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-detail",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p18",
+    "pageNo": 18,
+    "label": "因式分解方法 · 示例",
+    "html": "<div class=\"page-tag\">例题解析</div><h2>因式分解方法</h2><p><strong>示例 1（初级）</strong>：分解因式 <code>x²-9</code>。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>识别为平方差：<code>x²-3²</code></li><li>按公式 <code>a²-b²=(a+b)(a-b)</code></li><li>得 <code>x²-9=(x+3)(x-3)</code></li></ul>\n<hr />\n<p><strong>示例 2（进阶）</strong>：求函数 <code>y=x²+2x-3</code> 的顶点坐标与对称轴。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>这里 <code>a=1,b=2</code>，对称轴 <code>x=-b/(2a)=-2/(2×1)=-1</code></li><li>代入 <code>x=-1</code>：<code>y=(-1)²+2×(-1)-3=1-2-3=-4</code></li><li>所以顶点为 <code>(-1,-4)</code>，对称轴为 <code>x=-1</code></li></ul>\n<hr />\n<p><strong>示例 3（高级）</strong>：抛物线经过点 <code>(0,1)</code>、<code>(1,0)</code>、<code>(2,1)</code>，求其解析式。</p>\n<p><strong>解答分析</strong>：</p>\n<ul><li>设 <code>y=ax²+bx+c</code></li><li>代入 <code>(0,1)</code> 得 <code>c=1</code></li><li>代入 <code>(1,0)</code> 得 <code>a+b+1=0</code>，即 <code>a+b=-1</code></li><li>代入 <code>(2,1)</code> 得 <code>4a+2b+1=1</code>，即 <code>2a+b=0</code></li><li>联立解得 <code>a=1,b=-2</code>，所以 <code>y=x²-2x+1=(x-1)²</code></li></ul>",
+    "ownerId": "g8-v1-c04-t05",
+    "ownerType": "topic",
+    "sectionType": "topic-example",
+    "pageRange": [
+      16,
+      18
+    ]
+  },
+  {
+    "id": "g8-v1-c04-p19",
+    "pageNo": 19,
+    "label": "章节收束",
+    "html": "<div class=\"page-tag\">继续学习</div><h2>继续学习</h2><p>可以返回章节目录复习知识点，或继续进入下一章节。</p>",
+    "ownerId": "g8-v1-c04",
+    "ownerType": "chapter",
+    "sectionType": "chapter-outro",
+    "pageRange": [
+      19,
+      19
+    ]
+  }
+]

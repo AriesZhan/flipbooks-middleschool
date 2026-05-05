@@ -22,7 +22,7 @@ from pathlib import Path
 root = Path(os.environ['ROOT_DIR'])
 report_path = Path(os.environ['REPORT_PATH'])
 prepare_log_path = Path(os.environ['PREPARE_LOG_PATH'])
-html_root = root / 'html'
+html_root = root / 'html-combined'
 bundle_path = html_root / '_data' / 'app-bundle.json'
 prepare_script = root / 'scripts' / 'prepare_app_bundle.py'
 
@@ -32,8 +32,8 @@ expected_scalars = {
     'appShellDir': 'app-shell',
     'entryHtml': 'index.html',
     'entryRoute': '/index.html',
-    'contentHome': 'math/index.html',
-    'searchPage': 'math/search.html',
+    'contentHome': 'index.html',
+    'searchPage': 'index.html',
     'webManifest': 'manifest.webmanifest',
     'serviceWorker': 'sw.js',
 }
@@ -43,7 +43,7 @@ for key, expected in expected_scalars.items():
         bundle_errors.append(f'{key}:{bundle.get(key)!r}')
 
 asset_roots = bundle.get('assetRoots', []) if isinstance(bundle.get('assetRoots'), list) else []
-if asset_roots != ['_assets', '_data', 'math']:
+if asset_roots != ['_assets', '_data', 'english', 'math']:
     bundle_errors.append(f'assetRoots:{asset_roots!r}')
 
 whitelist = bundle.get('resourceWhitelist', {}) if isinstance(bundle.get('resourceWhitelist'), dict) else {}
@@ -53,16 +53,17 @@ required_files = {
     'index.html',
     'math/index.html',
     'math/search.html',
+    'english/index.html',
+    'english/search.html',
     'manifest.webmanifest',
     'sw.js',
     'sitemap.xml',
     '_data/app-bundle.json',
-    '_data/manifest.json',
-    '_data/tree.json',
-    '_data/search-core.json',
+    '_data/content-version.json',
+    '_data/content-update.json',
 }
 missing_whitelist_files = sorted(required_files - set(files))
-missing_whitelist_prefixes = sorted({'_assets/', '_data/', 'math/'} - set(prefixes))
+missing_whitelist_prefixes = sorted({'_assets/', '_data/', 'english/', 'math/'} - set(prefixes))
 
 routes = bundle.get('routes', []) if isinstance(bundle.get('routes'), list) else []
 precache_paths = bundle.get('precachePaths', []) if isinstance(bundle.get('precachePaths'), list) else []

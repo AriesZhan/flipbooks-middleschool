@@ -21,7 +21,7 @@ from pathlib import Path
 root = Path(os.environ['ROOT_DIR'])
 report_path = Path(os.environ['REPORT_PATH'])
 prepare_log_path = Path(os.environ['PREPARE_LOG_PATH'])
-html_root = root / 'html'
+html_root = root / 'html-combined'
 
 content_version_path = html_root / '_data' / 'content-version.json'
 content_update_path = html_root / '_data' / 'content-update.json'
@@ -76,8 +76,8 @@ for required in ['_data/content-version.json', '_data/content-update.json']:
 
 app_shell_errors: list[str] = []
 expected_app_shell = {
-    'embeddedVersionFile': '../html/_data/content-version.json',
-    'embeddedUpdateFile': '../html/_data/content-update.json',
+    'embeddedVersionFile': '../html-combined/_data/content-version.json',
+    'embeddedUpdateFile': '../html-combined/_data/content-update.json',
     'activeBundlePointer': 'content-bundles/active.json',
     'versionsDir': 'content-bundles/versions',
     'stagingDir': 'content-bundles/staging',

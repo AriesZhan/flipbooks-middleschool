@@ -1,0 +1,9 @@
+{
+  "version": "3d50db341d0c",
+  "contentDigest": "3d50db341d0c893f0eb6aa402dc45c1ac88fa30e923712944c06847690735f02",
+  "bundleDigest": "8b66e541093614a686523f6901dbac17cfe3662c957eec59bd85d9f1c0ff310c",
+  "contentFileCount": 174,
+  "bundleFileCount": 278,
+  "entryHtml": "math/index.html",
+  "appBundleMeta": "math/_data/app-bundle.json"
+}

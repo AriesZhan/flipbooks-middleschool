@@ -2,7 +2,7 @@
   "name": "flipbooks-middleschool-app-shell",
   "version": "1.0.0",
   "private": true,
-  "description": "Capacitor app shell for the generated middle-school math flipbooks site.",
+  "description": "Capacitor app shell for the generated middle-school math and english flipbooks site.",
   "scripts": {
     "prepare:web": "python3 ../scripts/prepare_app_bundle.py",
     "copy:android": "npm run prepare:web && npx cap copy android",
@@ -10,6 +10,7 @@
     "sync": "npm run prepare:web && npx cap sync",
     "sync:android": "npm run prepare:web && npx cap sync android",
     "sync:ios": "npm run prepare:web && npx cap sync ios",
+    "build:android:debug": "npm run sync:android && sh -c 'resolve_java_home() { for candidate in \"$JAVA_HOME\" \"$(/usr/libexec/java_home -v 21 2>/dev/null || true)\" \"/opt/homebrew/opt/openjdk@21\" \"/opt/homebrew/opt/openjdk\"; do if [ -n \"$candidate\" ] && [ -x \"$candidate/bin/java\" ] && [ -x \"$candidate/bin/jlink\" ]; then printf %s \"$candidate\"; return 0; fi; done; return 1; }; JAVA_HOME=$(resolve_java_home) || { echo \"Missing Java 21 runtime with jlink. Export JAVA_HOME or install Homebrew openjdk@21.\" >&2; exit 1; }; export JAVA_HOME; export PATH=\"$JAVA_HOME/bin:$PATH\"; echo \"Using JAVA_HOME=$JAVA_HOME\"; ./android/gradlew -p ./android assembleDebug'",
     "doctor:android": "npx cap doctor android",
     "doctor:ios": "npx cap doctor ios",
     "open:android": "npx cap open android",
