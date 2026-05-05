@@ -28,6 +28,7 @@ ICON_DIR = ASSETS_DIR / 'icons'
 DATA_DIR = HTML_ROOT / '_data'
 PAGE_DATA_DIR = DATA_DIR / 'page-data'
 MERMAID_ERROR_FILE = DATA_DIR / 'mermaid-errors.json'
+APP_BUNDLE_META_FILE = DATA_DIR / 'app-bundle.json'
 PWA_MANIFEST_FILE = HTML_ROOT / 'manifest.webmanifest'
 SERVICE_WORKER_FILE = HTML_ROOT / 'sw.js'
 PWA_THEME_COLOR = '#0a84ff'
@@ -310,6 +311,45 @@ self.addEventListener('fetch', (event) => {{
   }})());
 }});
 '''
+
+
+def build_app_bundle_meta(routes: List[Path], precache_paths: List[str]) -> dict:
+    required_files = [
+        'index.html',
+        'math/index.html',
+        'math/search.html',
+        rel_from_html_root(PWA_MANIFEST_FILE),
+        rel_from_html_root(SERVICE_WORKER_FILE),
+        rel_from_html_root(HTML_ROOT / 'sitemap.xml'),
+        rel_from_html_root(DATA_DIR / 'manifest.json'),
+        rel_from_html_root(DATA_DIR / 'tree.json'),
+        rel_from_html_root(DATA_DIR / 'search-core.json'),
+        rel_from_html_root(APP_BUNDLE_META_FILE),
+    ]
+    required_files.extend(rel_from_html_root(path) for path in [
+        FAVICON_FILE,
+        APPLE_TOUCH_ICON_FILE,
+        ICON_192_FILE,
+        ICON_512_FILE,
+        ICON_MASKABLE_FILE,
+    ])
+    return {
+        'schemaVersion': 1,
+        'appShellDir': 'app-shell',
+        'entryHtml': 'index.html',
+        'entryRoute': '/index.html',
+        'contentHome': 'math/index.html',
+        'searchPage': 'math/search.html',
+        'webManifest': rel_from_html_root(PWA_MANIFEST_FILE),
+        'serviceWorker': rel_from_html_root(SERVICE_WORKER_FILE),
+        'assetRoots': ['_assets', '_data', 'math'],
+        'resourceWhitelist': {
+            'files': sorted(set(required_files)),
+            'prefixes': ['_assets/', '_data/', 'math/'],
+        },
+        'routes': [rel_from_html_root(route) for route in routes],
+        'precachePaths': precache_paths,
+    }
 
 
 def parse_markdown_doc(path: Path) -> dict:
@@ -1964,7 +2004,12 @@ for asset_root in [ASSETS_DIR, DATA_DIR]:
     for file_path in sorted(asset_root.glob('**/*')):
         if file_path.is_file():
             precache_paths.append(rel_from_html_root(file_path))
+precache_paths.append(rel_from_html_root(APP_BUNDLE_META_FILE))
 precache_paths = sorted(set(precache_paths))
+
+app_bundle_meta = build_app_bundle_meta(routes, precache_paths)
+APP_BUNDLE_META_FILE.write_text(json.dumps(app_bundle_meta, ensure_ascii=False, indent=2), encoding='utf-8')
+
 SERVICE_WORKER_FILE.write_text(build_service_worker_script(precache_paths), encoding='utf-8')
 
 MERMAID_ERROR_FILE.write_text(json.dumps(renderer.errors, ensure_ascii=False, indent=2), encoding='utf-8')

@@ -1,4 +1,5 @@
 test/tmp/
+scripts/__pycache__/
 app-shell/node_modules/
 app-shell/.capacitor/
 app-shell/android/.gradle/
